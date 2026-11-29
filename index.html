@@ -208,6 +208,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </style>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "MejoraPaginas", "url": "https://mejorapaginas.com/", "description": "Diseño y rediseño de páginas web para negocios locales por 360 € + IVA, publicada al día siguiente del pago. Demo gratis antes de pagar.", "priceRange": "360 € + IVA", "areaServed": [{"@type": "AdministrativeArea", "name": "Provincia de Valencia"}, {"@type": "Country", "name": "España"}], "makesOffer": {"@type": "Offer", "name": "Web completa para negocio local", "price": "360", "priceCurrency": "EUR", "description": "Diseño para móvil, formulario de contacto, SEO básico, revisión de ficha de Google y publicación en vuestro dominio. Precio sin IVA."}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuánto cuesta una página web para mi negocio?", "acceptedAnswer": {"@type": "Answer", "text": "360 € + IVA, precio cerrado, con diseño para móvil, formulario, SEO básico y publicación en vuestro dominio."}}, {"@type": "Question", "name": "¿Cuánto tardáis en hacerla?", "acceptedAnswer": {"@type": "Answer", "text": "Se publica al día siguiente del pago, en cuanto tenemos vuestros accesos y fotos."}}, {"@type": "Question", "name": "¿Puedo ver cómo quedaría antes de pagar?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Os enviamos una demo gratis con vuestro negocio y solo pagáis si os gusta."}}]}]</script>
 <style>body{margin:0} img{max-width:100%} [hidden]{display:none!important} :root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NR6P39ZSTB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-NR6P39ZSTB');
+</script>
 </head>
 <body>
 
@@ -521,7 +529,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       if(btn)btn.disabled=true;if(st){st.className='status';st.textContent='Enviando…'}
       var body=new URLSearchParams(new FormData(f)).toString();
       fetch(NET,{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body})
-        .then(function(){if(st){st.className='status ok';st.textContent=okMsg}f.reset();var v=document.getElementById('r-val');if(v)v.value='5'})
+        .then(function(){if(window.gtag)gtag('event',id==='q-form'?'generate_lead':'opinion_enviada',{form_name:id==='q-form'?'presupuesto':'opinion'});if(st){st.className='status ok';st.textContent=okMsg}f.reset();var v=document.getElementById('r-val');if(v)v.value='5'})
         .catch(function(){if(st){st.className='status err';st.textContent='No se ha podido enviar. Revisad la conexión e intentadlo otra vez.'}})
         .then(function(){if(btn)btn.disabled=false});
     });
