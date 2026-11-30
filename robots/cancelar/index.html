@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Cancelar cita</title>
+<style>
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#f5f7fc;color:#0f1b33;margin:0;line-height:1.5}
+.box{max-width:460px;margin:60px auto;background:#fff;border:1px solid #e1e6f2;border-radius:20px;padding:26px;box-shadow:0 18px 40px #0f1b3312}
+h1{font-size:22px;margin:0 0 10px}p{margin:8px 0}.muted{color:#55607a;font-size:14px}
+button{background:#c43b3b;color:#fff;border:0;border-radius:12px;padding:13px 18px;font:inherit;font-weight:700;cursor:pointer;width:100%;margin-top:14px}
+button[disabled]{opacity:.6}
+</style></head><body>
+<div class="box" id="b"><h1>Cancelar cita</h1><p class="muted">Cargando…</p></div>
+<script>
+(function(){
+  var API="https://dhodxjhmxgnpaoseauvr.supabase.co/functions/v1/robots?a=cancel";
+  var q=new URLSearchParams(location.search),id=q.get("id"),t=q.get("t"),b=document.getElementById("b");
+  function esc(s){return String(s||"").replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+  function call(confirm){return fetch(API,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:id,t:t,confirm:confirm})}).then(function(r){return r.json()})}
+  function done(j){b.innerHTML="<h1>Cita cancelada</h1><p>Hemos cancelado vuestra cita"+(j.site?" en <b>"+esc(j.site)+"</b>":"")+" del "+esc(j.when)+".</p><p class='muted'>¡Gracias por avisar! El hueco queda libre para otra persona.</p>"}
+  if(!id||!t){b.innerHTML="<h1>Enlace no válido</h1><p>Revisad que el enlace del email esté completo.</p>";return}
+  call(false).then(function(j){
+    if(!j.ok){b.innerHTML="<h1>No encontramos esta cita</h1><p>"+esc(j.error||"")+"</p>";return}
+    if(j.status==="cancelada"){done(j);return}
+    b.innerHTML="<h1>¿Cancelar vuestra cita?</h1><p><b>"+esc(j.site)+"</b></p><p>"+esc(j.when)+"</p><button id='c'>Sí, cancelar la cita</button>"+(j.phone?"<p class='muted'>Si preferís cambiarla, llamad al "+esc(j.phone)+".</p>":"");
+    document.getElementById("c").onclick=function(){this.disabled=true;this.textContent="Cancelando…";call(true).then(function(k){k.ok?done(k):(b.innerHTML="<h1>No se ha podido cancelar</h1><p>Llamad al negocio, por favor.</p>")})};
+  }).catch(function(){b.innerHTML="<h1>Sin conexión</h1><p>Inténtalo otra vez en un momento.</p>"});
+})();
+</script>
+</body></html>
