@@ -12,6 +12,11 @@
         document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden'){fin();clearInterval(hb);hb=null}else{ph.capture('demo_viva',{demo_code:m[1]});startHb()}});
         document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"],a[href*="wa.me"]');if(a)ph.capture('demo_click',{demo_code:m[1],tipo:a.href.indexOf('tel:')===0?'llamar':'whatsapp'})},true);
       } else {ph.capture('$pageview');
+        document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"],a[href*="wa.me"],a[href*="api.whatsapp.com"],a[href^="mailto:"]');if(!a)return;
+          var h=a.getAttribute('href')||'',tipo=/^tel:/i.test(h)?'llamar':/^mailto:/i.test(h)?'email':'whatsapp';
+          ph.capture('web_click',{tipo:tipo,pagina:location.pathname,anuncio:(function(){try{return /[?&](gclid|gad_source|gbraid|wbraid)=/.test(location.search)||!!sessionStorage.getItem('mp_ads')}catch(x){return false}})()});
+          if(window.gtag)gtag('event','contact',{method:tipo,page_path:location.pathname})},true);
+        try{if(/[?&](gclid|gad_source|gbraid|wbraid)=/.test(location.search))sessionStorage.setItem('mp_ads',location.search.slice(0,300))}catch(e){}
         var wb=null,wn=0;function wbeat(){if(document.visibilityState!=='visible'||wn>=60){clearInterval(wb);wb=null;return}wn++;ph.capture('web_viva')}
         function wstart(){if(!wb&&wn<60)wb=setInterval(wbeat,30000)}wstart();
         document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden'){clearInterval(wb);wb=null}else{ph.capture('web_viva');wstart()}});
