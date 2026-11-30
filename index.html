@@ -157,6 +157,14 @@ nav a:hover{color:var(--ink)}
 .plan li{display:flex;gap:10px;align-items:flex-start}
 .plan li svg{flex:0 0 18px;margin-top:4px;stroke:var(--ok);fill:none;stroke-width:2.5}
 .side{display:flex;flex-direction:column;gap:14px}
+.ex-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.ex{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}
+.ex:hover{transform:translateY(-4px);box-shadow:0 18px 40px #0002}
+.ex img{width:100%;height:auto;display:block;border-bottom:1px solid var(--line)}
+.ex div{padding:14px 16px}.ex b{display:block}.ex span{color:var(--muted);font-size:.9rem}
+.guarantee{display:flex;gap:16px;align-items:flex-start;margin-top:22px;padding:20px 22px;border-radius:16px;border:2px dashed var(--accent);background:var(--surface)}
+.guarantee svg{flex:none;width:40px;height:40px;fill:none;stroke:var(--accent);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:860px){.ex-grid{grid-template-columns:1fr 1fr}}
 .note{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
 .note h3{margin-bottom:6px}
 .note p{color:var(--muted);font-size:.95rem}
@@ -225,6 +233,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true"></span>MejoraPaginas</a>
     <nav aria-label="Secciones">
       <a href="#servicios">Servicios</a>
+      <a href="#ejemplos">Ejemplos</a>
       <a href="#como">Cómo funciona</a>
       <a href="#precio">Precio</a>
       <a href="#opiniones">Opiniones</a>
@@ -242,7 +251,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <p class="lede">Rehacemos la web de tiendas, talleres, clínicas, restaurantes y despachos, o la hacemos desde cero si todavía no tenéis. Antes de pagar nada os enseñamos una demo con vuestro negocio.</p>
         <div class="hero-ctas">
           <a class="btn btn-primary" href="#presupuesto">Pedir presupuesto gratis</a>
-          <a class="btn btn-ghost" href="#servicios">Ver servicios</a>
+          <a class="btn btn-ghost" href="#ejemplos">Ver ejemplos</a>
         </div>
         <div class="facts">
           <div class="fact"><b>360 €</b><span>+ IVA, precio cerrado</span></div>
@@ -321,6 +330,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     </div>
   </section>
 
+  <section id="ejemplos">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Ejemplos</p>
+        <h2>Así quedan nuestras webs</h2>
+        <p>Cuatro ejemplos con negocios inventados. Abridlos desde el móvil: así los verán vuestros clientes. La demo de vuestro negocio la preparamos con vuestros datos reales.</p>
+      </div>
+      <div class="ex-grid"><a class="ex" href="/ejemplos/taller-mecanico/"><img src="/img/ejemplo-taller-mecanico.webp" alt="Ejemplo de web para un taller mecánico" width="234" height="480"><div><b>Taller mecánico</b><span>Cita, pre-ITV y WhatsApp</span></div></a><a class="ex" href="/ejemplos/clinica-dental/"><img src="/img/ejemplo-clinica-dental.webp" alt="Ejemplo de web para una clínica dental" width="234" height="480"><div><b>Clínica dental</b><span>Tratamientos claros y cita</span></div></a><a class="ex" href="/ejemplos/peluqueria/"><img src="/img/ejemplo-peluqueria.webp" alt="Ejemplo de web para una peluquería" width="234" height="480"><div><b>Peluquería</b><span>Servicios y reserva por WhatsApp</span></div></a><a class="ex" href="/ejemplos/panaderia/"><img src="/img/ejemplo-panaderia.webp" alt="Ejemplo de web para una panadería" width="234" height="480"><div><b>Panadería</b><span>Encargos y horario siempre al día</span></div></a></div>
+    </div>
+  </section>
+
   <section id="precio">
     <div class="wrap">
       <div class="sec-head">
@@ -347,6 +367,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
           <div class="note"><h3>Mantenimiento opcional: 15 €/mes</h3><p>Cambiamos horarios, textos, fotos o precios cuando nos lo pidáis. Sin permanencia: si lo dejáis, os pasamos la web sin coste.</p></div>
           <div class="note"><h3>El dominio y el correo son vuestros</h3><p>Siempre a vuestro nombre. No tocamos vuestro correo y, si queréis, os damos el control total de la web.</p></div>
           <div class="note"><h3>Primero veis la demo</h3><p>No pagáis nada hasta haber visto cómo quedaría vuestra web.</p></div>
+          <div class="note" style="border:2px solid var(--accent)"><h3>Garantía: o queda a vuestro gusto o os devolvemos el dinero</h3><p>Tenéis 7 días desde que la publicamos para pedir cambios. Si aun así no os convence, os devolvemos los 360 € + IVA.</p></div>
         </div>
       </div>
     </div>
