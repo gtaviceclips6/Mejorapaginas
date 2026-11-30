@@ -6,7 +6,9 @@
     loaded:function(ph){
       if(m){ph.register({demo_code:m[1]});ph.capture('demo_abierta',{demo_code:m[1]});
         var t0=Date.now(),sent=false;function fin(){if(sent)return;sent=true;ph.capture('demo_tiempo',{demo_code:m[1],segundos:Math.round((Date.now()-t0)/1000)})}
-        document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')fin()});
+        var hb=null,nb=0;function beat(){if(document.visibilityState!=='visible'||nb>=60){clearInterval(hb);hb=null;return}nb++;ph.capture('demo_viva',{demo_code:m[1]})}
+        function startHb(){if(!hb&&nb<60)hb=setInterval(beat,30000)}startHb();
+        document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden'){fin();clearInterval(hb);hb=null}else{ph.capture('demo_viva',{demo_code:m[1]});startHb()}});
         document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"],a[href*="wa.me"]');if(a)ph.capture('demo_click',{demo_code:m[1],tipo:a.href.indexOf('tel:')===0?'llamar':'whatsapp'})},true);
       } else ph.capture('$pageview');
     }});
