@@ -165,6 +165,11 @@ nav a:hover{color:var(--ink)}
 .guarantee{display:flex;gap:16px;align-items:flex-start;margin-top:22px;padding:20px 22px;border-radius:16px;border:2px dashed var(--accent);background:var(--surface)}
 .guarantee svg{flex:none;width:40px;height:40px;fill:none;stroke:var(--accent);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:860px){.ex-grid{grid-template-columns:1fr 1fr}}
+.faq{max-width:760px;display:grid;gap:10px}
+.faq-i{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:4px 18px}
+.faq-i summary{cursor:pointer;font-weight:700;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq-i summary::-webkit-details-marker{display:none}.faq-i summary::after{content:"+";font-size:1.3em;line-height:1;color:var(--accent)}
+.faq-i[open] summary::after{content:"–"}.faq-i p{color:var(--muted);padding:0 0 16px}
 .note{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
 .note h3{margin-bottom:6px}
 .note p{color:var(--muted);font-size:.95rem}
@@ -214,7 +219,7 @@ footer{border-top:1px solid var(--line);padding-block:32px;color:var(--muted);fo
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
 </style>
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "MejoraPaginas", "url": "https://mejorapaginas.com/", "description": "Diseño y rediseño de páginas web para negocios locales por 360 € + IVA, publicada al día siguiente del pago. Demo gratis antes de pagar.", "priceRange": "360 € + IVA", "areaServed": [{"@type": "AdministrativeArea", "name": "Provincia de Valencia"}, {"@type": "Country", "name": "España"}], "makesOffer": {"@type": "Offer", "name": "Web completa para negocio local", "price": "360", "priceCurrency": "EUR", "description": "Diseño para móvil, formulario de contacto, SEO básico, revisión de ficha de Google y publicación en vuestro dominio. Precio sin IVA."}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuánto cuesta una página web para mi negocio?", "acceptedAnswer": {"@type": "Answer", "text": "360 € + IVA, precio cerrado, con diseño para móvil, formulario, SEO básico y publicación en vuestro dominio."}}, {"@type": "Question", "name": "¿Cuánto tardáis en hacerla?", "acceptedAnswer": {"@type": "Answer", "text": "Se publica al día siguiente del pago, en cuanto tenemos vuestros accesos y fotos."}}, {"@type": "Question", "name": "¿Puedo ver cómo quedaría antes de pagar?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Os enviamos una demo gratis con vuestro negocio y solo pagáis si os gusta."}}]}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "MejoraPaginas", "url": "https://mejorapaginas.com/", "description": "Diseño y rediseño de páginas web para negocios locales por 360 € + IVA, publicada al día siguiente del pago. Demo gratis antes de pagar.", "priceRange": "360 € + IVA", "areaServed": [{"@type": "AdministrativeArea", "name": "Provincia de Valencia"}, {"@type": "Country", "name": "España"}], "makesOffer": {"@type": "Offer", "name": "Web completa para negocio local", "price": "360", "priceCurrency": "EUR", "description": "Diseño para móvil, formulario de contacto, SEO básico, revisión de ficha de Google y publicación en vuestro dominio. Precio sin IVA."}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuánto cuesta y qué incluye?", "acceptedAnswer": {"@type": "Answer", "text": "360 € + IVA (435,60 € en total), precio cerrado. Incluye el diseño pensado para el móvil, botones de llamar, WhatsApp y mapa, formulario que llega a vuestro email, SEO básico y la publicación en vuestro dominio."}}, {"@type": "Question", "name": "¿Puedo ver cómo quedaría antes de pagar?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Os preparamos gratis una demo con vuestro negocio. Solo pagáis si os gusta."}}, {"@type": "Question", "name": "¿Cuánto tardáis?", "acceptedAnswer": {"@type": "Answer", "text": "La web queda publicada al día siguiente del pago, en cuanto tenemos vuestro logo, fotos y el acceso al dominio."}}, {"@type": "Question", "name": "Ya tengo web. ¿Pierdo el dominio o el correo?", "acceptedAnswer": {"@type": "Answer", "text": "No. El dominio y el correo siguen siendo vuestros y no los tocamos: solo cambiamos la web que se ve en vuestra dirección."}}, {"@type": "Question", "name": "¿Y si todavía no tengo web ni dominio?", "acceptedAnswer": {"@type": "Answer", "text": "Os la hacemos desde cero y os ayudamos a registrar el dominio a vuestro nombre."}}, {"@type": "Question", "name": "¿Tengo que saber de informática?", "acceptedAnswer": {"@type": "Answer", "text": "No. Nos mandáis fotos y lo que queréis contar, y del resto nos encargamos nosotros. Podéis hablar con nosotros por email o WhatsApp."}}, {"@type": "Question", "name": "¿Y si después quiero cambiar algo?", "acceptedAnswer": {"@type": "Answer", "text": "Tenéis 7 días para pedir cambios. Después, el mantenimiento opcional de 15 €/mes cubre horarios, textos, fotos o precios, sin permanencia."}}, {"@type": "Question", "name": "¿Cómo se paga?", "acceptedAnswer": {"@type": "Answer", "text": "Con un enlace de pago seguro: tarjeta, Bizum o Apple Pay. Os mandamos la factura."}}]}]</script>
 <style>body{margin:0} img{max-width:100%} [hidden]{display:none!important} :root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-NR6P39ZSTB"></script>
@@ -236,7 +241,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <a href="#ejemplos">Ejemplos</a>
       <a href="#como">Cómo funciona</a>
       <a href="#precio">Precio</a>
-      <a href="#opiniones">Opiniones</a>
+      <a href="#preguntas">Preguntas</a>
     </nav>
     <a class="btn btn-primary btn-sm" href="#presupuesto">Pedir presupuesto</a>
   </div>
@@ -407,6 +412,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     </div>
   </section>
 
+  <section id="preguntas" style="background:var(--surface);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Preguntas frecuentes</p>
+        <h2>Lo que nos suelen preguntar</h2>
+      </div>
+      <div class="faq"><details class="faq-i"><summary>¿Cuánto cuesta y qué incluye?</summary><p>360 € + IVA (435,60 € en total), precio cerrado. Incluye el diseño pensado para el móvil, botones de llamar, WhatsApp y mapa, formulario que llega a vuestro email, SEO básico y la publicación en vuestro dominio.</p></details><details class="faq-i"><summary>¿Puedo ver cómo quedaría antes de pagar?</summary><p>Sí. Os preparamos gratis una demo con vuestro negocio. Solo pagáis si os gusta.</p></details><details class="faq-i"><summary>¿Cuánto tardáis?</summary><p>La web queda publicada al día siguiente del pago, en cuanto tenemos vuestro logo, fotos y el acceso al dominio.</p></details><details class="faq-i"><summary>Ya tengo web. ¿Pierdo el dominio o el correo?</summary><p>No. El dominio y el correo siguen siendo vuestros y no los tocamos: solo cambiamos la web que se ve en vuestra dirección.</p></details><details class="faq-i"><summary>¿Y si todavía no tengo web ni dominio?</summary><p>Os la hacemos desde cero y os ayudamos a registrar el dominio a vuestro nombre.</p></details><details class="faq-i"><summary>¿Tengo que saber de informática?</summary><p>No. Nos mandáis fotos y lo que queréis contar, y del resto nos encargamos nosotros. Podéis hablar con nosotros por email o WhatsApp.</p></details><details class="faq-i"><summary>¿Y si después quiero cambiar algo?</summary><p>Tenéis 7 días para pedir cambios. Después, el mantenimiento opcional de 15 €/mes cubre horarios, textos, fotos o precios, sin permanencia.</p></details><details class="faq-i"><summary>¿Cómo se paga?</summary><p>Con un enlace de pago seguro: tarjeta, Bizum o Apple Pay. Os mandamos la factura.</p></details></div>
+    </div>
+  </section>
+
   <section id="presupuesto">
     <div class="wrap quote-grid">
       <div class="sec-head">
@@ -550,8 +565,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       var st=f.querySelector('.status'),btn=f.querySelector('button[type=submit]');
       if(btn)btn.disabled=true;if(st){st.className='status';st.textContent='Enviando…'}
       var body=new URLSearchParams(new FormData(f)).toString();
+      var lead=null;if(id==='q-form'){lead={};new FormData(f).forEach(function(v,k){if(k!=='empresa-web'&&k!=='form-name')lead[k]=String(v).slice(0,500)})}
       fetch(NET,{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body})
-        .then(function(){if(window.gtag)gtag('event',id==='q-form'?'generate_lead':'opinion_enviada',{form_name:id==='q-form'?'presupuesto':'opinion'});if(st){st.className='status ok';st.textContent=okMsg}f.reset();var v=document.getElementById('r-val');if(v)v.value='5'})
+        .then(function(){if(lead&&window.posthog&&!(f.querySelector('[name=empresa-web]')||{}).value)posthog.capture('presupuesto_pedido',lead);if(window.gtag)gtag('event',id==='q-form'?'generate_lead':'opinion_enviada',{form_name:id==='q-form'?'presupuesto':'opinion'});if(st){st.className='status ok';st.textContent=okMsg}f.reset();var v=document.getElementById('r-val');if(v)v.value='5'})
         .catch(function(){if(st){st.className='status err';st.textContent='No se ha podido enviar. Revisad la conexión e intentadlo otra vez.'}})
         .then(function(){if(btn)btn.disabled=false});
     });
