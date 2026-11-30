@@ -28,6 +28,12 @@ section{padding:40px 0}h3.t{font-size:26px;margin-bottom:18px}
 .ico svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .auto b{display:block;margin-bottom:4px}.auto p{color:var(--muted);font-size:15px}
 .note{background:#fff;border:1px dashed var(--accent);border-radius:16px;padding:18px 20px;color:var(--muted)}
+.fbox{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;display:grid;gap:14px;max-width:760px;position:relative}
+.fbox label{display:grid;gap:6px;font-weight:600;font-size:14px}.g2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fbox input,.fbox select,.fbox textarea{font:inherit;font-weight:400;padding:12px 13px;border:1.5px solid var(--line);border-radius:12px;background:#fff;width:100%}
+.lbl{font-weight:700}.cks{display:grid;grid-template-columns:1fr 1fr;gap:8px}.fbox .ck{display:flex;gap:10px;align-items:center;font-weight:500;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px}
+.fbox .ck input{width:20px;height:20px;accent-color:var(--accent)}.st{font-weight:700;min-height:1.3em}.st.ok{color:var(--ok)}.st.err{color:#b4541b}
+@media(max-width:640px){.g2,.cks{grid-template-columns:1fr}}
 footer{padding:30px 0;text-align:center;color:var(--muted);font-size:14px}
 @media(max-width:860px){.plans,.autos{grid-template-columns:1fr}}
 </style></head><body>
@@ -46,21 +52,21 @@ footer{padding:30px 0;text-align:center;color:var(--muted);font-size:14px}
       <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Web siempre publicada y con copia de seguridad</li>
       <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Lo hacemos nosotros: vosotros solo nos lo pedís</li>
     </ul>
-    <a class="btn b2" href="https://wa.me/34634045679?text=Hola%2C%20me%20interesa%20el%20Mantenimiento">Lo quiero</a></div>
+    <a class="btn b2" href="#pedir" data-plan="mant">Lo quiero</a></div>
   <div class="plan top"><span class="tag">Recomendado</span><h2>Plan Crece</h2><div class="price">39 €<small>/mes + IVA</small></div>
     <ul>
       <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Todo el Mantenimiento</li>
       <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>2 automatizaciones a elegir</li>
       <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Informe mensual: visitas, llamadas y WhatsApp</li>
     </ul>
-    <a class="btn b1" href="https://wa.me/34634045679?text=Hola%2C%20me%20interesa%20el%20Plan%20Crece">Lo quiero</a></div>
+    <a class="btn b1" href="#pedir" data-plan="crece">Lo quiero</a></div>
   <div class="plan"><h2>Plan Completo</h2><div class="price">69 €<small>/mes + IVA</small></div>
     <ul>
       <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Todo el Plan Crece</li>
       <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Todas las automatizaciones</li>
       <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Publicaciones en vuestra ficha de Google</li>
     </ul>
-    <a class="btn b2" href="https://wa.me/34634045679?text=Hola%2C%20me%20interesa%20el%20Plan%20Completo">Lo quiero</a></div>
+    <a class="btn b2" href="#pedir" data-plan="completo">Lo quiero</a></div>
 </div>
 
 <section><div class="wrap">
@@ -75,8 +81,40 @@ footer{padding:30px 0;text-align:center;color:var(--muted);font-size:14px}
   </div>
 </div></section>
 
+<section id="pedir"><div class="wrap">
+  <h3 class="t">Elegid lo que queréis y nos ponemos con ello</h3>
+  <form id="a-form" class="fbox">
+    <div class="g2">
+      <label>Vuestro nombre<input name="nombre" required autocomplete="name"></label>
+      <label>Nombre del negocio<input name="negocio" required></label>
+      <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      <label>Teléfono<input name="telefono" type="tel" autocomplete="tel"></label>
+    </div>
+    <p class="lbl">¿Qué automatizaciones queréis?</p>
+    <div class="cks"><label class="ck"><input type="checkbox" name="auto" value="resenas"> Más reseñas en Google</label><label class="ck"><input type="checkbox" name="auto" value="whatsapp"> WhatsApp que contesta solo</label><label class="ck"><input type="checkbox" name="auto" value="citas"> Citas desde la web</label><label class="ck"><input type="checkbox" name="auto" value="contactos"> Contactos ordenados</label><label class="ck"><input type="checkbox" name="auto" value="posts"> Ficha de Google activa</label><label class="ck"><input type="checkbox" name="auto" value="informe"> Informe mensual</label></div>
+    <label>Plan<select name="plan"><option value="">Aún no lo sé</option><option value="mant">Mantenimiento</option><option value="crece">Plan Crece</option><option value="completo">Plan Completo</option></select></label>
+    <label>¿Algo más que queráis automatizar?<textarea name="mensaje" rows="3" placeholder="Contadnos qué tarea os quita más tiempo"></textarea></label>
+    <input name="empresa-web" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+    <button class="btn b1" type="submit">Enviar</button>
+    <p class="st" id="a-st" role="status"></p>
+  </form>
+</div></section>
+
 <section><div class="wrap"><p class="note">Sin permanencia: podéis darlo de baja cuando queráis y la web sigue siendo vuestra. Si lo dejáis, os la pasamos a vuestra cuenta sin coste.</p></div></section>
 
 <footer><a href="/">MejoraPaginas</a> · Webs para negocios locales de toda España</footer>
+<script>
+(function(){var f=document.getElementById('a-form');if(!f)return;
+[].forEach.call(document.querySelectorAll('[data-plan]'),function(a){a.addEventListener('click',function(){f.elements.plan.value=a.getAttribute('data-plan')})});
+f.addEventListener('submit',function(e){e.preventDefault();var st=document.getElementById('a-st');
+  if(f.elements['empresa-web'].value){st.className='st ok';st.textContent='Recibido.';return}
+  var autos=[].slice.call(f.querySelectorAll('input[name=auto]:checked')).map(function(i){return i.value});
+  if(!autos.length&&!f.elements.mensaje.value.trim()){st.className='st err';st.textContent='Marcad al menos una automatización o contadnos qué necesitáis.';return}
+  var d={nombre:f.elements.nombre.value.trim().slice(0,200),negocio:f.elements.negocio.value.trim().slice(0,200),email:f.elements.email.value.trim().slice(0,200),telefono:f.elements.telefono.value.trim().slice(0,40),plan:f.elements.plan.value,autos:autos.join(','),mensaje:f.elements.mensaje.value.trim().slice(0,1000)};
+  if(!window.posthog){st.className='st err';st.textContent='No se ha podido enviar. Escribidnos por WhatsApp, por favor.';return}
+  posthog.capture('automatizaciones_pedidas',d);if(window.gtag)gtag('event','generate_lead',{form_name:'automatizaciones'});
+  st.className='st ok';st.textContent='¡Recibido! Os escribimos muy pronto para ponerlas en marcha.';f.reset()});
+})();
+</script>
 <script src="/ph.js" defer></script>
 </body></html>
