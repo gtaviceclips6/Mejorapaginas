@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Vuestra demo · MejoraPaginas</title>
+<style>body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#f5f7fc;color:#0f1b33;display:grid;place-items:center;min-height:100vh;text-align:center}
+.l{width:42px;height:42px;border:4px solid #dfe4ee;border-top-color:#2445d4;border-radius:50%;animation:s .8s linear infinite;margin:0 auto 14px}@keyframes s{to{transform:rotate(360deg)}}p{color:#55607a;margin:0 20px}</style>
+</head><body><div id="w"><div class="l"></div><p>Cargando vuestra demo…</p></div>
+<script>
+(function(){
+  var c=(new URLSearchParams(location.search).get("c")||"").toLowerCase();
+  function fail(t){document.getElementById("w").innerHTML="<p><b>"+t+"</b></p><p style='margin-top:8px'>Escribidnos a <a href='mailto:Nacho@mejorapaginas.com'>Nacho@mejorapaginas.com</a> y os la mandamos de nuevo.</p>"}
+  if(!/^[a-z0-9]{8,20}$/.test(c)){fail("Este enlace no es válido.");return}
+  fetch("https://dhodxjhmxgnpaoseauvr.supabase.co/functions/v1/robots?a=demo&c="+c).then(function(r){return r.json()}).then(function(j){
+    if(!j||!j.ok||!j.html){fail("No encontramos esta demo.");return}
+    var h=String(j.html),tag='<script>window.MP_DEMO="'+c+'"<\/script><script src="/ph.js" defer><\/script>';
+    if(!/<meta[^>]+name=["']?robots/i.test(h))h=h.replace(/<head([^>]*)>/i,'<head$1><meta name="robots" content="noindex,nofollow">');
+    h=/<\/body>/i.test(h)?h.replace(/<\/body>(?![\s\S]*<\/body>)/i,tag+"</body>"):h+tag;
+    document.open();document.write(h);document.close();
+  }).catch(function(){fail("No se ha podido cargar la demo. Probad otra vez en un momento.")});
+})();
+</script>
+</body></html>
