@@ -170,6 +170,12 @@ nav a:hover{color:var(--ink)}
 .faq-i summary{cursor:pointer;font-weight:700;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
 .faq-i summary::-webkit-details-marker{display:none}.faq-i summary::after{content:"+";font-size:1.3em;line-height:1;color:var(--accent)}
 .faq-i[open] summary::after{content:"–"}.faq-i p{color:var(--muted);padding:0 0 16px}
+.promo{background:linear-gradient(90deg,#ff6a2b,#e0346f);color:#fff;position:relative;z-index:10}
+.promo-in{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;padding:9px 16px;color:#fff;text-decoration:none;font-size:15px;line-height:1.35;text-align:center}
+.promo-tag{background:#fff;color:#e0346f;font-weight:800;font-size:12px;letter-spacing:.06em;text-transform:uppercase;border-radius:20px;padding:3px 10px}
+.promo-txt s{opacity:.75}.promo-btn{display:inline-flex;align-items:center;gap:6px;background:#fff;color:#128c4a;font-weight:800;border-radius:20px;padding:6px 12px;font-size:14px;white-space:nowrap}
+.promo-btn svg{width:16px;height:16px;fill:#25d366}.promo-in:hover .promo-btn{transform:translateY(-1px)}
+.promo-price{display:block;margin-top:10px;background:#fff3ec;border:1.5px dashed #ff6a2b;color:#b4400f;border-radius:12px;padding:9px 12px;font-size:14.5px;text-decoration:none}
 .note{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
 .note h3{margin-bottom:6px}
 .note p{color:var(--muted);font-size:.95rem}
@@ -232,6 +238,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <script src="/ph.js" defer></script>
 </head>
 <body>
+<div class="promo" id="promo" hidden>
+  <a class="promo-in" href="https://wa.me/34634045679?text=Hola%2C%20quiero%20la%20oferta%20de%20diciembre%3A%20mi%20web%20con%20un%2020%20%25%20de%20descuento%20%28288%20%E2%82%AC%20%2B%20IVA%20en%20vez%20de%20360%20%E2%82%AC%29." target="_blank" rel="noopener" data-promo="banner">
+    <span class="promo-tag">Diciembre</span>
+    <span class="promo-txt"><b>20 % de descuento</b> en vuestra web hasta el 31 de diciembre: <s>360 €</s> <b>288 € + IVA</b></span>
+    <span class="promo-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Pedirlo por WhatsApp</span>
+  </a>
+</div>
 
 <header>
   <div class="wrap bar">
@@ -357,6 +370,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
           <div>
             <p class="eyebrow">Web completa</p>
             <div class="amt" style="margin-top:8px">360 €<small>+ IVA</small></div>
+            <a class="promo-price" href="https://wa.me/34634045679?text=Hola%2C%20quiero%20la%20oferta%20de%20diciembre%3A%20mi%20web%20con%20un%2020%20%25%20de%20descuento%20%28288%20%E2%82%AC%20%2B%20IVA%20en%20vez%20de%20360%20%E2%82%AC%29." target="_blank" rel="noopener" data-promo="precio" hidden>Oferta de diciembre: <b>288 € + IVA</b> (‑20 %) pidiéndola por WhatsApp hasta el 31/12</a>
           </div>
           <ul>
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>Diseño pensado primero para el móvil</li>
@@ -579,5 +593,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 })();
 </script>
 <a href="https://wa.me/34634045679?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20web%20para%20mi%20negocio" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp" style="position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)"><svg viewBox="0 0 32 32" width="30" height="30" fill="#fff" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.7 14.7 0 0 0 5.7 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.3z"/></svg></a>
+<script>
+(function(){var fin=new Date("2027-01-01T00:00:00+01:00").getTime();if(Date.now()>=fin)return;
+  [].forEach.call(document.querySelectorAll("#promo,[data-promo=precio]"),function(e){e.hidden=false});
+  document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-promo]");if(!a)return;
+    try{if(window.posthog)posthog.capture("promo_diciembre",{donde:a.getAttribute("data-promo")})}catch(x){}
+    if(window.gtag)gtag("event","select_promotion",{promotion_name:"diciembre_20",creative_slot:a.getAttribute("data-promo")})},true);
+})();
+</script>
 </body>
 </html>
