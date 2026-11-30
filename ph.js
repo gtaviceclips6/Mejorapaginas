@@ -10,6 +10,10 @@
         function startHb(){if(!hb&&nb<60)hb=setInterval(beat,30000)}startHb();
         document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden'){fin();clearInterval(hb);hb=null}else{ph.capture('demo_viva',{demo_code:m[1]});startHb()}});
         document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"],a[href*="wa.me"]');if(a)ph.capture('demo_click',{demo_code:m[1],tipo:a.href.indexOf('tel:')===0?'llamar':'whatsapp'})},true);
-      } else ph.capture('$pageview');
+      } else {ph.capture('$pageview');
+        var wb=null,wn=0;function wbeat(){if(document.visibilityState!=='visible'||wn>=60){clearInterval(wb);wb=null;return}wn++;ph.capture('web_viva')}
+        function wstart(){if(!wb&&wn<60)wb=setInterval(wbeat,30000)}wstart();
+        document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden'){clearInterval(wb);wb=null}else{ph.capture('web_viva');wstart()}});
+      }
     }});
 })();
