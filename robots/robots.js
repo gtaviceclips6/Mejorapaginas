@@ -47,6 +47,13 @@
     ".mprb-chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 10px}" +
     ".mprb-chip{border:1.5px solid var(--c);color:var(--c);background:#fff;border-radius:20px;padding:6px 10px;font:inherit;font-size:13px;font-weight:600;cursor:pointer}" +
     ".mprb-in{display:flex;gap:8px;padding:10px;border-top:1px solid #eef1f7}.mprb-in input{flex:1}.mprb-in button{padding:10px 14px}" +
+    ".mprb-open{display:flex;justify-content:center;align-items:center;gap:8px;background:#fff;border-bottom:1px solid #e1e6f2;font-size:14px;font-weight:600;padding:7px 12px;position:relative;z-index:49}" +
+    ".mprb-open i{width:9px;height:9px;border-radius:50%;background:#1f8a5b;box-shadow:0 0 0 4px #1f8a5b22;animation:mprbPulse 2s ease-in-out infinite}.mprb-open.off i{background:#c43b3b;box-shadow:0 0 0 4px #c43b3b22;animation:none}" +
+    ".mprb-open.soon i{background:#d9a400;box-shadow:0 0 0 4px #d9a40022}.mprb-badge{display:inline-flex;align-items:center;gap:7px;font-weight:700}" +
+    ".mprb-toast{position:fixed;left:50%;bottom:18px;transform:translate(-50%,140%);z-index:9997;background:#0f1b33;color:#fff;border-radius:16px;padding:10px 10px 10px 16px;display:flex;align-items:center;gap:10px;box-shadow:0 14px 36px #0007;width:max-content;max-width:calc(100vw - 170px);transition:transform .45s cubic-bezier(.2,.9,.3,1.2);font-size:14px}" +
+    ".mprb-toast.in{transform:translate(-50%,0)}.mprb-toast b{color:#7ef0ff}.mprb-toast .mprb-btn{padding:8px 12px;font-size:13.5px;white-space:nowrap}.mprb-toast .x{background:transparent;border:0;color:#fff;opacity:.7;font-size:20px;cursor:pointer;padding:0 4px}" +
+    "@media(max-width:520px){.mprb-toast{max-width:calc(100vw - 32px);bottom:86px}}" +
+    "@keyframes mprbPulse{50%{box-shadow:0 0 0 7px #1f8a5b11}}" +
     "@keyframes mprbBob{50%{transform:translateY(-3px)}}@media(prefers-reduced-motion:reduce){.mprb *{animation:none!important}}";
 
   function el(tag, attrs, html) {
@@ -267,6 +274,67 @@
     });
   }
 
+
+  // ---------- Robot Abierto ----------
+  function hm(t) { var p = String(t).split(":"); return (+p[0]) * 60 + (+p[1] || 0); }
+  function franjasDe(cfg, d) {
+    var h = cfg.horario || {}, cal = cfg.calendario || {}, k = ymd(d);
+    if (holidays(d.getFullYear(), cal)[k]) return [];
+    if ((cal.vacaciones || []).some(function (v) { return v.desde && v.hasta && k >= v.desde && k <= v.hasta; })) return [];
+    if (h.semana) return h.semana[d.getDay()] || h.semana[String(d.getDay())] || [];
+    return (h.dias || []).indexOf(d.getDay()) >= 0 ? (h.franjas || []) : [];
+  }
+  function estado(cfg) {
+    var now = new Date(), mins = now.getHours() * 60 + now.getMinutes(), hoy = franjasDe(cfg, now);
+    for (var i = 0; i < hoy.length; i++) {
+      var a = hm(hoy[i][0]), b = hm(hoy[i][1]);
+      if (mins >= a && mins < b) return { open: true, soon: b - mins <= 30, txt: (b - mins <= 30 ? "Cierra pronto, a las " : "Abierto ahora · cierra a las ") + hoy[i][1] };
+    }
+    for (var dd = 0; dd < 15; dd++) {
+      var d = new Date(now.getFullYear(), now.getMonth(), now.getDate() + dd), fr = franjasDe(cfg, d);
+      for (var j = 0; j < fr.length; j++) {
+        if (dd === 0 && hm(fr[j][0]) <= mins) continue;
+        var cuando = dd === 0 ? "hoy" : dd === 1 ? "mañana" : "el " + d.toLocaleDateString("es-ES", { weekday: "long" });
+        return { open: false, txt: "Cerrado ahora · abrimos " + cuando + " a las " + fr[j][0] };
+      }
+    }
+    return { open: false, txt: "Cerrado ahora" };
+  }
+  function abierto(cfg) {
+    if (!cfg.horario) return;
+    var host = document.getElementById("robot-abierto"), bar;
+    if (host) { bar = el("span", { "class": "mprb mprb-badge mprb-open", style: "display:inline-flex;border:0;background:transparent;padding:0" }); host.appendChild(bar); }
+    else { bar = el("div", { "class": "mprb mprb-open", role: "status" }); var ban = document.querySelector(".mprb-banner"); document.body.insertBefore(bar, ban ? ban.nextSibling : document.body.firstChild); }
+    function upd() { var e = estado(cfg); bar.classList.toggle("off", !e.open); bar.classList.toggle("soon", !!e.soon); bar.innerHTML = "<i></i><span>" + esc(e.txt) + "</span>"; }
+    upd(); setInterval(upd, 60000);
+  }
+
+  // ---------- Robot Huecos ----------
+  function huecos(cfg) {
+    if (!cfg.citas || !document.getElementById("robot-citas")) return;
+    try { if (sessionStorage.getItem("mprb-h")) return; } catch (e) {}
+    var now = new Date(), days = [];
+    for (var i = 0; i < 7 && days.length < 2; i++) { var d = new Date(now.getFullYear(), now.getMonth(), now.getDate() + i); if (cfg.citas.dias.indexOf(d.getDay()) >= 0) days.push(d); }
+    (function tryDay(k) {
+      if (k >= days.length) return;
+      var d = days[k];
+      getJSON("a=slots&site=" + SITE + "&date=" + ymd(d)).then(function (j) {
+        var n = (j.slots || []).length;
+        if (!n) return tryDay(k + 1);
+        var dif = Math.round((new Date(d.getFullYear(), d.getMonth(), d.getDate()) - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5);
+        var cuando = dif === 0 ? "Hoy" : dif === 1 ? "Mañana" : "El " + d.toLocaleDateString("es-ES", { weekday: "long" });
+        var t = el("div", { "class": "mprb mprb-toast", role: "status" }, "<span>" + (n <= 3 ? "¡Últimos huecos! " : "") + esc(cuando) + " quedan <b>" + n + (n === 1 ? " hueco libre" : " huecos libres") + "</b></span>" +
+          '<button class="mprb-btn" type="button">Reservar</button><button class="x" type="button" aria-label="Cerrar">×</button>');
+        document.body.appendChild(t);
+        setTimeout(function () { t.classList.add("in"); }, 2500);
+        function close() { t.classList.remove("in"); try { sessionStorage.setItem("mprb-h", "1"); } catch (e) {} setTimeout(function () { t.remove(); }, 500); }
+        t.querySelector(".mprb-btn").onclick = function () { track("robot_huecos"); close(); document.getElementById("robot-citas").scrollIntoView({ behavior: "smooth", block: "start" }); };
+        t.querySelector(".x").onclick = close;
+        setTimeout(function () { if (t.isConnected) close(); }, 25000);
+      }).catch(function () {});
+    })(0);
+  }
+
   // ---------- arranque ----------
   function start(cfg) {
     if (!cfg || !cfg.ok) return;
@@ -277,6 +345,8 @@
     if (r.indexOf("presupuestos") >= 0) presupuestos(cfg);
     if (r.indexOf("festivos") >= 0) calendario(cfg);
     if (r.indexOf("asistente") >= 0) asistente(cfg);
+    if (r.indexOf("abierto") >= 0) abierto(cfg);
+    if (r.indexOf("huecos") >= 0 && r.indexOf("citas") >= 0) huecos(cfg);
   }
   // ---------- Robot Informe: cuenta visitas y clics en Llamar / WhatsApp ----------
   function hit(t) {
