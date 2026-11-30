@@ -1,88 +1,258 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Planes mensuales: mantenimiento y automatizaciones · MejoraPaginas</title>
-<meta name="description" content="Planes mensuales de MejoraPaginas para negocios con web: mantenimiento, más reseñas en Google, WhatsApp que contesta solo, citas online e informe mensual.">
+<title>Pequerobots MejoraTrabajos: pequeños robots que trabajan en vuestra web · MejoraPaginas</title>
+<meta name="description" content="Pequerobots MejoraTrabajos: robots que trabajan solos en la web de vuestro negocio (citas, reseñas, presupuestos, asistente). 5 € al mes cada uno, 3 por 12 € y 5 por 15 €.">
 <meta name="robots" content="noindex,follow">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--accent:#2445d4;--ink:#0f1b33;--muted:#55607a;--bg:#f5f7fc;--line:#e1e6f2;--ok:#1f8a5b}
 *{box-sizing:border-box;margin:0}body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
-a{color:inherit}.wrap{max-width:1040px;margin:auto;padding:0 20px}
+a{color:inherit}.wrap{max-width:1080px;margin:auto;padding:0 20px}
 header{background:#fff;border-bottom:1px solid var(--line)}.nav{display:flex;justify-content:space-between;align-items:center;height:62px}
-.logo{font-weight:800;text-decoration:none;font-size:19px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 20px;border-radius:12px;font-weight:700;text-decoration:none;font-size:15px}
+.logo{font-weight:800;text-decoration:none;font-size:19px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 20px;border-radius:12px;font-weight:700;text-decoration:none;font-size:15px;border:0;cursor:pointer;font-family:inherit}
 .b1{background:var(--accent);color:#fff}.b2{background:#fff;color:var(--accent);border:1.5px solid var(--accent)}
-.hero{padding:48px 20px 24px}.eyebrow{color:var(--accent);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
-h1{font-size:clamp(30px,4.6vw,46px);line-height:1.12;margin:10px 0 14px}.lead{font-size:18px;color:var(--muted);max-width:640px}
-.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:28px 20px 12px}
-.plan{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:14px}
-.plan.top{border:2px solid var(--accent);box-shadow:0 18px 40px #2445d41f;position:relative}.tag{position:absolute;top:-12px;left:22px;background:var(--accent);color:#fff;font-size:12px;font-weight:700;padding:4px 10px;border-radius:20px}
-.plan h2{font-size:21px}.price{font-size:34px;font-weight:800}.price small{font-size:15px;color:var(--muted);font-weight:600}
-.plan ul{list-style:none;padding:0;display:grid;gap:9px}.plan li{display:flex;gap:9px;font-size:15px}
-.plan li svg{flex:none;width:20px;height:20px;stroke:var(--ok);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;margin-top:2px}
-.plan .btn{margin-top:auto}
-section{padding:40px 0}h3.t{font-size:26px;margin-bottom:18px}
-.autos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.auto{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
-.ico{width:44px;height:44px;border-radius:12px;background:#2445d414;color:var(--accent);display:grid;place-items:center;margin-bottom:10px}
-.ico svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.auto b{display:block;margin-bottom:4px}.auto p{color:var(--muted);font-size:15px}
-.note{background:#fff;border:1px dashed var(--accent);border-radius:16px;padding:18px 20px;color:var(--muted)}
-.fbox{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;display:grid;gap:14px;max-width:760px;position:relative}
+.hero{padding:44px 20px 10px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.eyebrow{color:var(--accent);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+h1{font-size:clamp(30px,4.6vw,48px);line-height:1.1;margin:10px 0 14px}.lead{font-size:18px;color:var(--muted)}
+.trio{display:flex;justify-content:center;gap:4px}.trio .bot{width:30%;max-width:130px}
+section{padding:36px 0}h2{font-size:clamp(24px,3.4vw,32px);margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rb{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px;display:grid;grid-template-columns:92px 1fr;gap:14px;align-items:start}
+.rb.isfree{border:2px solid var(--ok)}.rb .bot{width:92px}.rb h3{font-size:18px}.rb p{color:var(--muted);font-size:15px;margin-top:6px}
+.free,.pr{display:inline-block;font-size:12.5px;font-weight:700;padding:3px 9px;border-radius:20px;margin-top:4px}.free{background:#1f8a5b1a;color:var(--ok)}.pr{background:#2445d414;color:var(--accent)}
+.prices{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.pc{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.pc.top{border:2px solid var(--accent);box-shadow:0 18px 40px #2445d41f;position:relative}.tag{position:absolute;top:-12px;left:20px;background:var(--accent);color:#fff;font-size:12px;font-weight:700;padding:4px 10px;border-radius:20px}
+.pc h3{font-size:18px}.big{font-size:34px;font-weight:800;line-height:1}.big small{font-size:15px;color:var(--muted);font-weight:600}
+.pc ul{list-style:none;padding:0;display:grid;gap:8px;font-size:15px}.pc li{display:flex;gap:8px}
+.pc li svg{flex:none;width:19px;height:19px;stroke:var(--ok);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;margin-top:2px}
+.pc .btn{margin-top:auto}
+.note{background:#fff;border:1px dashed var(--accent);border-radius:16px;padding:16px 20px;color:var(--muted)}
+.fbox{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;display:grid;gap:14px;max-width:780px;position:relative}
 .fbox label{display:grid;gap:6px;font-weight:600;font-size:14px}.g2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .fbox input,.fbox select,.fbox textarea{font:inherit;font-weight:400;padding:12px 13px;border:1.5px solid var(--line);border-radius:12px;background:#fff;width:100%}
 .lbl{font-weight:700}.cks{display:grid;grid-template-columns:1fr 1fr;gap:8px}.fbox .ck{display:flex;gap:10px;align-items:center;font-weight:500;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px}
-.fbox .ck input{width:20px;height:20px;accent-color:var(--accent)}.st{font-weight:700;min-height:1.3em}.st.ok{color:var(--ok)}.st.err{color:#b4541b}
-@media(max-width:640px){.g2,.cks{grid-template-columns:1fr}}
+.fbox .ck.fr{border-color:#1f8a5b55;color:var(--ok)}.fbox .ck input{width:20px;height:20px;accent-color:var(--accent)}
+.sum{font-weight:700;background:var(--bg);border-radius:12px;padding:12px 14px}.st{font-weight:700;min-height:1.3em}.st.ok{color:var(--ok)}.st.err{color:#b4541b}
 footer{padding:30px 0;text-align:center;color:var(--muted);font-size:14px}
-@media(max-width:860px){.plans,.autos{grid-template-columns:1fr}}
+.bot .body{animation:bob 3.2s ease-in-out infinite;animation-delay:var(--d)}.bot .shadow{animation:sh 3.2s ease-in-out infinite;animation-delay:var(--d);transform-origin:45px 112px}
+.bot .eyes{animation:blink 4.5s infinite;animation-delay:var(--d);transform-origin:45px 40px}.bot .ant{animation:glow 1.6s ease-in-out infinite;animation-delay:var(--d)}
+.bot .arm,.bot .tool{animation:wave 3.2s ease-in-out infinite;animation-delay:var(--d);transform-origin:75px 58px}.bot .core{animation:glow 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-5px)}}@keyframes sh{50%{transform:scaleX(.85);opacity:.08}}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}@keyframes glow{50%{opacity:.45}}@keyframes wave{0%,100%{transform:rotate(0)}50%{transform:rotate(-8deg)}}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}.prices{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.hero{grid-template-columns:1fr}.grid,.prices,.g2,.cks{grid-template-columns:1fr}.trio{order:-1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style></head><body>
-<header><div class="wrap nav"><a class="logo" href="/">MejoraPaginas</a><a class="btn b1" href="https://wa.me/34634045679" style="padding:10px 14px">Hablar por WhatsApp</a></div></header>
+<header><div class="wrap nav"><a class="logo" href="/">MejoraPaginas</a><a class="btn b1" href="#pedir" style="padding:10px 14px">Quiero robots</a></div></header>
 
 <div class="wrap hero">
-  <p class="eyebrow">Para clientes con su web hecha</p>
-  <h1>Vuestra web, siempre al día y trabajando sola</h1>
-  <p class="lead">Nos ocupamos de los cambios de la web y montamos pequeñas automatizaciones que os ahorran tiempo y os traen más clientes. Pago mensual, sin permanencia.</p>
-</div>
-
-<div class="wrap plans">
-  <div class="plan"><h2>Mantenimiento</h2><div class="price">15 €<small>/mes + IVA</small></div>
-    <ul>
-      <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Cambios de horarios, textos, fotos y precios</li>
-      <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Web siempre publicada y con copia de seguridad</li>
-      <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Lo hacemos nosotros: vosotros solo nos lo pedís</li>
-    </ul>
-    <a class="btn b2" href="#pedir" data-plan="mant">Lo quiero</a></div>
-  <div class="plan top"><span class="tag">Recomendado</span><h2>Plan Crece</h2><div class="price">25 €<small>/mes + IVA</small></div>
-    <ul>
-      <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Todo el Mantenimiento</li>
-      <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>2 automatizaciones a elegir</li>
-      <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Informe mensual: visitas, llamadas y WhatsApp</li>
-    </ul>
-    <a class="btn b1" href="#pedir" data-plan="crece">Lo quiero</a></div>
-  <div class="plan"><h2>Plan Completo</h2><div class="price">39 €<small>/mes + IVA</small></div>
-    <ul>
-      <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Todo el Plan Crece</li>
-      <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Todas las automatizaciones</li>
-      <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Publicaciones en vuestra ficha de Google</li>
-    </ul>
-    <a class="btn b2" href="#pedir" data-plan="completo">Lo quiero</a></div>
+  <div><p class="eyebrow">Pequerobots MejoraTrabajos</p>
+  <h1>Pequeños robots que trabajan en vuestra web mientras vosotros trabajáis</h1>
+  <p class="lead">Cada robot hace una tarea y la hace solo, todos los días. Los montamos nosotros dentro de vuestra web: no tenéis que instalar nada, ni darnos contraseñas, ni tocar el móvil.</p></div>
+  <div class="trio"><svg class="bot" viewBox="0 0 110 120" aria-hidden="true" style="--d:0.00s">
+<defs><linearGradient id="gh1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e6ebf5"/></linearGradient>
+<linearGradient id="hh1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2445d4"/><stop offset="1" stop-color="#2445d4" stop-opacity=".75"/></linearGradient></defs>
+<ellipse cx="45" cy="112" rx="26" ry="4.5" fill="#0f1b33" opacity=".12" class="shadow"/>
+<g class="body">
+ <line x1="45" y1="20" x2="45" y2="9" stroke="#2445d4" stroke-width="3" stroke-linecap="round"/><circle class="ant" cx="45" cy="7" r="4.5" fill="#2445d4"/>
+ <rect x="18" y="20" width="54" height="40" rx="14" fill="url(#hh1)"/>
+ <rect x="25" y="28" width="40" height="24" rx="9" fill="#0f1b33"/>
+ <g class="eyes"><rect x="33" y="35" width="7" height="10" rx="3.5" fill="#7ef0ff"/><rect x="50" y="35" width="7" height="10" rx="3.5" fill="#7ef0ff"/></g>
+ <rect x="22" y="64" width="46" height="36" rx="12" fill="url(#gh1)" stroke="#d3dae8" stroke-width="2"/>
+ <circle cx="45" cy="80" r="7" fill="#2445d4" opacity=".9"/><circle cx="45" cy="80" r="3" fill="#fff" class="core"/>
+ <rect x="10" y="68" width="10" height="22" rx="5" fill="#2445d4" opacity=".85"/>
+ <g class="arm"><rect x="70" y="56" width="10" height="24" rx="5" fill="#2445d4" opacity=".85"/></g>
+ <g class="tool"><rect x="70" y="16" width="26" height="22" rx="3" fill="#fff" stroke="#2445d4" stroke-width="2.5"/><path d="M70 23h26M76 12v7M90 12v7" stroke="#2445d4" stroke-width="2.5" stroke-linecap="round"/><circle cx="83" cy="31" r="2.6" fill="#2445d4"/></g>
+ <rect x="29" y="100" width="10" height="9" rx="3" fill="#9aa6b8"/><rect x="51" y="100" width="10" height="9" rx="3" fill="#9aa6b8"/>
+</g></svg><svg class="bot" viewBox="0 0 110 120" aria-hidden="true" style="--d:0.35s">
+<defs><linearGradient id="gh2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e6ebf5"/></linearGradient>
+<linearGradient id="hh2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9a400"/><stop offset="1" stop-color="#d9a400" stop-opacity=".75"/></linearGradient></defs>
+<ellipse cx="45" cy="112" rx="26" ry="4.5" fill="#0f1b33" opacity=".12" class="shadow"/>
+<g class="body">
+ <line x1="45" y1="20" x2="45" y2="9" stroke="#d9a400" stroke-width="3" stroke-linecap="round"/><circle class="ant" cx="45" cy="7" r="4.5" fill="#d9a400"/>
+ <rect x="18" y="20" width="54" height="40" rx="14" fill="url(#hh2)"/>
+ <rect x="25" y="28" width="40" height="24" rx="9" fill="#0f1b33"/>
+ <g class="eyes"><rect x="33" y="35" width="7" height="10" rx="3.5" fill="#7ef0ff"/><rect x="50" y="35" width="7" height="10" rx="3.5" fill="#7ef0ff"/></g>
+ <rect x="22" y="64" width="46" height="36" rx="12" fill="url(#gh2)" stroke="#d3dae8" stroke-width="2"/>
+ <circle cx="45" cy="80" r="7" fill="#d9a400" opacity=".9"/><circle cx="45" cy="80" r="3" fill="#fff" class="core"/>
+ <rect x="10" y="68" width="10" height="22" rx="5" fill="#d9a400" opacity=".85"/>
+ <g class="arm"><rect x="70" y="56" width="10" height="24" rx="5" fill="#d9a400" opacity=".85"/></g>
+ <g class="tool"><path d="M83 12l4 8.4 9 1.1-6.6 6.1 1.7 8.9L83 32.2l-8.1 4.3 1.7-8.9-6.6-6.1 9-1.1z" fill="#fff" stroke="#d9a400" stroke-width="2.5" stroke-linejoin="round"/></g>
+ <rect x="29" y="100" width="10" height="9" rx="3" fill="#9aa6b8"/><rect x="51" y="100" width="10" height="9" rx="3" fill="#9aa6b8"/>
+</g></svg><svg class="bot" viewBox="0 0 110 120" aria-hidden="true" style="--d:0.70s">
+<defs><linearGradient id="gh3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e6ebf5"/></linearGradient>
+<linearGradient id="hh3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14929c"/><stop offset="1" stop-color="#14929c" stop-opacity=".75"/></linearGradient></defs>
+<ellipse cx="45" cy="112" rx="26" ry="4.5" fill="#0f1b33" opacity=".12" class="shadow"/>
+<g class="body">
+ <line x1="45" y1="20" x2="45" y2="9" stroke="#14929c" stroke-width="3" stroke-linecap="round"/><circle class="ant" cx="45" cy="7" r="4.5" fill="#14929c"/>
+ <rect x="18" y="20" width="54" height="40" rx="14" fill="url(#hh3)"/>
+ <rect x="25" y="28" width="40" height="24" rx="9" fill="#0f1b33"/>
+ <g class="eyes"><rect x="33" y="35" width="7" height="10" rx="3.5" fill="#7ef0ff"/><rect x="50" y="35" width="7" height="10" rx="3.5" fill="#7ef0ff"/></g>
+ <rect x="22" y="64" width="46" height="36" rx="12" fill="url(#gh3)" stroke="#d3dae8" stroke-width="2"/>
+ <circle cx="45" cy="80" r="7" fill="#14929c" opacity=".9"/><circle cx="45" cy="80" r="3" fill="#fff" class="core"/>
+ <rect x="10" y="68" width="10" height="22" rx="5" fill="#14929c" opacity=".85"/>
+ <g class="arm"><rect x="70" y="56" width="10" height="24" rx="5" fill="#14929c" opacity=".85"/></g>
+ <g class="tool"><path d="M70 16h26a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H82l-7 5v-5h-5a3 3 0 0 1-3-3V19a3 3 0 0 1 3-3z" fill="#fff" stroke="#14929c" stroke-width="2.5" stroke-linejoin="round"/><circle cx="77" cy="25" r="2" fill="#14929c"/><circle cx="83" cy="25" r="2" fill="#14929c"/><circle cx="89" cy="25" r="2" fill="#14929c"/></g>
+ <rect x="29" y="100" width="10" height="9" rx="3" fill="#9aa6b8"/><rect x="51" y="100" width="10" height="9" rx="3" fill="#9aa6b8"/>
+</g></svg></div>
 </div>
 
 <section><div class="wrap">
-  <h3 class="t">Automatizaciones que os montamos</h3>
-  <div class="autos">
-    <div class="auto"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></div><b>Más reseñas en Google</b><p>Un QR para el mostrador y un mensaje que pide la reseña después de cada cliente.</p></div>
-    <div class="auto"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 10h6M9 13h4"/></svg></div><b>WhatsApp que contesta solo</b><p>Horario, cómo llegar y un aviso cuando estáis cerrados, sin que tengáis que coger el móvil.</p></div>
-    <div class="auto"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3"/></svg></div><b>Citas desde la web</b><p>Vuestros clientes eligen hora en la web y reciben un recordatorio el día antes.</p></div>
-    <div class="auto"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div><b>Contactos ordenados</b><p>Cada petición de la web os llega al correo y queda guardada en una hoja con todos vuestros contactos.</p></div>
-    <div class="auto"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></div><b>Ficha de Google activa</b><p>Publicaciones con vuestras novedades y ofertas para salir mejor en Google Maps.</p></div>
-    <div class="auto"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><b>Informe mensual</b><p>Cada mes, un resumen sencillo de cuántas visitas, llamadas y WhatsApp os ha traído la web.</p></div>
+  <h2>Los robots</h2>
+  <div class="grid"><article class="rb isfree" style="--c:#2445d4"><svg class="bot" viewBox="0 0 110 120" aria-hidden="true" style="--d:0.00s">
+<defs><linearGradient id="grespuesta" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e6ebf5"/></linearGradient>
+<linearGradient id="hrespuesta" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2445d4"/><stop offset="1" stop-color="#2445d4" stop-opacity=".75"/></linearGradient></defs>
+<ellipse cx="45" cy="112" rx="26" ry="4.5" fill="#0f1b33" opacity=".12" class="shadow"/>
+<g class="body">
+ <line x1="45" y1="20" x2="45" y2="9" stroke="#2445d4" stroke-width="3" stroke-linecap="round"/><circle class="ant" cx="45" cy="7" r="4.5" fill="#2445d4"/>
+ <rect x="18" y="20" width="54" height="40" rx="14" fill="url(#hrespuesta)"/>
+ <rect x="25" y="28" width="40" height="24" rx="9" fill="#0f1b33"/>
+ <g class="eyes"><rect x="33" y="35" width="7" height="10" rx="3.5" fill="#7ef0ff"/><rect x="50" y="35" width="7" height="10" rx="3.5" fill="#7ef0ff"/></g>
+ <rect x="22" y="64" width="46" height="36" rx="12" fill="url(#grespuesta)" stroke="#d3dae8" stroke-width="2"/>
+ <circle cx="45" cy="80" r="7" fill="#2445d4" opacity=".9"/><circle cx="45" cy="80" r="3" fill="#fff" class="core"/>
+ <rect x="10" y="68" width="10" height="22" rx="5" fill="#2445d4" opacity=".85"/>
+ <g class="arm"><rect x="70" y="56" width="10" height="24" rx="5" fill="#2445d4" opacity=".85"/></g>
+ <g class="tool"><rect x="70" y="18" width="26" height="18" rx="3" fill="#fff" stroke="#2445d4" stroke-width="2.5"/><path d="M71 20l12 9 12-9" fill="none" stroke="#2445d4" stroke-width="2.5"/></g>
+ <rect x="29" y="100" width="10" height="9" rx="3" fill="#9aa6b8"/><rect x="51" y="100" width="10" height="9" rx="3" fill="#9aa6b8"/>
+</g></svg><div><h3>Robot Respuesta</h3><span class="free">Gratis con vuestra web</span><p>Contesta al momento a cada persona que escribe por la web: «Recibido, os llamamos hoy», con vuestro horario y teléfono.</p></div></article><article class="rb isfree" style="--c:#1f8a5b"><svg class="bot" viewBox="0 0 110 120" aria-hidden="true" style="--d:0.35s">
+<defs><linearGradient id="ginforme" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e6ebf5"/></linearGradient>
+<linearGradient id="hinforme" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f8a5b"/><stop offset="1" stop-color="#1f8a5b" stop-opacity=".75"/></linearGradient></defs>
+<ellipse cx="45" cy="112" rx="26" ry="4.5" fill="#0f1b33" opacity=".12" class="shadow"/>
+<g class="body">
+ <line x1="45" y1="20" x2="45" y2="9" stroke="#1f8a5b" stroke-width="3" stroke-linecap="round"/><circle class="ant" cx="45" cy="7" r="4.5" fill="#1f8a5b"/>
+ <rect x="18" y="20" width="54" height="40" rx="14" fill="url(#hinforme)"/>
+ <rect x="25" y="28" width="40" height="24" rx="9" fill="#0f1b33"/>
+ <g class="eyes"><rect x="33" y="35" width="7" height="10" rx="3.5" fill="#7ef0ff"/><rect x="50" y="35" width="7" height="10" rx="3.5" fill="#7ef0ff"/></g>
+ <rect x="22" y="64" width="46" height="36" rx="12" fill="url(#ginforme)" stroke="#d3dae8" stroke-width="2"/>
+ <circle cx="45" cy="80" r="7" fill="#1f8a5b" opacity=".9"/><circle cx="45" cy="80" r="3" fill="#fff" class="core"/>
+ <rect x="10" y="68" width="10" height="22" rx="5" fill="#1f8a5b" opacity=".85"/>
+ <g class="arm"><rect x="70" y="56" width="10" height="24" rx="5" fill="#1f8a5b" opacity=".85"/></g>
+ <g class="tool"><rect x="70" y="14" width="26" height="24" rx="3" fill="#fff" stroke="#1f8a5b" stroke-width="2.5"/><path d="M76 33v-6M83 33v-11M90 33v-8" stroke="#1f8a5b" stroke-width="3" stroke-linecap="round"/></g>
+ <rect x="29" y="100" width="10" height="9" rx="3" fill="#9aa6b8"/><rect x="51" y="100" width="10" height="9" rx="3" fill="#9aa6b8"/>
+</g></svg><div><h3>Robot Informe</h3><span class="free">Gratis con vuestra web</span><p>Cada mes os manda un resumen sencillo: visitas, llamadas, WhatsApp y peticiones que os ha traído la web.</p></div></article><article class="rb" style="--c:#e0662b"><svg class="bot" viewBox="0 0 110 120" aria-hidden="true" style="--d:0.70s">
+<defs><linearGradient id="gcitas" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e6ebf5"/></linearGradient>
+<linearGradient id="hcitas" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0662b"/><stop offset="1" stop-color="#e0662b" stop-opacity=".75"/></linearGradient></defs>
+<ellipse cx="45" cy="112" rx="26" ry="4.5" fill="#0f1b33" opacity=".12" class="shadow"/>
+<g class="body">
+ <line x1="45" y1="20" x2="45" y2="9" stroke="#e0662b" stroke-width="3" stroke-linecap="round"/><circle class="ant" cx="45" cy="7" r="4.5" fill="#e0662b"/>
+ <rect x="18" y="20" width="54" height="40" rx="14" fill="url(#hcitas)"/>
+ <rect x="25" y="28" width="40" height="24" rx="9" fill="#0f1b33"/>
+ <g class="eyes"><rect x="33" y="35" width="7" height="10" rx="3.5" fill="#7ef0ff"/><rect x="50" y="35" width="7" height="10" rx="3.5" fill="#7ef0ff"/></g>
+ <rect x="22" y="64" width="46" height="36" rx="12" fill="url(#gcitas)" stroke="#d3dae8" stroke-width="2"/>
+ <circle cx="45" cy="80" r="7" fill="#e0662b" opacity=".9"/><circle cx="45" cy="80" r="3" fill="#fff" class="core"/>
+ <rect x="10" y="68" width="10" height="22" rx="5" fill="#e0662b" opacity=".85"/>
+ <g class="arm"><rect x="70" y="56" width="10" height="24" rx="5" fill="#e0662b" opacity=".85"/></g>
+ <g class="tool"><rect x="70" y="16" width="26" height="22" rx="3" fill="#fff" stroke="#e0662b" stroke-width="2.5"/><path d="M70 23h26M76 12v7M90 12v7" stroke="#e0662b" stroke-width="2.5" stroke-linecap="round"/><circle cx="83" cy="31" r="2.6" fill="#e0662b"/></g>
+ <rect x="29" y="100" width="10" height="9" rx="3" fill="#9aa6b8"/><rect x="51" y="100" width="10" height="9" rx="3" fill="#9aa6b8"/>
+</g></svg><div><h3>Robot Citas</h3><span class="pr">5 €/mes</span><p>Vuestros clientes reservan día y hora en la web. A vosotros os llega la cita y a ellos la confirmación y un recordatorio el día antes.</p></div></article><article class="rb" style="--c:#d9a400"><svg class="bot" viewBox="0 0 110 120" aria-hidden="true" style="--d:1.05s">
+<defs><linearGradient id="gresenas" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e6ebf5"/></linearGradient>
+<linearGradient id="hresenas" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9a400"/><stop offset="1" stop-color="#d9a400" stop-opacity=".75"/></linearGradient></defs>
+<ellipse cx="45" cy="112" rx="26" ry="4.5" fill="#0f1b33" opacity=".12" class="shadow"/>
+<g class="body">
+ <line x1="45" y1="20" x2="45" y2="9" stroke="#d9a400" stroke-width="3" stroke-linecap="round"/><circle class="ant" cx="45" cy="7" r="4.5" fill="#d9a400"/>
+ <rect x="18" y="20" width="54" height="40" rx="14" fill="url(#hresenas)"/>
+ <rect x="25" y="28" width="40" height="24" rx="9" fill="#0f1b33"/>
+ <g class="eyes"><rect x="33" y="35" width="7" height="10" rx="3.5" fill="#7ef0ff"/><rect x="50" y="35" width="7" height="10" rx="3.5" fill="#7ef0ff"/></g>
+ <rect x="22" y="64" width="46" height="36" rx="12" fill="url(#gresenas)" stroke="#d3dae8" stroke-width="2"/>
+ <circle cx="45" cy="80" r="7" fill="#d9a400" opacity=".9"/><circle cx="45" cy="80" r="3" fill="#fff" class="core"/>
+ <rect x="10" y="68" width="10" height="22" rx="5" fill="#d9a400" opacity=".85"/>
+ <g class="arm"><rect x="70" y="56" width="10" height="24" rx="5" fill="#d9a400" opacity=".85"/></g>
+ <g class="tool"><path d="M83 12l4 8.4 9 1.1-6.6 6.1 1.7 8.9L83 32.2l-8.1 4.3 1.7-8.9-6.6-6.1 9-1.1z" fill="#fff" stroke="#d9a400" stroke-width="2.5" stroke-linejoin="round"/></g>
+ <rect x="29" y="100" width="10" height="9" rx="3" fill="#9aa6b8"/><rect x="51" y="100" width="10" height="9" rx="3" fill="#9aa6b8"/>
+</g></svg><div><h3>Robot Reseñas</h3><span class="pr">5 €/mes</span><p>Al día siguiente de cada cita, pide al cliente una reseña en Google con el enlace directo. Más estrellas sin acordaros vosotros.</p></div></article><article class="rb" style="--c:#7a4fd6"><svg class="bot" viewBox="0 0 110 120" aria-hidden="true" style="--d:0.00s">
+<defs><linearGradient id="gpresupuestos" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e6ebf5"/></linearGradient>
+<linearGradient id="hpresupuestos" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a4fd6"/><stop offset="1" stop-color="#7a4fd6" stop-opacity=".75"/></linearGradient></defs>
+<ellipse cx="45" cy="112" rx="26" ry="4.5" fill="#0f1b33" opacity=".12" class="shadow"/>
+<g class="body">
+ <line x1="45" y1="20" x2="45" y2="9" stroke="#7a4fd6" stroke-width="3" stroke-linecap="round"/><circle class="ant" cx="45" cy="7" r="4.5" fill="#7a4fd6"/>
+ <rect x="18" y="20" width="54" height="40" rx="14" fill="url(#hpresupuestos)"/>
+ <rect x="25" y="28" width="40" height="24" rx="9" fill="#0f1b33"/>
+ <g class="eyes"><rect x="33" y="35" width="7" height="10" rx="3.5" fill="#7ef0ff"/><rect x="50" y="35" width="7" height="10" rx="3.5" fill="#7ef0ff"/></g>
+ <rect x="22" y="64" width="46" height="36" rx="12" fill="url(#gpresupuestos)" stroke="#d3dae8" stroke-width="2"/>
+ <circle cx="45" cy="80" r="7" fill="#7a4fd6" opacity=".9"/><circle cx="45" cy="80" r="3" fill="#fff" class="core"/>
+ <rect x="10" y="68" width="10" height="22" rx="5" fill="#7a4fd6" opacity=".85"/>
+ <g class="arm"><rect x="70" y="56" width="10" height="24" rx="5" fill="#7a4fd6" opacity=".85"/></g>
+ <g class="tool"><path d="M72 12h16l8 8v18H72z" fill="#fff" stroke="#7a4fd6" stroke-width="2.5" stroke-linejoin="round"/><path d="M77 24h13M77 30h9" stroke="#7a4fd6" stroke-width="2.5" stroke-linecap="round"/></g>
+ <rect x="29" y="100" width="10" height="9" rx="3" fill="#9aa6b8"/><rect x="51" y="100" width="10" height="9" rx="3" fill="#9aa6b8"/>
+</g></svg><div><h3>Robot Presupuestos</h3><span class="pr">5 €/mes</span><p>Un formulario hecho para vuestro sector (reparaciones, encargos, tartas…) que os llega ordenado, con copia para el cliente.</p></div></article><article class="rb" style="--c:#14929c"><svg class="bot" viewBox="0 0 110 120" aria-hidden="true" style="--d:0.35s">
+<defs><linearGradient id="gasistente" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e6ebf5"/></linearGradient>
+<linearGradient id="hasistente" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14929c"/><stop offset="1" stop-color="#14929c" stop-opacity=".75"/></linearGradient></defs>
+<ellipse cx="45" cy="112" rx="26" ry="4.5" fill="#0f1b33" opacity=".12" class="shadow"/>
+<g class="body">
+ <line x1="45" y1="20" x2="45" y2="9" stroke="#14929c" stroke-width="3" stroke-linecap="round"/><circle class="ant" cx="45" cy="7" r="4.5" fill="#14929c"/>
+ <rect x="18" y="20" width="54" height="40" rx="14" fill="url(#hasistente)"/>
+ <rect x="25" y="28" width="40" height="24" rx="9" fill="#0f1b33"/>
+ <g class="eyes"><rect x="33" y="35" width="7" height="10" rx="3.5" fill="#7ef0ff"/><rect x="50" y="35" width="7" height="10" rx="3.5" fill="#7ef0ff"/></g>
+ <rect x="22" y="64" width="46" height="36" rx="12" fill="url(#gasistente)" stroke="#d3dae8" stroke-width="2"/>
+ <circle cx="45" cy="80" r="7" fill="#14929c" opacity=".9"/><circle cx="45" cy="80" r="3" fill="#fff" class="core"/>
+ <rect x="10" y="68" width="10" height="22" rx="5" fill="#14929c" opacity=".85"/>
+ <g class="arm"><rect x="70" y="56" width="10" height="24" rx="5" fill="#14929c" opacity=".85"/></g>
+ <g class="tool"><path d="M70 16h26a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H82l-7 5v-5h-5a3 3 0 0 1-3-3V19a3 3 0 0 1 3-3z" fill="#fff" stroke="#14929c" stroke-width="2.5" stroke-linejoin="round"/><circle cx="77" cy="25" r="2" fill="#14929c"/><circle cx="83" cy="25" r="2" fill="#14929c"/><circle cx="89" cy="25" r="2" fill="#14929c"/></g>
+ <rect x="29" y="100" width="10" height="9" rx="3" fill="#9aa6b8"/><rect x="51" y="100" width="10" height="9" rx="3" fill="#9aa6b8"/>
+</g></svg><div><h3>Robot Asistente</h3><span class="pr">5 €/mes</span><p>Una burbuja en la web que responde al momento, a cualquier hora, lo que más os preguntan: horario, servicios, precios orientativos y cómo llegar.</p></div></article><article class="rb" style="--c:#c2577f"><svg class="bot" viewBox="0 0 110 120" aria-hidden="true" style="--d:0.70s">
+<defs><linearGradient id="gfestivos" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e6ebf5"/></linearGradient>
+<linearGradient id="hfestivos" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c2577f"/><stop offset="1" stop-color="#c2577f" stop-opacity=".75"/></linearGradient></defs>
+<ellipse cx="45" cy="112" rx="26" ry="4.5" fill="#0f1b33" opacity=".12" class="shadow"/>
+<g class="body">
+ <line x1="45" y1="20" x2="45" y2="9" stroke="#c2577f" stroke-width="3" stroke-linecap="round"/><circle class="ant" cx="45" cy="7" r="4.5" fill="#c2577f"/>
+ <rect x="18" y="20" width="54" height="40" rx="14" fill="url(#hfestivos)"/>
+ <rect x="25" y="28" width="40" height="24" rx="9" fill="#0f1b33"/>
+ <g class="eyes"><rect x="33" y="35" width="7" height="10" rx="3.5" fill="#7ef0ff"/><rect x="50" y="35" width="7" height="10" rx="3.5" fill="#7ef0ff"/></g>
+ <rect x="22" y="64" width="46" height="36" rx="12" fill="url(#gfestivos)" stroke="#d3dae8" stroke-width="2"/>
+ <circle cx="45" cy="80" r="7" fill="#c2577f" opacity=".9"/><circle cx="45" cy="80" r="3" fill="#fff" class="core"/>
+ <rect x="10" y="68" width="10" height="22" rx="5" fill="#c2577f" opacity=".85"/>
+ <g class="arm"><rect x="70" y="56" width="10" height="24" rx="5" fill="#c2577f" opacity=".85"/></g>
+ <g class="tool"><circle cx="83" cy="25" r="7" fill="#fff" stroke="#c2577f" stroke-width="2.5"/><path d="M83 11v4M83 35v4M69 25h4M93 25h4M73 15l3 3M90 32l3 3M73 35l3-3M90 18l3-3" stroke="#c2577f" stroke-width="2.5" stroke-linecap="round"/></g>
+ <rect x="29" y="100" width="10" height="9" rx="3" fill="#9aa6b8"/><rect x="51" y="100" width="10" height="9" rx="3" fill="#9aa6b8"/>
+</g></svg><div><h3>Robot Calendario</h3><span class="pr">5 €/mes</span><p>Cambia la web solo: avisos de festivos, horario de verano, «cerrado por vacaciones» y ofertas de temporada.</p></div></article><article class="rb" style="--c:#4a6078"><svg class="bot" viewBox="0 0 110 120" aria-hidden="true" style="--d:1.05s">
+<defs><linearGradient id="gcontactos" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e6ebf5"/></linearGradient>
+<linearGradient id="hcontactos" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a6078"/><stop offset="1" stop-color="#4a6078" stop-opacity=".75"/></linearGradient></defs>
+<ellipse cx="45" cy="112" rx="26" ry="4.5" fill="#0f1b33" opacity=".12" class="shadow"/>
+<g class="body">
+ <line x1="45" y1="20" x2="45" y2="9" stroke="#4a6078" stroke-width="3" stroke-linecap="round"/><circle class="ant" cx="45" cy="7" r="4.5" fill="#4a6078"/>
+ <rect x="18" y="20" width="54" height="40" rx="14" fill="url(#hcontactos)"/>
+ <rect x="25" y="28" width="40" height="24" rx="9" fill="#0f1b33"/>
+ <g class="eyes"><rect x="33" y="35" width="7" height="10" rx="3.5" fill="#7ef0ff"/><rect x="50" y="35" width="7" height="10" rx="3.5" fill="#7ef0ff"/></g>
+ <rect x="22" y="64" width="46" height="36" rx="12" fill="url(#gcontactos)" stroke="#d3dae8" stroke-width="2"/>
+ <circle cx="45" cy="80" r="7" fill="#4a6078" opacity=".9"/><circle cx="45" cy="80" r="3" fill="#fff" class="core"/>
+ <rect x="10" y="68" width="10" height="22" rx="5" fill="#4a6078" opacity=".85"/>
+ <g class="arm"><rect x="70" y="56" width="10" height="24" rx="5" fill="#4a6078" opacity=".85"/></g>
+ <g class="tool"><path d="M72 14h20a4 4 0 0 1 4 4v20H76a4 4 0 0 1-4-4z" fill="#fff" stroke="#4a6078" stroke-width="2.5" stroke-linejoin="round"/><path d="M78 22h12M78 28h8" stroke="#4a6078" stroke-width="2.5" stroke-linecap="round"/></g>
+ <rect x="29" y="100" width="10" height="9" rx="3" fill="#9aa6b8"/><rect x="51" y="100" width="10" height="9" rx="3" fill="#9aa6b8"/>
+</g></svg><div><h3>Robot Agenda</h3><span class="pr">5 €/mes</span><p>Guarda todas las peticiones y citas en una lista que podéis descargar cuando queráis. Ningún cliente se pierde.</p></div></article><article class="rb" style="--c:#c43b3b"><svg class="bot" viewBox="0 0 110 120" aria-hidden="true" style="--d:0.00s">
+<defs><linearGradient id="gvigilante" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e6ebf5"/></linearGradient>
+<linearGradient id="hvigilante" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c43b3b"/><stop offset="1" stop-color="#c43b3b" stop-opacity=".75"/></linearGradient></defs>
+<ellipse cx="45" cy="112" rx="26" ry="4.5" fill="#0f1b33" opacity=".12" class="shadow"/>
+<g class="body">
+ <line x1="45" y1="20" x2="45" y2="9" stroke="#c43b3b" stroke-width="3" stroke-linecap="round"/><circle class="ant" cx="45" cy="7" r="4.5" fill="#c43b3b"/>
+ <rect x="18" y="20" width="54" height="40" rx="14" fill="url(#hvigilante)"/>
+ <rect x="25" y="28" width="40" height="24" rx="9" fill="#0f1b33"/>
+ <g class="eyes"><rect x="33" y="35" width="7" height="10" rx="3.5" fill="#7ef0ff"/><rect x="50" y="35" width="7" height="10" rx="3.5" fill="#7ef0ff"/></g>
+ <rect x="22" y="64" width="46" height="36" rx="12" fill="url(#gvigilante)" stroke="#d3dae8" stroke-width="2"/>
+ <circle cx="45" cy="80" r="7" fill="#c43b3b" opacity=".9"/><circle cx="45" cy="80" r="3" fill="#fff" class="core"/>
+ <rect x="10" y="68" width="10" height="22" rx="5" fill="#c43b3b" opacity=".85"/>
+ <g class="arm"><rect x="70" y="56" width="10" height="24" rx="5" fill="#c43b3b" opacity=".85"/></g>
+ <g class="tool"><path d="M67 25s6-10 16-10 16 10 16 10-6 10-16 10-16-10-16-10z" fill="#fff" stroke="#c43b3b" stroke-width="2.5" stroke-linejoin="round"/><circle cx="83" cy="25" r="4.5" fill="#c43b3b"/></g>
+ <rect x="29" y="100" width="10" height="9" rx="3" fill="#9aa6b8"/><rect x="51" y="100" width="10" height="9" rx="3" fill="#9aa6b8"/>
+</g></svg><div><h3>Robot Vigilante</h3><span class="pr">5 €/mes</span><p>Vigila vuestra web y vuestra ficha de Google: os avisa si la web falla o si entra una reseña mala para que contestéis rápido.</p></div></article></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Precios al mes</h2>
+  <div class="prices">
+    <div class="pc"><h3>1 robot</h3><div class="big">5 €<small>/mes</small></div><ul><li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>El que queráis</li><li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Primer mes gratis</li></ul><a class="btn b2" href="#pedir" data-pack="1">Elegir</a></div>
+    <div class="pc"><h3>Pack 3 robots</h3><div class="big">12 €<small>/mes</small></div><ul><li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>3 robots a elegir</li><li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Primer mes gratis</li></ul><a class="btn b2" href="#pedir" data-pack="3">Elegir</a></div>
+    <div class="pc top"><span class="tag">El más elegido</span><h3>Pack 5 robots</h3><div class="big">15 €<small>/mes</small></div><ul><li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>5 robots a elegir</li><li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Sale a 3 € cada robot</li><li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Primer mes gratis</li></ul><a class="btn b1" href="#pedir" data-pack="5">Elegir</a></div>
+    <div class="pc"><h3>Mantenimiento</h3><div class="big">15 €<small>/mes</small></div><ul><li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Cambios de horarios, textos, fotos y precios</li><li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Lo hacemos nosotros</li></ul><a class="btn b2" href="#pedir" data-pack="mant">Elegir</a></div>
   </div>
+  <p class="note" style="margin-top:16px">Precios + IVA. Sin permanencia: podéis quitar un robot cuando queráis. El Robot Respuesta y el Robot Informe vienen gratis con toda web de MejoraPaginas.</p>
 </div></section>
 
 <section id="pedir"><div class="wrap">
-  <h3 class="t">Elegid lo que queréis y nos ponemos con ello</h3>
+  <h2>Elegid vuestros robots</h2>
   <form id="a-form" class="fbox">
     <div class="g2">
       <label>Vuestro nombre<input name="nombre" required autocomplete="name"></label>
@@ -90,30 +260,33 @@ footer{padding:30px 0;text-align:center;color:var(--muted);font-size:14px}
       <label>Email<input name="email" type="email" required autocomplete="email"></label>
       <label>Teléfono<input name="telefono" type="tel" autocomplete="tel"></label>
     </div>
-    <p class="lbl">¿Qué automatizaciones queréis?</p>
-    <div class="cks"><label class="ck"><input type="checkbox" name="auto" value="resenas"> Más reseñas en Google</label><label class="ck"><input type="checkbox" name="auto" value="whatsapp"> WhatsApp que contesta solo</label><label class="ck"><input type="checkbox" name="auto" value="citas"> Citas desde la web</label><label class="ck"><input type="checkbox" name="auto" value="contactos"> Contactos ordenados</label><label class="ck"><input type="checkbox" name="auto" value="posts"> Ficha de Google activa</label><label class="ck"><input type="checkbox" name="auto" value="informe"> Informe mensual</label></div>
-    <label>Plan<select name="plan"><option value="">Aún no lo sé</option><option value="mant">Mantenimiento</option><option value="crece">Plan Crece</option><option value="completo">Plan Completo</option></select></label>
-    <label>¿Algo más que queráis automatizar?<textarea name="mensaje" rows="3" placeholder="Contadnos qué tarea os quita más tiempo"></textarea></label>
+    <p class="lbl">¿Qué robots queréis?</p>
+    <div class="cks"><label class="ck fr"><input type="checkbox" name="auto" value="respuesta" checked disabled> Robot Respuesta · gratis</label><label class="ck fr"><input type="checkbox" name="auto" value="informe" checked disabled> Robot Informe · gratis</label><label class="ck"><input type="checkbox" name="auto" value="citas"> Robot Citas</label><label class="ck"><input type="checkbox" name="auto" value="resenas"> Robot Reseñas</label><label class="ck"><input type="checkbox" name="auto" value="presupuestos"> Robot Presupuestos</label><label class="ck"><input type="checkbox" name="auto" value="asistente"> Robot Asistente</label><label class="ck"><input type="checkbox" name="auto" value="festivos"> Robot Calendario</label><label class="ck"><input type="checkbox" name="auto" value="contactos"> Robot Agenda</label><label class="ck"><input type="checkbox" name="auto" value="vigilante"> Robot Vigilante</label></div>
+    <label class="ck" style="display:flex;flex-direction:row;font-weight:500"><input type="checkbox" name="mant" value="1" style="width:20px;height:20px"> Además, quiero el mantenimiento (15 €/mes)</label>
+    <p class="sum" id="a-sum">Elegid los robots y os decimos el precio.</p>
+    <label>¿Alguna tarea más que os gustaría que hiciera un robot?<textarea name="mensaje" rows="3" placeholder="Contadnos qué os quita más tiempo"></textarea></label>
     <input name="empresa-web" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
     <button class="btn b1" type="submit">Enviar</button>
     <p class="st" id="a-st" role="status"></p>
   </form>
 </div></section>
 
-<section><div class="wrap"><p class="note">Sin permanencia: podéis darlo de baja cuando queráis y la web sigue siendo vuestra. Si lo dejáis, os la pasamos a vuestra cuenta sin coste.</p></div></section>
-
-<footer><a href="/">MejoraPaginas</a> · Webs para negocios locales de toda España</footer>
+<footer><a href="/">MejoraPaginas</a> · Webs y Pequerobots para negocios locales de toda España</footer>
 <script>
 (function(){var f=document.getElementById('a-form');if(!f)return;
-[].forEach.call(document.querySelectorAll('[data-plan]'),function(a){a.addEventListener('click',function(){f.elements.plan.value=a.getAttribute('data-plan')})});
+function paid(){return [].slice.call(f.querySelectorAll('input[name=auto]:checked:not(:disabled)')).map(function(i){return i.value})}
+function price(n){return n>=5?15+5*(n-5):n>=3?Math.min(12+5*(n-3),15):5*n}
+function upd(){var n=paid().length,p=price(n)+(f.elements.mant.checked?15:0),s=document.getElementById('a-sum');
+  s.textContent=n||f.elements.mant.checked?(n+(n===1?' robot':' robots')+(f.elements.mant.checked?' + mantenimiento':'')+': '+p+' €/mes + IVA'+(n?' · el primer mes de los robots, gratis':'')):'Elegid los robots y os decimos el precio.'}
+f.addEventListener('change',upd);
+[].forEach.call(document.querySelectorAll('[data-pack]'),function(a){a.addEventListener('click',function(){if(a.getAttribute('data-pack')==='mant'){f.elements.mant.checked=true;upd()}})});
 f.addEventListener('submit',function(e){e.preventDefault();var st=document.getElementById('a-st');
   if(f.elements['empresa-web'].value){st.className='st ok';st.textContent='Recibido.';return}
-  var autos=[].slice.call(f.querySelectorAll('input[name=auto]:checked')).map(function(i){return i.value});
-  if(!autos.length&&!f.elements.mensaje.value.trim()){st.className='st err';st.textContent='Marcad al menos una automatización o contadnos qué necesitáis.';return}
-  var d={nombre:f.elements.nombre.value.trim().slice(0,200),negocio:f.elements.negocio.value.trim().slice(0,200),email:f.elements.email.value.trim().slice(0,200),telefono:f.elements.telefono.value.trim().slice(0,40),plan:f.elements.plan.value,autos:autos.join(','),mensaje:f.elements.mensaje.value.trim().slice(0,1000)};
-  if(!window.posthog){st.className='st err';st.textContent='No se ha podido enviar. Escribidnos por WhatsApp, por favor.';return}
-  posthog.capture('automatizaciones_pedidas',d);if(window.gtag)gtag('event','generate_lead',{form_name:'automatizaciones'});
-  st.className='st ok';st.textContent='¡Recibido! Os escribimos muy pronto para ponerlas en marcha.';f.reset()});
+  var autos=paid();if(!autos.length&&!f.elements.mant.checked&&!f.elements.mensaje.value.trim()){st.className='st err';st.textContent='Elegid al menos un robot o contadnos qué necesitáis.';return}
+  var n=autos.length,d={nombre:f.elements.nombre.value.trim().slice(0,200),negocio:f.elements.negocio.value.trim().slice(0,200),email:f.elements.email.value.trim().slice(0,200),telefono:f.elements.telefono.value.trim().slice(0,40),plan:f.elements.mant.checked?'mant':'',autos:autos.join(','),precio:price(n)+(f.elements.mant.checked?15:0),mensaje:f.elements.mensaje.value.trim().slice(0,1000)};
+  if(!window.posthog){st.className='st err';st.textContent='No se ha podido enviar. Escribidnos por WhatsApp al 634 045 679, por favor.';return}
+  posthog.capture('automatizaciones_pedidas',d);if(window.gtag)gtag('event','generate_lead',{form_name:'robots'});
+  st.className='st ok';st.textContent='¡Recibido! Os escribimos muy pronto para poner vuestros robots a trabajar.';f.reset();upd()});
 })();
 </script>
 <script src="/ph.js" defer></script>
