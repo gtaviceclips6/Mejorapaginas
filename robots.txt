@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /demo/
+Disallow: /d/
+Disallow: /robots/
 Sitemap: https://mejorapaginas.com/sitemap.xml
