@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#2445d4">
+<title>Mi panel · Pequerobots</title>
+<style>
+:root{--c:#2445d4;--ink:#0f1b33;--mut:#55607a;--bg:#f3f5fb;--line:#e1e6f2;--ok:#1f8a5b;--warn:#c43b3b}
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45;padding-bottom:40px}
+header{background:var(--c);color:#fff;padding:18px 16px 54px}
+.top{max-width:760px;margin:auto;display:flex;align-items:center;gap:12px}
+.top svg{width:46px;height:46px;flex:none}.top h1{font-size:20px}.top p{opacity:.85;font-size:14px}
+main{max-width:760px;margin:-40px auto 0;padding:0 12px;display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:0 8px 24px #0f1b330b}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.kpi{background:var(--bg);border-radius:14px;padding:10px;text-align:center}
+.kpi b{display:block;font-size:24px;color:var(--c)}.kpi span{font-size:12.5px;color:var(--mut)}
+.h2{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:6px}.h2 h2{font-size:17px}.h2 small{color:var(--mut)}
+.tabs{display:flex;gap:6px;overflow-x:auto}.tab{border:1.5px solid var(--line);background:#fff;border-radius:20px;padding:8px 13px;font:inherit;font-weight:700;font-size:14px;cursor:pointer;white-space:nowrap;color:var(--ink)}
+.tab.on{background:var(--ink);border-color:var(--ink);color:#fff}.tab i{font-style:normal;background:var(--warn);color:#fff;border-radius:10px;padding:0 6px;margin-left:5px;font-size:12px}
+.it{border-top:1px solid var(--line);padding:14px 0;display:grid;gap:6px}.it:first-child{border-top:0}
+.it .w{font-weight:800;font-size:16px}.it .n{font-weight:700}.tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:10px;background:var(--bg);color:var(--mut);margin-right:6px}
+.tag.cita{background:#2445d414;color:var(--c)}.tag.presupuesto{background:#7a4fd61a;color:#7a4fd6}.tag.contacto{background:#1f8a5b1a;color:var(--ok)}.tag.nueva{background:#c43b3b14;color:var(--warn)}
+.msg{background:var(--bg);border-radius:12px;padding:10px;white-space:pre-line;font-size:14.5px}.f{font-size:14px;color:var(--mut)}
+.acts{display:flex;flex-wrap:wrap;gap:6px}.b{border:0;border-radius:11px;padding:9px 12px;font:inherit;font-weight:700;font-size:14px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.b.p{background:var(--c);color:#fff}.b.wa{background:#25d366;color:#fff}.b.g{background:var(--bg);color:var(--ink)}.b.r{background:#c43b3b14;color:var(--warn)}
+.empty{color:var(--mut);text-align:center;padding:18px 0}.st{font-size:14px;color:var(--mut)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;background:var(--ok)}.dot.ko{background:var(--warn)}
+.foot{text-align:center;font-size:13px;color:var(--mut)}.foot a{color:var(--c);font-weight:700}
+@media(max-width:420px){.kpis{grid-template-columns:repeat(3,1fr)}.kpi b{font-size:20px}}
+</style></head><body>
+<header><div class="top">
+<svg viewBox="0 0 64 64" aria-hidden="true"><line x1="32" y1="10" x2="32" y2="4" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="4" r="3" fill="#fff"/><rect x="12" y="10" width="40" height="30" rx="11" fill="#fff"/><rect x="17" y="16" width="30" height="18" rx="7" fill="#0f1b33"/><rect x="23" y="21" width="5" height="8" rx="2.5" fill="#7ef0ff"/><rect x="36" y="21" width="5" height="8" rx="2.5" fill="#7ef0ff"/><rect x="18" y="43" width="28" height="17" rx="7" fill="#fff" opacity=".9"/></svg>
+<div><h1 id="t">Mi panel</h1><p>Lo que han traído vuestros Pequerobots</p></div></div></header>
+<main id="m"><div class="card"><p class="st">Cargando…</p></div></main>
+<script>
+(function(){
+  var API="https://dhodxjhmxgnpaoseauvr.supabase.co/functions/v1/robots";
+  var q=new URLSearchParams(location.search),S=q.get("s")||"",K=q.get("k")||"",m=document.getElementById("m"),tab="proximas",D=null;
+  function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+  function post(a,b){b.site=S;b.key=K;return fetch(API+"?a="+a,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(b)}).then(function(r){return r.json()})}
+  function phoneBtns(e){var p=String(e.phone||"").replace(/[^\d+]/g,""),o="";
+    if(p)o+='<a class="b p" href="tel:'+esc(p)+'">Llamar</a>';
+    var mob=p.replace(/^(\+?34)/,"");if(/^[67]\d{8}$/.test(mob))o+='<a class="b wa" href="https://wa.me/34'+mob+'?text='+encodeURIComponent("Hola "+(e.name||"")+", os escribimos de "+(D.site.name||"")+". ")+'" target="_blank" rel="noopener">WhatsApp</a>';
+    if(e.email)o+='<a class="b g" href="mailto:'+esc(e.email)+'">Email</a>';return o}
+  function item(e){
+    var fields=e.fields?Object.keys(e.fields).map(function(k){return esc(k)+": <b>"+esc(e.fields[k])+"</b>"}).join(" · "):"";
+    var label={cita:"Cita",presupuesto:"Presupuesto",contacto:"Mensaje"}[e.kind]||e.kind;
+    var acts=phoneBtns(e);
+    if(e.kind==="cita"){if(e.status!=="cancelada"&&e.status!=="hecha")acts+='<button class="b g" data-s="hecha" data-id="'+e.id+'">Hecha ✓</button><button class="b r" data-s="cancelada" data-id="'+e.id+'">Cancelar</button>'}
+    else if(e.status==="nueva")acts+='<button class="b g" data-s="contestada" data-id="'+e.id+'">Ya contestado ✓</button>';
+    return '<div class="it"><div><span class="tag '+e.kind+'">'+label+'</span>'+(e.status==="nueva"&&e.kind!=="cita"?'<span class="tag nueva">Sin contestar</span>':e.status!=="nueva"?'<span class="tag">'+esc(e.status)+'</span>':"")+'<span class="f">'+esc(e.hace)+'</span></div>'+
+      (e.cuando?'<div class="w">'+esc(e.cuando)+'</div>':"")+'<div class="n">'+esc(e.name)+(e.phone?' · '+esc(e.phone):"")+'</div>'+
+      (fields?'<div class="f">'+fields+'</div>':"")+(e.message?'<div class="msg">'+esc(e.message)+'</div>':"")+'<div class="acts">'+acts+'</div></div>'}
+  function render(){
+    var now=Date.now(),E=D.entries||[];
+    var prox=E.filter(function(e){return e.kind==="cita"&&e.status!=="cancelada"&&new Date(e.appt_at).getTime()>now-3600e3}).sort(function(a,b){return new Date(a.appt_at)-new Date(b.appt_at)});
+    var msgs=E.filter(function(e){return e.kind!=="cita"});
+    var pend=msgs.filter(function(e){return e.status==="nueva"}).length;
+    var past=E.filter(function(e){return e.kind==="cita"&&(e.status==="cancelada"||new Date(e.appt_at).getTime()<=now-3600e3)});
+    var M=D.mes||{},v=D.vigilante,r=D.site.robots||[];
+    var list=tab==="proximas"?prox:tab==="mensajes"?msgs:past;
+    m.innerHTML='<div class="card"><div class="h2"><h2>Este mes</h2><small>'+new Date().toLocaleDateString("es-ES",{month:"long"})+'</small></div><div class="kpis">'+
+      '<div class="kpi"><b>'+(M.visita||0)+'</b><span>visitas</span></div><div class="kpi"><b>'+(M.llamada||0)+'</b><span>llamadas</span></div><div class="kpi"><b>'+(M.whatsapp||0)+'</b><span>WhatsApp</span></div>'+
+      (r.indexOf("citas")>=0?'<div class="kpi"><b>'+(M.cita||0)+'</b><span>citas</span></div>':"")+'<div class="kpi"><b>'+(M.contacto||0)+'</b><span>mensajes</span></div>'+
+      (r.indexOf("presupuestos")>=0?'<div class="kpi"><b>'+(M.presupuesto||0)+'</b><span>presupuestos</span></div>':"")+'</div>'+
+      (v?'<p class="st" style="margin-top:10px"><span class="dot'+(v.ok?"":" ko")+'"></span>'+(v.ok?"Vuestra web funciona bien":"Vuestra web ha dado un fallo: lo estamos mirando")+' · revisada '+new Date(v.at).toLocaleTimeString("es-ES",{hour:"2-digit",minute:"2-digit"})+'</p>':"")+'</div>'+
+      '<div class="card"><div class="tabs">'+(r.indexOf("citas")>=0?'<button class="tab'+(tab==="proximas"?" on":"")+'" data-t="proximas">Próximas citas'+(prox.length?"<i>"+prox.length+"</i>":"")+'</button>':"")+
+      '<button class="tab'+(tab==="mensajes"?" on":"")+'" data-t="mensajes">Mensajes'+(pend?"<i>"+pend+"</i>":"")+'</button>'+(r.indexOf("citas")>=0?'<button class="tab'+(tab==="pasadas"?" on":"")+'" data-t="pasadas">Citas pasadas</button>':"")+'</div>'+
+      (list.length?list.map(item).join(""):'<p class="empty">'+(tab==="proximas"?"No hay citas próximas.":tab==="mensajes"?"Todavía no hay mensajes.":"Nada por aquí.")+'</p>')+'</div>'+
+      '<p class="foot"><a href="'+esc(D.csv)+'">Descargar todo en una hoja (Excel)</a><br>Se actualiza solo cada minuto · Guardad esta página en la pantalla de inicio del móvil</p>';
+  }
+  function load(){post("panel",{}).then(function(j){
+    if(!j.ok){m.innerHTML='<div class="card"><h2>Enlace no válido</h2><p class="st">Pedid de nuevo el enlace de vuestro panel a MejoraPaginas.</p></div>';return}
+    D=j;document.getElementById("t").textContent=j.site.name;document.title=j.site.name+" · Mi panel";
+    if(tab==="proximas"&&(j.site.robots||[]).indexOf("citas")<0)tab="mensajes";render()
+  }).catch(function(){if(!D)m.innerHTML='<div class="card"><p class="st">Sin conexión. Volved a intentarlo en un momento.</p></div>'})}
+  m.addEventListener("click",function(e){
+    var t=e.target.closest("[data-t]");if(t){tab=t.getAttribute("data-t");render();return}
+    var b=e.target.closest("[data-s]");if(!b)return;
+    var s=b.getAttribute("data-s");if(s==="cancelada"&&!confirm("¿Cancelar esta cita? El hueco quedará libre."))return;
+    b.disabled=true;post("panel-set",{id:+b.getAttribute("data-id"),status:s}).then(load)});
+  if(!/^[a-z0-9-]{2,60}$/.test(S)||!K){m.innerHTML='<div class="card"><h2>Enlace no válido</h2></div>';return}
+  load();setInterval(function(){if(document.visibilityState==="visible")load()},60000);
+})();
+</script>
+</body></html>

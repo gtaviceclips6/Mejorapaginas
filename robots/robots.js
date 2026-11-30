@@ -278,6 +278,23 @@
     if (r.indexOf("festivos") >= 0) calendario(cfg);
     if (r.indexOf("asistente") >= 0) asistente(cfg);
   }
-  function boot() { getJSON("a=config&site=" + SITE).then(start).catch(function () {}); }
+  // ---------- Robot Informe: cuenta visitas y clics en Llamar / WhatsApp ----------
+  function hit(t) {
+    try {
+      var b = JSON.stringify({ site: SITE, t: t });
+      if (navigator.sendBeacon) navigator.sendBeacon(API + "?a=hit", new Blob([b], { type: "text/plain" }));
+      else fetch(API + "?a=hit", { method: "POST", body: b, keepalive: true });
+    } catch (e) {}
+  }
+  function informe() {
+    try { if (!sessionStorage.getItem("mprb-v")) { sessionStorage.setItem("mprb-v", "1"); hit("visita"); } } catch (e) { hit("visita"); }
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest("a[href]"); if (!a) return;
+      var h = a.getAttribute("href") || "";
+      if (/^tel:/i.test(h)) hit("llamada");
+      else if (/wa\.me|whatsapp\.com|api\.whatsapp/i.test(h)) hit("whatsapp");
+    }, true);
+  }
+  function boot() { informe(); getJSON("a=config&site=" + SITE).then(start).catch(function () {}); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot); else boot();
 })();
