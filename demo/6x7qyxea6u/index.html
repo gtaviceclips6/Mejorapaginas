@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><script async src="https://www.googletagmanager.com/gtag/js?id=G-NR6P39ZSTB"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NR6P39ZSTB');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vino A Tu Gusto · Bar de vinos en Valladolid</title>
+<meta name="description" content="Vino A Tu Gusto, bar de vinos en Calle Tahonas 3, Valladolid. Vinos por copa, tapas y grupos. Apto para niños, wifi y pago con tarjeta.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--vino:#6b1e2e;--vino2:#4a1220;--oro:#c9a35a;--crema:#f8f2e9;--tinta:#2a1a1d;--gris:#6f5f62}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;color:var(--tinta);background:var(--crema);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.demo-bar{background:#1b1012;color:#e9d9b8;font-size:12px;text-align:center;padding:6px 12px;letter-spacing:.02em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:10;background:rgba(248,242,233,.94);backdrop-filter:blur(8px);border-bottom:1px solid #eadfcd}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+.logo{font-family:'Playfair Display',serif;font-size:22px;color:var(--vino);font-weight:700}
+.menu{display:flex;gap:22px;font-size:14px;font-weight:500}
+.menu a:hover{color:var(--vino)}
+.top-tel{font-weight:600;color:var(--vino);font-size:14px;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:600;font-size:15px;border:2px solid transparent;transition:transform .2s,box-shadow .2s;cursor:pointer}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(74,18,32,.25)}
+.btn-p{background:var(--vino);color:#fff}
+.btn-o{border-color:var(--vino);color:var(--vino);background:transparent}
+.btn-w{background:#1f8f4e;color:#fff}
+.btn-s{padding:8px 16px;font-size:13px}
+.hero{background:radial-gradient(circle at 80% 30%,#7d2638 0,#4a1220 55%,#2b0a12 100%);color:#fff;padding:64px 0 72px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.kicker{color:var(--oro);text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:600}
+h1{font-family:'Playfair Display',serif;font-size:clamp(34px,5vw,56px);line-height:1.1;margin:12px 0 16px}
+.hero p{color:#ecdcdf;max-width:520px;font-size:17px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .btn-o{border-color:#e9d9b8;color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{border:1px solid rgba(233,217,184,.4);border-radius:999px;padding:5px 12px;font-size:13px;color:#e9d9b8}
+.hero svg{width:100%;max-width:460px;justify-self:center;filter:drop-shadow(0 30px 40px rgba(0,0,0,.4))}
+section{padding:72px 0}
+h2{font-family:'Playfair Display',serif;font-size:clamp(28px,3.6vw,40px);color:var(--vino2);margin-bottom:10px}
+.lead{color:var(--gris);max-width:620px;margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #eadfcd;border-radius:18px;padding:26px;box-shadow:0 6px 18px rgba(74,18,32,.05)}
+.card svg{width:44px;height:44px;stroke:var(--vino);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p{color:var(--gris);font-size:15px}
+.note{font-size:12px;color:var(--gris);margin-top:16px;font-style:italic}
+.lines{background:#fff}
+.lines .grid{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.line{border-radius:20px;overflow:hidden;background:var(--crema);border:1px solid #eadfcd}
+.line svg{display:block;width:100%;height:auto;background:linear-gradient(160deg,#5a1726,#2b0a12)}
+.line div{padding:20px 24px}
+.why{background:var(--vino2);color:#fff}
+.why h2{color:#fff}.why .lead{color:#e3cdd2}
+.why .card{background:rgba(255,255,255,.06);border-color:rgba(233,217,184,.2);box-shadow:none}
+.why .card svg{stroke:var(--oro)}.why .card p{color:#e3cdd2}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.info li{list-style:none;display:flex;gap:12px;padding:12px 0;border-bottom:1px solid #eadfcd}
+.info svg{width:22px;height:22px;flex:none;stroke:var(--vino);fill:none;stroke-width:1.8;margin-top:2px}
+.info b{display:block;font-size:13px;color:var(--gris);font-weight:500}
+form{background:#fff;border:1px solid #eadfcd;border-radius:20px;padding:26px;display:grid;gap:12px}
+input,textarea{font:inherit;padding:12px 14px;border:1px solid #dccdb6;border-radius:12px;background:var(--crema);width:100%}
+textarea{min-height:110px;resize:vertical}
+.ok{display:none;color:#1f6f3f;font-weight:600}
+footer{background:#1b1012;color:#cdb9a0;padding:28px 0;font-size:14px;text-align:center}
+.bottle{transform-origin:330px 150px;animation:tilt 7s ease-in-out infinite}
+.stream{transform-box:fill-box;transform-origin:top;animation:pour 7s ease-in-out infinite}
+.level{animation:fill 7s ease-in-out infinite}
+.shine{animation:shine 7s ease-in-out infinite}
+.swirl{transform-origin:150px 120px;animation:swirl 3.5s ease-in-out infinite}
+.wave{animation:wave 3.5s ease-in-out infinite}
+.flame{transform-origin:250px 70px;animation:flick 1.8s ease-in-out infinite}
+.glow{animation:glow 1.8s ease-in-out infinite}
+@keyframes tilt{0%,8%{transform:rotate(0)}22%,62%{transform:rotate(-38deg)}78%,100%{transform:rotate(0)}}
+@keyframes pour{0%,20%{transform:scaleY(0);opacity:0}26%,60%{transform:scaleY(1);opacity:1}68%,100%{transform:scaleY(0);opacity:0}}
+@keyframes fill{0%,22%{transform:translateY(60px)}64%,86%{transform:translateY(0)}100%{transform:translateY(60px)}}
+@keyframes shine{0%,100%{opacity:.25}50%{opacity:.7}}
+@keyframes swirl{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+@keyframes wave{0%,100%{transform:translateX(0)}50%{transform:translateX(-12px)}}
+@keyframes flick{0%,100%{transform:scale(1,1)}50%{transform:scale(.9,1.08)}}
+@keyframes glow{0%,100%{opacity:.45}50%{opacity:.75}}
+@media (max-width:860px){.menu{display:none}.hero .wrap,.contact .wrap{grid-template-columns:1fr}.hero{padding:40px 0 52px}.hero svg{max-width:340px}}
+@media (max-width:480px){.top-tel span{display:none}.logo{font-size:17px}.top-tel{font-size:12px}.nav{gap:8px}.nav .btn-s{padding:7px 10px;font-size:12px;width:auto}.btn{width:100%;justify-content:center}.nav .btn{width:auto}section{padding:54px 0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.stream{opacity:1;transform:none}.level{transform:translateY(20px)}}
+</style>
+</head>
+<body>
+<div class="demo-bar">Propuesta de rediseño preparada por MejoraPaginas · Demo no oficial</div>
+<header><div class="wrap nav">
+<a href="#" class="logo">Vino A Tu Gusto</a>
+<nav class="menu"><a href="#carta">Vinos y tapas</a><a href="#por-que">Por qué venir</a><a href="#contacto">Contacto</a></nav>
+<a class="top-tel" href="tel:+34640161126"><span>Llámanos · </span>640 16 11 26</a>
+<a class="btn btn-p btn-s" href="#contacto">Grupos</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+<div>
+<span class="kicker">Bar de vinos · Valladolid</span>
+<h1>Tu copa de vino, a tu gusto, en pleno centro</h1>
+<p>Ven a Calle Tahonas 3 a descubrir vinos por copa, acompañarlos con unas tapas y pasar un buen rato con amigos o en familia.</p>
+<div class="ctas">
+<a class="btn btn-p" href="tel:+34640161126" style="background:var(--oro);color:#2b0a12">Llamar</a>
+<a class="btn btn-o" href="#contacto">Contacto</a>
+<a class="btn btn-w" href="https://wa.me/34640161126" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+<div class="chips"><span class="chip">Apto para niños</span><span class="chip">Wifi</span><span class="chip">Pago con tarjeta</span></div>
+</div>
+<svg viewBox="0 0 460 420" role="img" aria-label="Botella sirviendo vino tinto en una copa">
+<defs>
+<linearGradient id="bt" x1="0" x2="1"><stop offset="0" stop-color="#16301f"/><stop offset=".45" stop-color="#2f5a3c"/><stop offset="1" stop-color="#0e2015"/></linearGradient>
+<linearGradient id="wn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a3253f"/><stop offset="1" stop-color="#4d0b1b"/></linearGradient>
+<linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity=".25"/></linearGradient>
+<radialGradient id="sp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f3d9a0" stop-opacity=".5"/><stop offset="1" stop-color="#f3d9a0" stop-opacity="0"/></radialGradient>
+<clipPath id="bowl"><path d="M150 190 Q150 290 210 300 Q270 290 270 190 Z"/></clipPath>
+</defs>
+<circle cx="230" cy="190" r="190" fill="url(#sp)"/>
+<ellipse cx="210" cy="398" rx="120" ry="12" fill="#000" opacity=".35"/>
+<path class="stream" d="M258 62 C246 86 214 120 212 280" stroke="#8d1c35" stroke-width="7" stroke-linecap="round" fill="none"/>
+<g clip-path="url(#bowl)"><g class="level"><rect x="140" y="232" width="140" height="80" fill="url(#wn)"/><ellipse cx="210" cy="232" rx="62" ry="6" fill="#b8304d" opacity=".8"/></g></g>
+<path d="M150 190 Q150 290 210 300 Q270 290 270 190" fill="url(#gl)" stroke="#f5e9ea" stroke-opacity=".7" stroke-width="2.5"/>
+<ellipse cx="210" cy="190" rx="60" ry="8" fill="none" stroke="#f5e9ea" stroke-opacity=".6" stroke-width="2"/>
+<path d="M206 300 L206 380 M214 300 L214 380" stroke="#f5e9ea" stroke-opacity=".6" stroke-width="2.5"/>
+<ellipse cx="210" cy="384" rx="46" ry="8" fill="url(#gl)" stroke="#f5e9ea" stroke-opacity=".7" stroke-width="2"/>
+<path class="shine" d="M165 205 Q166 260 192 284" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/>
+<g class="bottle">
+<rect x="300" y="120" width="64" height="200" rx="18" fill="url(#bt)"/>
+<path d="M314 120 Q314 80 324 62 L340 62 Q350 80 350 120 Z" fill="url(#bt)"/>
+<rect x="320" y="34" width="24" height="30" rx="4" fill="#6b1e2e"/>
+<rect x="306" y="186" width="52" height="70" rx="6" fill="#f3e6cc"/>
+<rect x="314" y="200" width="36" height="4" rx="2" fill="#6b1e2e"/>
+<rect x="318" y="212" width="28" height="3" rx="1.5" fill="#c9a35a"/>
+<rect x="314" y="232" width="36" height="12" rx="3" fill="none" stroke="#6b1e2e" stroke-width="1.5"/>
+<path d="M310 132 Q308 220 312 306" stroke="#fff" stroke-opacity=".3" stroke-width="5" stroke-linecap="round" fill="none"/>
+</g>
+<circle cx="120" cy="120" r="3" fill="#f3d9a0" class="shine"/><circle cx="390" cy="350" r="2.5" fill="#f3d9a0" class="shine"/>
+</svg>
+</div></section>
+
+<section id="carta"><div class="wrap">
+<h2>Vinos, tapas y buen ambiente</h2>
+<p class="lead">Lo que puedes encontrar en Vino A Tu Gusto, pensado para disfrutar sin prisas.</p>
+<div class="grid">
+<div class="card"><svg viewBox="0 0 48 48"><path d="M15 6h18c0 12-3 18-9 18S15 18 15 6z"/><path d="M24 24v14M16 42h16"/><path d="M16 14h16"/></svg><h3>Vinos por copa</h3><p>Elige la copa que más te apetezca y déjate aconsejar para encontrar tu vino.</p></div>
+<div class="card"><svg viewBox="0 0 48 48"><path d="M6 30h36l-3 8H9z"/><path d="M12 30c0-6 4-10 8-10s5 4 8 4 8-2 8 6"/><circle cx="18" cy="16" r="2"/><circle cx="28" cy="14" r="2"/></svg><h3>Tapas para acompañar</h3><p>Algo para picar que combine con cada vino, ideal para compartir.</p></div>
+<div class="card"><svg viewBox="0 0 48 48"><circle cx="16" cy="16" r="5"/><circle cx="32" cy="16" r="5"/><path d="M6 38c0-6 5-10 10-10s10 4 10 10M22 38c0-6 5-10 10-10s10 4 10 10"/></svg><h3>Grupos y celebraciones</h3><p>Consúltanos si venís en grupo y os preparamos el sitio.</p></div>
+<div class="card"><svg viewBox="0 0 48 48"><circle cx="24" cy="12" r="5"/><circle cx="36" cy="22" r="3.5"/><path d="M14 40c0-8 4-14 10-14s10 6 10 14"/><path d="M31 40c0-5 2-9 5-9s5 3 5 9"/></svg><h3>Para venir en familia</h3><p>Local apto para niños, con wifi y pago con tarjeta.</p></div>
+</div>
+<p class="note">Algunos servicios son orientativos, típicos de un bar de vinos; se ajustarán a lo que ofrece el local.</p>
+</div></section>
+
+<section class="lines"><div class="wrap">
+<h2>Dos buenas razones para entrar</h2>
+<p class="lead">Una carta de vinos y tapas en la web ayuda a que te elijan antes de salir de casa.</p>
+<div class="grid">
+<div class="line">
+<svg viewBox="0 0 300 220" aria-label="Copa de vino girando">
+<defs><linearGradient id="w2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8304d"/><stop offset="1" stop-color="#4d0b1b"/></linearGradient>
+<clipPath id="b2"><path d="M110 50 Q110 140 150 150 Q190 140 190 50Z"/></clipPath></defs>
+<ellipse cx="150" cy="205" rx="60" ry="7" fill="#000" opacity=".35"/>
+<g class="swirl">
+<g clip-path="url(#b2)"><path class="wave" d="M90 100 Q110 90 130 100 T170 100 T210 100 T250 100 V160 H90Z" fill="url(#w2)"/></g>
+<path d="M110 50 Q110 140 150 150 Q190 140 190 50" fill="#fff" fill-opacity=".08" stroke="#f5e9ea" stroke-opacity=".7" stroke-width="2"/>
+<path d="M120 62 Q121 112 138 136" stroke="#fff" stroke-opacity=".45" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M150 150V196M126 200h48" stroke="#f5e9ea" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/>
+</g></svg>
+<div><h3>Vinos para cada momento</h3><p style="color:var(--gris)">Una carta visible en la web para que tus clientes sepan qué copa les espera.</p></div>
+</div>
+<div class="line">
+<svg viewBox="0 0 300 220" aria-label="Tabla de tapas con vela encendida">
+<defs><linearGradient id="wd" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#b9824c"/><stop offset="1" stop-color="#7a4d26"/></linearGradient>
+<radialGradient id="cg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd27a" stop-opacity=".7"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient></defs>
+<circle class="glow" cx="250" cy="80" r="60" fill="url(#cg)"/>
+<ellipse cx="140" cy="190" rx="110" ry="10" fill="#000" opacity=".35"/>
+<rect x="40" y="140" width="190" height="40" rx="10" fill="url(#wd)"/>
+<rect x="40" y="140" width="190" height="8" rx="4" fill="#d49b62"/>
+<path d="M60 140 L100 108 L120 140Z" fill="#f2c94c"/><path d="M60 140 L100 108 L100 140Z" fill="#e0b23a"/>
+<ellipse cx="150" cy="130" rx="26" ry="12" fill="#c9a06a"/><ellipse cx="150" cy="126" rx="22" ry="8" fill="#e5c08a"/>
+<circle cx="192" cy="132" r="7" fill="#5c6b2e"/><circle cx="206" cy="134" r="6" fill="#6f7f36"/><circle cx="199" cy="124" r="6" fill="#4d5a26"/>
+<rect x="242" y="90" width="16" height="60" rx="3" fill="#f3e6cc"/>
+<path class="flame" d="M250 88 C242 78 246 66 250 58 C254 66 258 78 250 88Z" fill="#ffb347"/>
+</svg>
+<div><h3>Tapas para compartir</h3><p style="color:var(--gris)">El acompañamiento perfecto, con una carta clara que se pueda consultar desde el móvil.</p></div>
+</div>
+</div>
+</div></section>
+
+<section class="why" id="por-que"><div class="wrap">
+<h2>Por qué venir a Vino A Tu Gusto</h2>
+<p class="lead">Un bar de vinos cómodo para todos, en el centro de Valladolid.</p>
+<div class="grid">
+<div class="card"><svg viewBox="0 0 48 48"><path d="M24 44s14-12 14-24a14 14 0 0 0-28 0c0 12 14 24 14 24z"/><circle cx="24" cy="20" r="5"/></svg><h3>En Calle Tahonas</h3><p>Fácil de encontrar, en pleno centro de la ciudad.</p></div>
+<div class="card"><svg viewBox="0 0 48 48"><circle cx="18" cy="14" r="5"/><circle cx="33" cy="20" r="4"/><path d="M8 40c0-8 4-14 10-14s10 6 10 14M27 40c0-6 2-10 6-10s6 4 6 10"/></svg><h3>Apto para niños</h3><p>Puedes venir con toda la familia.</p></div>
+<div class="card"><svg viewBox="0 0 48 48"><path d="M6 18a26 26 0 0 1 36 0M12 25a17 17 0 0 1 24 0M18 32a8 8 0 0 1 12 0"/><circle cx="24" cy="38" r="2"/></svg><h3>Wifi</h3><p>Conexión disponible mientras disfrutas de tu copa.</p></div>
+<div class="card"><svg viewBox="0 0 48 48"><rect x="6" y="12" width="36" height="24" rx="4"/><path d="M6 20h36M12 30h8"/></svg><h3>Pago con tarjeta</h3><p>Paga como te resulte más cómodo.</p></div>
+</div>
+</div></section>
+
+<section class="contact" id="contacto"><div class="wrap">
+<div>
+<h2>Ven a vernos</h2>
+<p class="lead">Escríbenos o llámanos para cualquier consulta, también para venir en grupo.</p>
+<ul class="info">
+<li><svg viewBox="0 0 24 24"><path d="M12 22s8-7 8-13a8 8 0 0 0-16 0c0 6 8 13 8 13z"/><circle cx="12" cy="9" r="3"/></svg><div><b>Dirección</b>Calle Tahonas 3, 47003 Valladolid</div></li>
+<li><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-3 2a11 11 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><div><b>Teléfono y WhatsApp</b><a href="tel:+34640161126">640 16 11 26</a></div></li>
+<li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><div><b>Email</b><a href="mailto:vinoatugusto@gmail.com">vinoatugusto@gmail.com</a></div></li>
+</ul>
+</div>
+<form id="f">
+<h3>Envíanos un mensaje</h3>
+<input name="nombre" placeholder="Nombre" required>
+<input name="telefono" type="tel" placeholder="Teléfono" required>
+<textarea name="mensaje" placeholder="Mensaje (por ejemplo, cuántos seréis)"></textarea>
+<button class="btn btn-p" type="submit">Enviar</button>
+<p class="ok" id="ok">Mensaje enviado (demo)</p>
+</form>
+</div></section>
+
+<footer><div class="wrap">Vino A Tu Gusto · Bar de vinos · Calle Tahonas 3, 47003 Valladolid · <a href="tel:+34640161126">640 16 11 26</a></div></footer>
+<script>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block';this.reset();});
+</script>
+<script src="/ph.js" defer></script></body>
+</html>
