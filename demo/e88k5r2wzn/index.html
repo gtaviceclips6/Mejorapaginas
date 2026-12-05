@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Eighty8 · Premium hemp products</title>
+<meta name="description" content="Eighty8: premium hemp flowers, prerolls, vapes and gummies, lab tested and dispatched within 24 hours. Wholesale and white label. Adults 18+ only.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:oklch(13% 0 0);--bg-2:oklch(18% 0 0);--bg-3:oklch(23% 0 0);--line:oklch(29% 0 0);
+  --ink:oklch(96% .01 90);--ink-2:oklch(76% .01 90);--ink-3:oklch(58% .01 90);
+  --hot:oklch(64% .19 40);--hot-2:oklch(58% .19 40);--lime:oklch(86% .17 128);--paper:oklch(95% .01 90);
+  --font-display:'Anton',Impact,sans-serif;--font-body:'Inter',system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);--max:1200px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:80px}
+body{font:16px/1.55 var(--font-body);color:var(--ink);background:var(--bg);-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button,input,textarea{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+img,svg{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--hot);outline-offset:3px;border-radius:8px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.demo-bar{background:var(--paper);color:var(--bg);font-size:13px;text-align:center;padding:7px 14px}
+.age{background:var(--hot);color:#fff;font-size:13px;font-weight:600;text-align:center;padding:6px 14px}
+h1,h2,h3{font-family:var(--font-display);font-weight:400;text-transform:uppercase;letter-spacing:.005em;line-height:.92;overflow-wrap:break-word;min-width:0}
+h2{font-size:clamp(44px,7vw,92px)}
+.hot{color:var(--hot)}
+.lead{font-size:18px;color:var(--ink-2);max-width:46ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:700;font-size:15px;transition:transform .12s var(--ease),background-color .2s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:18px;height:18px}
+.b-hot{background:var(--hot);color:#fff}
+.b-ink{background:var(--ink);color:var(--bg)}
+.b-line{box-shadow:inset 0 0 0 1.5px oklch(96% .01 90/.45)}
+@media (hover:hover){.b-hot:hover{background:var(--hot-2)}.b-line:hover{background:oklch(100% 0 0/.06)}}
+header{position:sticky;top:0;z-index:40;background:oklch(13% 0 0/.8);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:6px;height:64px;max-width:var(--max);margin:0 auto;padding:0 12px 0 20px}
+.brand{font-family:var(--font-display);font-size:28px;letter-spacing:.02em;margin-right:auto;display:flex;align-items:baseline;gap:2px}
+.brand b{font-weight:400;color:var(--hot)}
+.hd nav{display:none;gap:22px;font-size:14px;font-weight:600;color:var(--ink-2);margin-right:auto}
+@media (hover:hover){.hd nav a:hover{color:var(--ink)}}
+@media (min-width:1000px){.hd nav{display:flex}}
+.ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;position:relative}
+.ic svg{width:21px;height:21px}
+.badge{position:absolute;top:5px;right:4px;min-width:18px;height:18px;border-radius:9px;background:var(--hot);color:#fff;font-size:11px;font-weight:700;display:grid;place-items:center;padding:0 4px;transform:scale(0);transition:transform .25s var(--ease)}
+.badge.on{transform:scale(1)}
+/* hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero::after{content:"88";position:absolute;right:-2vw;bottom:-6vw;font-family:var(--font-display);font-size:46vw;line-height:.8;color:oklch(100% 0 0/.035);pointer-events:none}
+.hg{position:relative;z-index:1;display:grid;gap:0;padding-top:34px;padding-bottom:40px}
+@media (min-width:1000px){.hg{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;padding-top:46px;padding-bottom:60px}}
+.hero h1{font-size:clamp(64px,12vw,168px)}
+.hero h1 span{display:block}
+.hero .lead{margin-top:20px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.stage{position:relative;aspect-ratio:1/1;max-height:620px;width:100%}
+@media (max-width:999px){.stage{aspect-ratio:1/.92;order:-1;margin-bottom:-10px}}
+#gl{position:absolute;inset:0;width:100%;height:100%}
+/* ticker */
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-bottom:1px solid var(--line)}
+@media (min-width:1000px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.st{padding:22px 24px;border-right:1px solid var(--line);display:grid;gap:4px}
+.st:nth-child(2n){border-right:0}
+@media (min-width:1000px){.st:nth-child(2n){border-right:1px solid var(--line)}.st:last-child{border-right:0}}
+.st b{font-family:var(--font-display);font-size:clamp(30px,3.6vw,46px);font-weight:400;line-height:1}
+.st span{font-size:14px;color:var(--ink-2)}
+/* shop */
+.sec{padding:86px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.sh p{margin-top:12px}
+.tabs,.seg{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+.tabs::-webkit-scrollbar,.seg::-webkit-scrollbar{display:none}
+.tabs button,.seg button{flex:none;min-height:44px;padding:0 18px;border-radius:999px;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.03em;box-shadow:inset 0 0 0 1px var(--line);transition:background-color .2s var(--ease),color .2s var(--ease)}
+.tabs button.on,.seg button.on{background:var(--ink);color:var(--bg);box-shadow:none}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center;margin:16px 0 18px}
+.bar .n{font-size:14px;color:var(--ink-3)}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:760px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1080px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.pc{position:relative;border-radius:20px;background:var(--bg-2);border:1px solid var(--line);padding:10px 10px 14px;display:flex;flex-direction:column;gap:6px;min-width:0;transition:transform .3s var(--ease),border-color .3s var(--ease)}
+@media (hover:hover){.pc:hover{transform:translateY(-4px);border-color:oklch(64% .19 40/.6)}.pc:hover .ph img{transform:scale(1.05)}}
+.ph{aspect-ratio:1;border-radius:14px;overflow:hidden;background:var(--paper);display:grid;place-items:center}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.ph svg{width:44%;height:44%}
+.tag{position:absolute;top:18px;left:18px;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:999px;background:var(--bg);color:var(--ink)}
+.tag.hi{background:var(--hot);color:#fff}
+.tag.cbd{background:var(--lime);color:var(--bg)}
+.pc .t{font-size:12px;color:var(--ink-3);font-weight:600;margin-top:4px}
+.pc b{font-size:16px;line-height:1.2}
+.pc .pr{font-weight:700;font-size:16px}
+.pc .pr small{font-weight:500;color:var(--ink-3);font-size:12px}
+.pc .add{margin-top:auto;min-height:40px;border-radius:12px;background:oklch(100% 0 0/.07);font-weight:700;font-size:14px;transition:background-color .2s var(--ease)}
+@media (hover:hover){.pc .add:hover{background:var(--hot);color:#fff}}
+.more{display:flex;justify-content:center;margin-top:18px}
+/* strain explorer */
+.ex{border-radius:30px;background:var(--paper);color:var(--bg);padding:28px 20px;display:grid;gap:24px}
+@media (min-width:1000px){.ex{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);padding:48px}}
+.ex .lead{color:oklch(35% 0 0)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px}
+.chips button{min-height:40px;padding:0 14px;border-radius:999px;font-weight:700;font-size:14px;box-shadow:inset 0 0 0 1.5px oklch(13% 0 0/.15)}
+.chips button.on{background:var(--bg);color:var(--paper);box-shadow:none}
+.fm{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.fm a{border-radius:18px;background:#fff;padding:10px;display:grid;gap:4px;transition:transform .25s var(--ease)}
+.fm a .ph{aspect-ratio:4/3;background:oklch(96% .005 90)}
+.fm a span{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--hot)}
+.fm a b{font-size:15px}
+.fm a i{font-style:normal;font-size:14px;color:oklch(40% 0 0)}
+@media (hover:hover){.fm a:hover{transform:translateY(-3px)}}
+/* wholesale */
+.ws{display:grid;gap:12px}
+@media (min-width:1000px){.ws{grid-template-columns:1fr 1fr 1.1fr}}
+.wc{border-radius:24px;background:var(--bg-2);border:1px solid var(--line);padding:26px;display:flex;flex-direction:column;gap:12px}
+.wc h3{font-size:clamp(34px,4vw,50px)}
+.wc p,.wc li{color:var(--ink-2)}
+.wc ul{padding-left:18px;display:grid;gap:6px}
+.wc.form{background:var(--hot);border:0;color:#fff}
+.wc.form p{color:oklch(96% .03 50)}
+.form input{width:100%;font-size:16px;padding:13px 15px;border-radius:12px;border:0;background:oklch(100% 0 0/.18);color:#fff}
+.form input::placeholder{color:oklch(96% .03 50/.8)}
+.form{display:grid;gap:10px}
+/* trust + contact */
+.tr{display:grid;gap:12px}
+@media (min-width:1000px){.tr{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.tc{border-radius:24px;background:var(--bg-2);border:1px solid var(--line);padding:24px;display:flex;flex-direction:column;gap:8px}
+.tc .k{font-size:13px;color:var(--ink-3);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.tc b{font-size:20px}
+.tc p{color:var(--ink-2);font-size:15px}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--ink-2)}
+.live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ink-3)}
+.live.on::before{background:var(--lime)}
+.soc{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.soc a{min-height:40px;padding:0 14px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--line);display:flex;align-items:center;font-size:14px;font-weight:600}
+/* ideas */
+.idg{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:700px){.idg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1080px){.idg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.idg div{border-radius:20px;background:var(--bg-2);border:1px solid var(--line);padding:20px;display:grid;gap:6px;align-content:start}
+.idg b{font-size:17px}.idg p{font-size:15px;color:var(--ink-2)}
+.idg .top{background:var(--ink);color:var(--bg);border:0}.idg .top p{color:oklch(35% 0 0)}
+footer{border-top:1px solid var(--line);padding:30px 0 110px;font-size:13px;color:var(--ink-3)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+/* cart, gate, toast, dock */
+.scrim{position:fixed;inset:0;z-index:70;background:oklch(0% 0 0/.55);opacity:0;visibility:hidden;transition:opacity .25s var(--ease),visibility .25s}
+.scrim.on{opacity:1;visibility:visible}
+.cart{position:fixed;top:0;right:0;bottom:0;z-index:75;width:min(400px,100%);background:var(--bg-2);display:flex;flex-direction:column;transform:translateX(105%);transition:transform .35s var(--ease)}
+.cart.on{transform:none}
+.cart .ch{display:flex;justify-content:space-between;align-items:center;padding:12px 10px 8px 20px}
+.cl{flex:1;overflow:auto;padding:4px 14px;display:grid;gap:10px;align-content:start}
+.ci{display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--bg-3);border-radius:16px;padding:8px}
+.ci .ph{border-radius:10px}
+.ci b{font-size:14px;display:block;line-height:1.25}.ci span{font-size:13px;color:var(--ink-2)}
+.qty{display:flex;align-items:center;gap:2px}
+.qty button{width:32px;height:32px;border-radius:9px;background:oklch(100% 0 0/.08);font-weight:700}
+.cf{padding:14px 20px calc(18px + env(safe-area-inset-bottom));border-top:1px solid var(--line);display:grid;gap:8px}
+.cf div{display:flex;justify-content:space-between;font-size:15px}
+.cf .tt{font-weight:800;font-size:19px}
+.gate{position:fixed;inset:0;z-index:90;background:oklch(8% 0 0/.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);display:grid;place-items:center;padding:20px}
+.gate[hidden]{display:none}
+.gate>div{max-width:440px;width:100%;text-align:center;display:grid;gap:16px}
+.gate h2{font-size:clamp(48px,12vw,76px)}
+.gate .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.toast{position:fixed;left:50%;top:76px;z-index:95;transform:translate(-50%,-12px);opacity:0;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:14px;font-size:15px;font-weight:600;transition:opacity .25s var(--ease),transform .3s var(--ease);pointer-events:none;max-width:calc(100% - 32px);text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.dock{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:6px;padding:6px;border-radius:999px;background:oklch(22% 0 0/.92);box-shadow:0 18px 36px -16px oklch(0% 0 0/.6);transition:transform .4s var(--ease),opacity .3s var(--ease);opacity:0;transform:translate(-50%,140%)}
+.dock.show{opacity:1;transform:translateX(-50%)}
+.dock a,.dock button{display:flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border-radius:999px;font-weight:700;font-size:15px;white-space:nowrap}
+.dock>*:first-child{background:oklch(100% 0 0/.1)}.dock>*:last-child{background:var(--hot);color:#fff}
+.dock svg{width:18px;height:18px}
+@media (min-width:1000px){.dock{display:none}footer{padding-bottom:30px}}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}.js .rv{opacity:1;transform:none}.dock{opacity:1;transform:translateX(-50%)}}
+</style>
+<script src="/ph.js" defer></script>
+</head>
+<body>
+<div class="demo-bar">Redesign proposal by MejoraPaginas · Unofficial demo · <a href="#ideas" style="text-decoration:underline;font-weight:600">Ideas to sell more</a></div>
+<div class="age">Adults 18+ only</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+ <symbol id="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+ <symbol id="tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="leaf" viewBox="0 0 40 40" fill="none" stroke="oklch(55% 0 0)" stroke-width="2" stroke-linejoin="round"><path d="M20 36V20M20 22c-3-6-3-12 0-18 3 6 3 12 0 18zM20 24c-6-2-10-6-12-12 6 1 10 5 12 10M20 24c6-2 10-6 12-12-6 1-10 5-12 10"/></symbol>
+</svg>
+
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gt" hidden><div>
+ <h2 id="gt">Are you <span class="hot">18+?</span></h2>
+ <p style="color:var(--ink-2)">This shop is for adults only.</p>
+ <div class="row"><button class="btn b-hot" type="button" id="g-yes">Yes, I'm 18 or older</button><button class="btn b-line" type="button" id="g-no">No</button></div>
+</div></div>
+
+<header><div class="hd">
+ <a class="brand" href="#top">EIGHTY<b>8</b></a>
+ <nav aria-label="Main"><a href="#shop" data-c="flowers">Flowers</a><a href="#shop" data-c="prerolls">Prerolls</a><a href="#shop" data-c="vapes">Vapes</a><a href="#shop" data-c="edibles">Edibles</a><a href="#strains">Strains</a><a href="#wholesale">Wholesale</a></nav>
+ <button class="ic" type="button" aria-label="Cart" onclick="openC()"><svg><use href="#bag"/></svg><span class="badge" id="bdg">0</span></button>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap hg">
+ <div>
+  <h1><span>Premium</span><span class="hot">hemp.</span></h1>
+  <p class="lead">Flowers, prerolls, vapes and gummies. Lab tested, and dispatched within 24 hours.</p>
+  <div class="cta"><a class="btn b-hot" href="#shop">Shop now</a><a class="btn b-line" href="#wholesale">Wholesale</a></div>
+ </div>
+ <div class="stage"><canvas id="gl" aria-hidden="true"></canvas></div>
+</div></section>
+<div class="stats">
+ <div class="st"><b>2,000+</b><span>locations across Europe</span></div>
+ <div class="st"><b>24 h</b><span>orders dispatched</span></div>
+ <div class="st"><b>Lab tested</b><span>and certified</span></div>
+ <div class="st"><b>14 days</b><span>refund guarantee</span></div>
+</div>
+
+<section class="sec" id="shop"><div class="wrap">
+ <div class="sh"><div><h2>The shop.</h2><p class="lead">Prices in EUR. Pick a category, then the line.</p></div></div>
+ <div class="tabs" id="cats" role="tablist"></div>
+ <div class="bar"><div class="seg" id="lines"></div><span class="n" id="cnt"></span></div>
+ <div class="grid" id="grid"></div>
+ <div class="more"><button class="btn b-line" type="button" id="more" hidden>Show more</button></div>
+</div></section>
+
+<section class="sec" id="strains" style="padding-top:0"><div class="wrap">
+ <div class="ex rv">
+  <div><h2>Pick a strain.<br><span class="hot">Get every format.</span></h2><p class="lead" style="margin-top:14px">The same strains come as E8High and CBD, in flowers and prerolls. Choose one and see them all side by side.</p>
+   <div class="chips" id="sx"></div></div>
+  <div class="fm" id="fm" aria-live="polite"></div>
+ </div>
+</div></section>
+
+<section class="sec" id="wholesale" style="padding-top:0"><div class="wrap">
+ <div class="sh"><div><h2>Sell <span class="hot">Eighty8.</span></h2><p class="lead">Two ways to work with us.</p></div></div>
+ <div class="ws">
+  <div class="wc rv"><h3>Reseller</h3><p>Start with an established brand and put it on your shelf.</p><ul><li>Premium quality</li><li>Independent lab testing</li><li>Express delivery</li></ul></div>
+  <div class="wc rv"><h3>White label</h3><p>Want your own brand? We help you from A to Z.</p><ul><li>Your name on the pack</li><li>Our products and know-how</li><li>From idea to shelf</li></ul></div>
+  <div class="wc form rv"><h3>Let's talk</h3><p>Leave your details and we'll get back to you.</p>
+   <form class="form" id="frm"><input placeholder="Name" required autocomplete="name"><input placeholder="Company" required autocomplete="organization"><input placeholder="Phone" type="tel" required autocomplete="tel"><input placeholder="E-mail" type="email" required autocomplete="email"><button class="btn b-ink" style="justify-self:start">I'm interested</button></form></div>
+ </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+ <div class="sh"><div><h2>Order with <span class="hot">confidence.</span></h2></div></div>
+ <div class="tr">
+  <div class="tc rv"><span class="k">Shipping</span><b>EU delivery with PPL</b><p>€9.90 to your address, dispatched within 24 hours.</p></div>
+  <div class="tc rv"><span class="k">Payment</span><b>PayU or bank transfer</b><p>14-day refund guarantee.</p></div>
+  <div class="tc rv"><span class="k">Contact</span><b>+420 720 086 188</b><p>Mon–Fri, 8:00–15:00 · info@eighty8.cz</p><span class="live" id="live">Checking hours…</span>
+   <div class="soc"><a href="https://www.instagram.com/eighty8cz" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/eighty8cz" target="_blank" rel="noopener">Facebook</a><a href="https://www.tiktok.com/@eighty8cz" target="_blank" rel="noopener">TikTok</a></div></div>
+ </div>
+</div></section>
+
+<section class="sec" id="ideas" style="padding-top:0"><div class="wrap">
+ <div class="sh"><div><span style="font-size:13px;color:var(--ink-3);font-weight:600">Proposal by MejoraPaginas for Eighty8</span><h2 style="margin-top:10px">Ideas to sell more.</h2><p class="lead">What this demo already does, and what we'd build next. The first three matter most.</p></div></div>
+ <div class="idg">
+  <div class="top"><b>Show the products on the homepage</b><p>Today the homepage shows banners with no product names, prices or links. Here, the shop is one scroll away.</p></div>
+  <div class="top"><b>One language per visit</b><p>English pages open with a Czech age gate and Czech consent text. Match the gate and forms to the chosen language.</p></div>
+  <div class="top"><b>Clear shipping</b><p>"Up to 100 eur Free" can be read two ways. Say exactly when shipping is free.</p></div>
+  <div><b>Strain explorer</b><p>Every format of a strain on one screen, as in this demo.</p></div>
+  <div><b>Fix small errors</b><p>"Continue in shopping" goes nowhere, and some texts read "coment" or "HH# is gone".</p></div>
+  <div><b>Contact that matches</b><p>A Slovak address with a Czech phone number: explain it, or add a local line per country.</p></div>
+  <div><b>Lab reports per product</b><p>You say everything is lab tested: link each batch report from its product page.</p></div>
+  <div><b>Store locator</b><p>2,000+ locations is your strongest claim. A map lets people find the nearest one.</p></div>
+  <div><b>Wholesale with numbers</b><p>Minimum order, margins and lead times turn a form into a deal.</p></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Eighty8 s.r.o. · Vysokoškolákov 8556/33B, 010 08 Žilina, Slovakia</span><span>Adults 18+ only. Your legal texts and product conditions go here, as you have them now.</span></div></footer>
+
+<div class="scrim" id="scrim" onclick="closeC()"></div>
+<aside class="cart" id="cart" aria-label="Cart"><div class="ch"><h3 style="font-size:30px">Your cart</h3><button class="ic" type="button" aria-label="Close cart" onclick="closeC()"><svg><use href="#x"/></svg></button></div><div class="cl" id="cl"></div><div class="cf" id="cf"></div></aside>
+<div class="toast" id="toast" role="status"></div>
+<nav class="dock" id="dock" aria-label="Quick access"><button type="button" onclick="openC()"><svg><use href="#bag"/></svg>Cart</button><a href="#shop">Shop</a></nav>
+
+<script>
+document.documentElement.classList.add('js');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,$=id=>document.getElementById(id);
+const UP='https://www.eighty8.com/uploads/products/';
+/* catalogue: names, prices and photos from their shop */
+const P=[];const add=(c,l,n,pr,img,from,unit)=>P.push({id:'p'+P.length,c,l,n,pr,img,from:!!from,unit:unit||''});
+const STR=[['Animal Mints','598/middle/animal-mints-4.webp','194/middle/animal-mints-1-gram.webp','593/middle/animal-mints-3.webp','288/middle/animal-mints-2.jpg'],
+ ['Apple Fritter','599/middle/apple-fritter-6.webp','197/middle/apple-fritter.webp','594/middle/apple-fritter-5.webp','291/middle/apple-fritter-3.jpg'],
+ ['D-44','561/middle/d-44-1.webp','198/middle/d-44.webp','566/middle/d-44-2.webp','292/middle/d-44-3.jpg'],
+ ['Gelato #4','560/middle/gelato-4-1.webp','196/middle/gelato-4.webp','565/middle/gelato-4-2.webp','290/middle/gelato-4-3.jpg'],
+ ['Green Crack','601/middle/green-crack-5.webp','200/middle/green-crack-1.webp','596/middle/green-crack-3.webp','294/middle/green-crack-4.jpg'],
+ ['L.A. Peyotte','558/middle/l-a-peyotte-1.webp','199/middle/l-a-peyotte.webp','563/middle/l-a-peyotte-2.webp','293/middle/l-a-peyotte-3.jpg'],
+ ['La Mota','600/middle/la-mota-5.webp','195/middle/la-mota-1.webp','595/middle/la-mota-3.webp','289/middle/la-mota-4.jpg'],
+ ['Mimosa','602/middle/mimosa-7.webp','202/middle/mimosa-1.webp','597/middle/mimosa-6.webp','296/middle/mimosa-4.jpg'],
+ ['Pink Runtz','557/middle/pink-runtz.webp','284/middle/pink-runtz-2.webp','562/middle/pink-runtz-1.webp','297/middle/pink-runtz-3.jpg'],
+ ['Purple Punch','559/middle/purple-punch.webp','201/middle/purple-punch-1.webp','564/middle/purple-punch-2.webp','295/middle/purple-punch-4.jpg']];
+STR.forEach(s=>add('flowers','hi',s[0],9.65,s[1],1,'1 g'));
+add('flowers','hi','Pink Rozay Moonrock',10.88,'603/middle/pink-rozay.webp',1,'1 g');add('flowers','hi','Small buds',24.43,'605/middle/small-buds-1.webp',0,'5 g');
+STR.forEach(s=>add('flowers','cbd',s[0],8,s[2],1,'1 g'));
+add('flowers','cbd','GMO Cookies Moonrock',9.24,'604/middle/gmo-cookies.webp',1,'1 g');add('flowers','cbd','Small buds',20.32,'544/middle/small-buds.webp',0,'5 g');
+[['Sweet Banana','715/middle/sweet-banana-1.webp'],['Bubblegum','716/middle/bubblegum-6.webp'],['Sour Lemon','717/middle/sour-lemon-1.webp'],['Watermelon','718/middle/watermelon-12.webp'],['Amnesia Haze','719/middle/amnesia-haze-8.webp'],['Jack Herer','720/middle/jack-herer-10.webp'],['Wild Cherry','721/middle/wild-cherry-1.webp'],['Lychee','722/middle/lychee-7.webp'],['OG Kush','723/middle/og-kush-4.webp'],['Mimosa','724/middle/mimosa-15.webp']].forEach(s=>add('prerolls','inf',s[0],16.22,s[1],0,'2 × 0.8 g · 5-pack €32.64'));
+STR.forEach(s=>add('prerolls','hi',s[0],9.65,s[3],0,'0.8 g'));
+STR.forEach(s=>add('prerolls','cbd',s[0],8,s[4],0,'0.8 g'));
+[['Lychee','572/middle/lychee-4.webp'],['Green Apple','585/middle/green-apple-4.webp'],['Lemon','573/middle/lemon-7.webp'],['Watermelon','584/middle/watermelon-8.webp'],['Banana','582/middle/banana-8.webp'],['Bubblegum','583/middle/bubblegum-3.webp'],['Cactus','574/middle/cactus-4.webp'],['Mimosa','575/middle/mimosa-10.webp'],['Orange','586/middle/orange-8.webp'],['Zkittles','576/middle/zkittles-1.webp']].forEach(s=>add('vapes','hi',s[0],28.33,s[1],1,'1 ml · 2 ml €48.85'));
+[['Banana Runtz','483/middle/banana-runtz-1.webp'],['Bubba Kush','481/middle/live-resin-vape.webp'],['Cherry Gelato','482/middle/lemon-cherry-gelato.webp'],['London Pound','484/middle/london-pound-cake.webp'],['Super Jack','485/middle/super-jack.webp']].forEach(s=>add('vapes','lr',s[0],24.22,s[1],1,'1 ml · 2 ml €44.75'));
+[['Blueberry','206/middle/blueberry-1.webp'],['Mango','208/middle/mango-1.webp'],['Mixed Berries','204/middle/mixed-berries.webp'],['Jack Herer','212/middle/jack-herer-1.webp']].forEach(s=>add('vapes','cbd',s[0],20.11,s[1],1,'1 ml · 2 ml €40.64'));
+[['Strawberry','612/middle/strawberry.webp'],['Pineapple','613/middle/pineapple.webp'],['Mango','614/middle/mango-6.webp'],['Green Apple','615/middle/green-apple-2.webp'],['Watermelon','616/middle/watermelon-3.webp']].forEach(s=>add('edibles','hi',s[0]+' gummies',10.06,s[1],0,'5 pcs'));
+add('edibles','cbd','Peach CBD gummies',16.22,'188/middle/cbd-gummies.jpg',0,'10 pcs');add('edibles','cbd','Raspberry CBD gummies',16.22,'190/middle/cbd-gummies-1.webp',0,'10 pcs');add('edibles','cbn','Watermelon CBN gummies',16.22,'189/middle/cbn-gummies.jpg',0,'10 pcs');
+const BY=Object.fromEntries(P.map(x=>[x.id,x]));
+const CAT=[['all','All'],['flowers','Flowers'],['prerolls','Prerolls'],['vapes','Vapes'],['edibles','Edibles']];
+const LN={hi:['E8High','hi'],cbd:['CBD','cbd'],inf:['Infused','hi'],lr:['Live Resin','hi'],cbn:['CBN','cbd']};
+const eur=n=>'€'+n.toFixed(2);
+const pic=x=>'<img src="'+UP+x.img+'" alt="'+x.n+'" loading="lazy" decoding="async" onerror="this.outerHTML=\'<svg><use href=#leaf /></svg>\'">';
+let cat='all',line='all',lim=12;
+function lines(){const ls=[...new Set(P.filter(x=>cat==='all'||x.c===cat).map(x=>x.l))];$('lines').innerHTML='<button type="button" class="'+(line==='all'?'on':'')+'" data-l="all">All lines</button>'+ls.map(l=>'<button type="button" class="'+(line===l?'on':'')+'" data-l="'+l+'">'+LN[l][0]+'</button>').join('')}
+function render(){$('cats').innerHTML=CAT.map(c=>'<button type="button" role="tab" aria-selected="'+(cat===c[0])+'" class="'+(cat===c[0]?'on':'')+'" data-c="'+c[0]+'">'+c[1]+'</button>').join('');lines();
+ const L=P.filter(x=>(cat==='all'||x.c===cat)&&(line==='all'||x.l===line));
+ $('grid').innerHTML=L.slice(0,lim).map(x=>'<article class="pc"><span class="tag '+LN[x.l][1]+'">'+LN[x.l][0]+'</span><div class="ph">'+pic(x)+'</div><span class="t">'+x.c[0].toUpperCase()+x.c.slice(1)+' · '+x.unit+'</span><b>'+x.n+'</b><span class="pr">'+(x.from?'<small>from </small>':'')+eur(x.pr)+'</span><button class="add" type="button" onclick="addC(\''+x.id+'\')">Add to cart</button></article>').join('');
+ $('cnt').textContent=L.length+' products';$('more').hidden=L.length<=lim}
+$('cats').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;line='all';lim=12;render()});
+$('lines').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;line=b.dataset.l;lim=12;render()});
+$('more').addEventListener('click',()=>{lim+=12;render()});
+document.querySelectorAll('nav a[data-c]').forEach(a=>a.addEventListener('click',()=>{cat=a.dataset.c;line='all';lim=12;render()}));
+render();
+/* strain explorer */
+let si=7;
+$('sx').innerHTML=STR.map((s,i)=>'<button type="button" class="'+(i===si?'on':'')+'" data-i="'+i+'">'+s[0]+'</button>').join('');
+function ex(){const n=STR[si][0];const F=P.filter(x=>x.n===n&&(x.c==='flowers'||x.c==='prerolls'));
+ $('fm').innerHTML=F.map(x=>'<a href="#shop" onclick="addC(\''+x.id+'\');return false"><div class="ph">'+pic(x)+'</div><span>'+LN[x.l][0]+' '+(x.c==='flowers'?'flower':'preroll')+'</span><b>'+x.n+'</b><i>'+(x.from?'from ':'')+eur(x.pr)+' · '+x.unit+' · tap to add</i></a>').join('')}
+$('sx').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;si=+b.dataset.i;[...$('sx').children].forEach(z=>z.classList.toggle('on',z===b));ex()});ex();
+/* demo cart */
+let C={};try{C=JSON.parse(localStorage.getItem('e88-cart')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('e88-cart',JSON.stringify(C))}catch(e){}};
+function toast(t){const el=$('toast');el.textContent=t;el.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove('on'),2200)}
+function addC(id){C[id]=(C[id]||0)+1;save();paint();toast(BY[id].n+' added to cart')}
+function qty(id,d){C[id]=(C[id]||0)+d;if(C[id]<=0)delete C[id];save();paint()}
+function paint(){const ids=Object.keys(C).filter(i=>BY[i]);const n=ids.reduce((a,i)=>a+C[i],0);$('bdg').textContent=n;$('bdg').classList.toggle('on',n>0);
+ if(!ids.length){$('cl').innerHTML='<p style="text-align:center;color:var(--ink-2);padding:40px 0">Your cart is empty.</p>';$('cf').innerHTML='';return}
+ $('cl').innerHTML=ids.map(i=>{const x=BY[i];return '<div class="ci"><div class="ph">'+pic(x)+'</div><div><b>'+LN[x.l][0]+' '+x.n+'</b><span>'+eur(x.pr)+' · '+x.unit.split(' · ')[0]+'</span></div><div class="qty"><button type="button" aria-label="Remove one" onclick="qty(\''+i+'\',-1)">−</button><span style="min-width:20px;text-align:center">'+C[i]+'</span><button type="button" aria-label="Add one" onclick="qty(\''+i+'\',1)">+</button></div></div>'}).join('');
+ const tot=ids.reduce((a,i)=>a+BY[i].pr*C[i],0);
+ $('cf').innerHTML='<div><span>Subtotal</span><span>'+eur(tot)+'</span></div><div><span>EU delivery (PPL)</span><span>€9.90</span></div><div class="tt"><span>Total</span><span>'+eur(tot+9.9)+'</span></div><button class="btn b-hot" type="button" onclick="toast(\'Demo order: nothing is charged\')">Checkout</button>'}
+paint();
+function openC(){$('cart').classList.add('on');$('scrim').classList.add('on')}
+function closeC(){$('cart').classList.remove('on');$('scrim').classList.remove('on')}
+addEventListener('keydown',e=>{if(e.key==='Escape')closeC()});
+$('frm').addEventListener('submit',e=>{e.preventDefault();toast('Message sent (demo)');e.target.reset()});
+/* age gate */
+(function(){let ok=false;try{ok=sessionStorage.getItem('e88-18')==='1'}catch(e){}const g=$('gate');if(!ok){g.hidden=false;$('g-yes').focus()}
+ $('g-yes').onclick=()=>{try{sessionStorage.setItem('e88-18','1')}catch(e){}g.hidden=true};$('g-no').onclick=()=>{g.querySelector('p').textContent='Sorry, this shop is for adults only.'}})();
+/* open now (Mon–Fri 8–15, Central European time) */
+(function(){const f=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Bratislava',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());const g=t=>f.find(x=>x.type===t).value;
+ const wd=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),h=+g('hour')+(+g('minute'))/60;const on=wd>=1&&wd<=5&&h>=8&&h<15;const el=$('live');el.classList.toggle('on',on);el.textContent=on?'Phone line open now':'Phone line closed · email us anytime'})();
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const dock=$('dock');addEventListener('scroll',()=>dock.classList.toggle('show',scrollY>innerHeight*.55),{passive:true});
+/* 3D: a preroll with its paper cone, filter tip and a glowing ember, smoke rising; live WebGL */
+(function(){const cv=$('gl'),gl=cv.getContext('webgl',{alpha:true,premultipliedAlpha:false,antialias:false});if(!gl){cv.remove();return}
+ const VS='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+ const FS=`precision highp float;uniform vec2 R;uniform float T;uniform vec2 M;uniform float W;
+ mat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
+ float cone(vec3 p,float h,float r1,float r2){vec2 q=vec2(length(p.xz),p.y);vec2 k1=vec2(r2,h),k2=vec2(r2-r1,2.*h);vec2 ca=vec2(q.x-min(q.x,(q.y<0.)?r1:r2),abs(q.y)-h);vec2 cb=q-k1+k2*clamp(dot(k1-q,k2)/dot(k2,k2),0.,1.);float s=(cb.x<0.&&ca.y<0.)?-1.:1.;return s*sqrt(min(dot(ca,ca),dot(cb,cb)));}
+ float noise(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);float n=i.x+i.y*57.+i.z*113.;
+  vec4 a=fract(sin(vec4(n,n+1.,n+57.,n+58.))*43758.5);vec4 b=fract(sin(vec4(n+113.,n+114.,n+170.,n+171.))*43758.5);
+  return mix(mix(mix(a.x,a.y,f.x),mix(a.z,a.w,f.x),f.y),mix(mix(b.x,b.y,f.x),mix(b.z,b.w,f.x),f.y),f.z);}
+ float fbm(vec3 p){float a=.5,s=0.;for(int i=0;i<4;i++){s+=a*noise(p);p*=2.02;a*=.5;}return s;}
+ vec3 pose(vec3 p){p.y+=.15;p.xy*=rot(-.55+M.y*.15);p.xz*=rot(T*.35+M.x*1.1);return p;}
+ vec2 map(vec3 p){vec3 q=pose(p);
+  float body=cone(q,1.35,.15,.3)-.01;
+  float tip=cone(q-vec3(0.,1.41,0.),.07,.3,.29);
+  vec2 r=vec2(body,0.);if(tip<r.x)r=vec2(tip,1.);
+  return r;}
+ vec3 nor(vec3 p){vec2 e=vec2(.0012,0.);return normalize(vec3(map(p+e.xyy).x-map(p-e.xyy).x,map(p+e.yxy).x-map(p-e.yxy).x,map(p+e.yyx).x-map(p-e.yyx).x));}
+ void main(){vec2 uv=(gl_FragCoord.xy-.5*R)/min(R.x,R.y);uv.x-=.02;uv.y+=.05;
+  vec3 ro=vec3(0.,0.,6.3),rd=normalize(vec3(uv,-1.9));float t=0.;vec2 h;bool hit=false;
+  for(int i=0;i<90;i++){h=map(ro+rd*t);if(h.x<.0008){hit=true;break;}t+=h.x*.9;if(t>14.)break;}
+  float tEnd=hit?t:14.;
+  vec3 tipW=vec3(0.,1.48,0.);float a1=-(-.55+M.y*.15);tipW.xy*=rot(a1);tipW.y-=.15;
+  float halo=exp(-length(uv-vec2(.1,0.))*2.)*.22;vec3 col=vec3(.85,.35,.12)*halo;float al=halo;
+  if(hit){vec3 p=ro+rd*t,n=nor(p),q=pose(p);float dif=max(dot(n,normalize(vec3(-.4,.7,.6))),0.);float amb=.35+.25*n.y;float fr=pow(1.-max(dot(n,-rd),0.),3.);
+   if(h.y<.5){float y=q.y;
+    if(y<-.85){float ang=atan(q.x,q.z);float sp=step(.5,fract(ang*.7/3.14159*2.+y*3.));col=mix(vec3(.82,.68,.48),vec3(.72,.58,.38),sp*.6)*(amb+.7*dif);}
+    else{float g=fbm(vec3(q.x*40.,y*6.,q.z*40.));col=vec3(.95,.93,.88)*(amb+.7*dif)*(.92+.08*g);if(abs(y+.62)<.05)col=vec3(.85,.35,.12)*(amb+.7*dif);col+=vec3(1.,.45,.15)*smoothstep(1.1,1.36,y)*.6;}
+    col+=fr*.15;}
+   else{float r=length(q.xz);float e=fbm(vec3(q.xz*14.,T*1.5));float pul=.75+.25*sin(T*2.3);vec3 em=vec3(1.,.38,.08)*(1.4+1.2*e)*pul+vec3(1.,.8,.4)*smoothstep(.6,.9,e)*pul;vec3 ash=vec3(.36,.34,.33)*(.6+.5*e);col=mix(em,ash,smoothstep(.17,.28,r)*.8+smoothstep(.55,.8,fbm(vec3(q.xz*9.,3.)))*.5);}
+   al=1.;}
+  float acc=0.;vec3 cc=vec3(0.);
+  for(int i=0;i<34;i++){float s=ro.z-2.3+float(i)*.15;if(s>tEnd)break;vec3 pp=ro+rd*s;vec3 o=pp-tipW;float hg=o.y;if(hg<-.05||hg>2.8)continue;
+   float rad=.1+hg*.36;float fall=1.-smoothstep(rad*.2,rad,length(o.xz-vec2(.22*sin(hg*1.8-T*.7)+.1*hg,0.)));
+   float dn=fbm(vec3(o.x*1.8,o.y*1.3-T*.7,o.z*1.8))*fall*(1.-smoothstep(.3,2.8,hg))*smoothstep(-.05,.15,hg);dn=max(dn-.2,0.)*1.2;
+   cc+=(1.-acc)*dn*vec3(.82,.8,.78);acc+=(1.-acc)*dn;if(acc>.95)break;}
+  col=col*(1.-acc)+cc;al=max(al,acc);gl_FragColor=vec4(col/max(al,.001)*min(al,1.),al);}`;
+ function mk(t,s){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o}
+ const pr=gl.createProgram();gl.attachShader(pr,mk(gl.VERTEX_SHADER,VS));gl.attachShader(pr,mk(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);
+ if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){console.log(gl.getProgramInfoLog(pr));cv.remove();return}
+ gl.useProgram(pr);gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+ const lp=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);
+ const U=x=>gl.getUniformLocation(pr,x),uR=U('R'),uT=U('T'),uM=U('M'),uW=U('W');
+ let mx=0,my=0,tx=0,ty=0,vis=true,run=false;const t0=performance.now();
+ function size(){const d=Math.min(devicePixelRatio||1,innerWidth<700?1.6:1.3);cv.width=cv.clientWidth*d;cv.height=cv.clientHeight*d;gl.viewport(0,0,cv.width,cv.height)}
+ size();addEventListener('resize',()=>{size();if(RM)draw(2)});
+ addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5},{passive:true});
+ function draw(t){mx+=(tx-mx)*.05;my+=(ty-my)*.05;gl.uniform2f(uR,cv.width,cv.height);gl.uniform1f(uT,t);gl.uniform2f(uM,mx,my);gl.uniform1f(uW,innerWidth>=1000?1:0);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.drawArrays(gl.TRIANGLES,0,3)}
+ function f(x){if(!vis){run=false;return}draw((x-t0)/1000);requestAnimationFrame(f)}
+ new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis&&!RM&&!run){run=true;requestAnimationFrame(f)}}).observe(cv);
+ if(RM)draw(2)})();
+</script>
+</body>
+</html>
