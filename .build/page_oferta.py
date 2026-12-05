@@ -65,9 +65,9 @@ def build(wr, head, header, footer, WA, bot_cards):
       <ul class="pills"><li>Sin compromiso</li><li>Precio cerrado</li><li>Lista en 1 día</li></ul>
     </div>
     <div class="phones rv" aria-hidden="true">
-      <div class="ph a"><div class="ph-scr"><img src="/img/shots/clinica-dental-m.webp" alt="" width="585" height="4605"></div></div>
-      <div class="ph b"><div class="ph-scr"><img src="/img/shots/taller-mecanico-m.webp" alt="" width="585" height="5080"></div></div>
-      <div class="ph c"><div class="ph-scr"><img src="/img/shots/peluqueria-m.webp" alt="" width="585" height="4639"></div></div>
+      <div class="ph a"><div class="ph-scr"><img src="/img/shots/clinica-dental-m.webp" alt="" width="585" height="6036"></div></div>
+      <div class="ph b"><div class="ph-scr"><img src="/img/shots/taller-mecanico-m.webp" alt="" width="585" height="6575"></div></div>
+      <div class="ph c"><div class="ph-scr"><img src="/img/shots/peluqueria-m.webp" alt="" width="585" height="5276"></div></div>
     </div>
   </div>
 </section>
@@ -108,10 +108,10 @@ def build(wr, head, header, footer, WA, bot_cards):
   <div class="wrap">
     <div class="sec-head rv"><h2 id="h-ex">Webs como esta.</h2><p class="lead">Ejemplos de lo que hacemos. Toca uno para verlo entero.</p></div>
     <div class="exs">
-      <a class="rv" href="/ejemplos/taller-mecanico/"><div class="shot"><img src="/img/shots/taller-mecanico-m.webp" alt="" width="585" height="5080" loading="lazy"></div><b>Taller mecánico</b></a>
-      <a class="rv" href="/ejemplos/clinica-dental/"><div class="shot"><img src="/img/shots/clinica-dental-m.webp" alt="" width="585" height="4605" loading="lazy"></div><b>Clínica dental</b></a>
-      <a class="rv" href="/ejemplos/peluqueria/"><div class="shot"><img src="/img/shots/peluqueria-m.webp" alt="" width="585" height="4639" loading="lazy"></div><b>Peluquería</b></a>
-      <a class="rv" href="/ejemplos/panaderia/"><div class="shot"><img src="/img/shots/panaderia-m.webp" alt="" width="585" height="4639" loading="lazy"></div><b>Panadería</b></a>
+      <a class="rv" href="/ejemplos/taller-mecanico/"><div class="shot"><img src="/img/shots/taller-mecanico-m.webp" alt="" width="585" height="6575" loading="lazy"></div><b>Taller mecánico</b></a>
+      <a class="rv" href="/ejemplos/clinica-dental/"><div class="shot"><img src="/img/shots/clinica-dental-m.webp" alt="" width="585" height="6036" loading="lazy"></div><b>Clínica dental</b></a>
+      <a class="rv" href="/ejemplos/peluqueria/"><div class="shot"><img src="/img/shots/peluqueria-m.webp" alt="" width="585" height="5276" loading="lazy"></div><b>Peluquería</b></a>
+      <a class="rv" href="/ejemplos/panaderia/"><div class="shot"><img src="/img/shots/panaderia-m.webp" alt="" width="585" height="5816" loading="lazy"></div><b>Panadería</b></a>
     </div>
   </div>
 </section>

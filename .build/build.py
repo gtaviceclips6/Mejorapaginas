@@ -15,7 +15,7 @@ def _ver(m):
 
 def wr(path, s):
     import re as _r
-    s = _r.sub(r'((?:href|src)=")(/(?:assets/[^"?]+\.(?:css|js)|gancho\.js|ph\.js))"', _ver, s)
+    s = _r.sub(r'((?:href|src)=")(/(?:assets/[^"?]+\.(?:css|js)|img/shots/[^"?]+\.webp|gancho\.js|ph\.js))"', _ver, s)
     p = os.path.join(ROOT, path); os.makedirs(os.path.dirname(p), exist_ok=True)
     open(p, 'w', encoding='utf-8').write(s); print('escrito', path)
 
@@ -36,10 +36,10 @@ def bot_cards(names=None):
     return '\n      '.join(out)
 
 EXAMPLES = [
-    ('taller-mecanico', 'Taller mecánico', 'Talleres Ribera Motor', 'Cita, pre-ITV y WhatsApp', 5080),
-    ('clinica-dental', 'Clínica dental', 'Clínica Dental Sonrisa Clara', 'Tratamientos claros y cita', 4605),
-    ('peluqueria', 'Peluquería', 'Estudio Malva Peluqueros', 'Servicios y reserva por WhatsApp', 4639),
-    ('panaderia', 'Panadería', 'Forn de la Plaça', 'Encargos y horario siempre al día', 4639),
+    ('taller-mecanico', 'Taller mecánico', 'Talleres Ribera Motor', 'Cita, pre-ITV y WhatsApp', 6575),
+    ('clinica-dental', 'Clínica dental', 'Clínica Dental Sonrisa Clara', 'Tratamientos claros y cita', 6036),
+    ('peluqueria', 'Peluquería', 'Estudio Malva Peluqueros', 'Servicios y reserva por WhatsApp', 5276),
+    ('panaderia', 'Panadería', 'Forn de la Plaça', 'Encargos y horario siempre al día', 5816),
 ]
 def example_cards():
     out = []
@@ -62,7 +62,7 @@ def example_tabs():
         </div>
         <div class="ex-info">
           <h3>{name}</h3>
-          <p>{sec}: {line.lower()}.</p>
+          <p>{sec}: {line[0].lower() + line[1:]}.</p>
           <div class="ctas"><a class="btn btn-p" href="/ejemplos/{slug}/">Abrir el ejemplo</a><a class="btn btn-s" href="#presupuesto">Quiero una así</a></div>
         </div>
       </div>''')

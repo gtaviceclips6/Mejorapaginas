@@ -62,7 +62,7 @@ CSS = '''<style>
 }
 </style>
 '''
-SHOTS = {'taller-mecanico': 5080, 'clinica-dental': 4605, 'peluqueria': 4639, 'panaderia': 4639}
+SHOTS = {'taller-mecanico': 6575, 'clinica-dental': 6036, 'peluqueria': 5276, 'panaderia': 5816}
 LEAD = {'talleres': 'taller-mecanico', 'clinicas-dentales': 'clinica-dental', 'peluquerias': 'peluqueria', 'restaurantes': 'panaderia'}
 
 def phone(cls, name, lazy=False):
