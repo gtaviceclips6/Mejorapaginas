@@ -63,9 +63,10 @@ p { margin: 0; text-wrap: pretty; }
 @media (hover: hover) { .nv-top:hover { background: var(--surface-2); color: var(--ink); } }
 .chev { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; transition: transform var(--dur-short) var(--ease); }
 .nv-top[aria-expanded="true"] .chev { transform: rotate(180deg); }
-.sub { position: absolute; top: calc(100% + 10px); left: 50%; width: 20rem; padding: var(--s-2); border-radius: var(--r-lg); background: var(--surface); border: 1px solid var(--line); box-shadow: 0 30px 60px -20px var(--shadow-2), 0 2px 6px var(--shadow); opacity: 0; visibility: hidden; transform: translate(-50%, -6px) scale(0.97); transform-origin: 50% 0; transition: opacity 180ms var(--ease), transform 220ms var(--ease), visibility 0s linear 220ms; }
+.js .sub { opacity: 0; visibility: hidden; }
+.sub { position: absolute; top: calc(100% + 10px); left: 50%; width: 20rem; padding: var(--s-2); border-radius: var(--r-lg); background: var(--surface); border: 1px solid var(--line); box-shadow: 0 30px 60px -20px var(--shadow-2), 0 2px 6px var(--shadow); transform: translate(-50%, -6px) scale(0.97); transform-origin: 50% 0; transition: opacity 180ms var(--ease), transform 220ms var(--ease), visibility 0s linear 220ms; }
 .sub::before { content: ""; position: absolute; left: 0; right: 0; top: -12px; height: 12px; }
-.has-sub.open .sub { opacity: 1; visibility: visible; transform: translate(-50%, 0) scale(1); transition: opacity 180ms var(--ease), transform 220ms var(--ease), visibility 0s; }
+.js .has-sub.open .sub, .has-sub.open .sub { opacity: 1; visibility: visible; transform: translate(-50%, 0) scale(1); transition: opacity 180ms var(--ease), transform 220ms var(--ease), visibility 0s; }
 .sub ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
 .mi { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: var(--s-3); align-items: center; padding: var(--s-2) var(--s-3); border-radius: var(--r-md); text-decoration: none; color: var(--ink); transition: background-color var(--dur-short) var(--ease); }
 .mi b { display: block; font-weight: 600; }
@@ -155,16 +156,18 @@ p { margin: 0; text-wrap: pretty; }
 @media (max-width: 900px) {
   .bar .btn-s { display: none; }
   .menu-btn { display: grid; }
-  .nv { position: absolute; top: 100%; left: 0; right: 0; max-height: calc(100dvh - 64px); overflow-y: auto; overscroll-behavior: contain; background: var(--surface); border-bottom: 1px solid var(--line); box-shadow: 0 30px 60px -30px var(--shadow-2); opacity: 0; visibility: hidden; transform: translateY(-8px); transition: opacity 200ms var(--ease), transform 260ms var(--ease), visibility 0s linear 260ms; }
-  .bar.open .nv { opacity: 1; visibility: visible; transform: none; transition: opacity 200ms var(--ease), transform 260ms var(--ease), visibility 0s; }
+  .nv { position: absolute; top: 100%; left: 0; right: 0; max-height: calc(100dvh - 64px); overflow-y: auto; overscroll-behavior: contain; background: var(--surface); border-bottom: 1px solid var(--line); box-shadow: 0 30px 60px -30px var(--shadow-2); transition: opacity 200ms var(--ease), transform 260ms var(--ease), visibility 0s linear 260ms; }
+  .js .nv { opacity: 0; visibility: hidden; transform: translateY(-8px); }
+  .js .bar.open .nv, .bar.open .nv { opacity: 1; visibility: visible; transform: none; transition: opacity 200ms var(--ease), transform 260ms var(--ease), visibility 0s; }
   .bar.open .nav-links, .nav-links { display: grid; gap: 0; padding: var(--s-2) var(--gut) var(--s-5); font-size: 1.05rem; }
   .nv-i { border-bottom: 1px solid var(--line); }
   .nv-top { width: 100%; justify-content: space-between; min-height: 56px; padding: 0; border-radius: 0; background: none !important; font-weight: 600; color: var(--ink); }
+  .js .sub { opacity: 1; visibility: visible; }
   .sub { position: static; width: auto; padding: 0 0 var(--s-3); border: 0; box-shadow: none; background: none; opacity: 1; visibility: visible; transform: none; display: grid; grid-template-rows: 0fr; transition: grid-template-rows 280ms var(--ease); }
   .sub > ul { overflow: hidden; min-height: 0; }
   .sub::before { display: none; }
   .has-sub:not(.open) .sub { padding-bottom: 0; }
-  .has-sub.open .sub { grid-template-rows: 1fr; transform: none; }
+  .js .has-sub.open .sub, .has-sub.open .sub { grid-template-rows: 1fr; transform: none; }
   .mi { padding-inline: 0; }
   .foot-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .foot-grid > :first-child { grid-column: 1 / -1; }
