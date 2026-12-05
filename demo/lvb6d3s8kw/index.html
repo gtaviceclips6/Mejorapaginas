@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Living Bakkali · Restaurante en Valencia inspirado en el oriente fantástico</title>
+<meta name="description" content="Living Bakkali, restaurante en Valencia (Calle Chile, 9): cocina mediterránea con influencias de otros países en un espacio inspirado en el oriente fantástico. Reservas, privados y eventos.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#efe3d3">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:oklch(92.5% .03 70);--bg-2:oklch(96% .02 70);--ink:oklch(27% .04 45);--ink-2:oklch(44% .045 45);--ink-3:oklch(58% .045 50);
+  --line:oklch(84% .035 65);--terra:oklch(58% .12 42);--terra-2:oklch(50% .12 40);--sand:oklch(86% .05 70);--wa:oklch(60% .14 150);
+  --night:oklch(26% .045 40);--night-2:oklch(32% .05 40);--night-line:oklch(40% .05 42);
+  --font-display:'Cormorant Garamond',Georgia,serif;--font-body:'Jost',system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);--max:1200px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{-webkit-text-size-adjust:100%}
+body{font:17px/1.6 var(--font-body);color:var(--ink);background:var(--bg);-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--terra);outline-offset:3px;border-radius:10px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.demo-bar{position:relative;z-index:50;background:var(--ink);color:var(--bg);font-size:13px;text-align:center;padding:7px 14px}
+h1,h2,h3{font-family:var(--font-display);font-weight:500;letter-spacing:-.015em;line-height:.95;overflow-wrap:break-word;min-width:0}
+h2{font-size:clamp(46px,8.4vw,104px)}
+.k{font-size:14px;color:var(--ink-3);font-weight:500;letter-spacing:.02em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;font-weight:500;font-size:16px;border:0;cursor:pointer;transition:transform .12s var(--ease),background-color .2s var(--ease),box-shadow .2s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:19px;height:19px}
+.b-terra{background:var(--terra);color:#fff;box-shadow:0 12px 30px -12px var(--terra)}
+.b-ink{background:var(--ink);color:var(--bg)}
+.b-wa{background:var(--wa);color:#fff}
+.b-glass{background:oklch(100% 0 0/.5);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+@media (hover:hover){.b-terra:hover{background:var(--terra-2)}.b-glass:hover{background:oklch(100% 0 0/.8)}.b-ink:hover{background:var(--terra-2)}}
+header{position:fixed;left:0;right:0;top:44px;z-index:40;transition:top .3s var(--ease)}
+header.up{top:10px}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:10px;height:60px;margin:0 12px;padding:0 8px 0 20px;border-radius:999px;background:oklch(96% .02 70/.62);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.6),0 10px 30px -20px oklch(25% .04 45/.5);max-width:var(--max);transition:background-color .3s var(--ease),color .3s var(--ease)}
+@media (min-width:1224px){.hd{margin:0 auto}}
+header.dark .hd{background:oklch(32% .05 40/.62);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.08);color:var(--bg)}
+.brand b{font:600 24px/1 var(--font-display);display:block;letter-spacing:.01em}
+.brand small{display:block;font-size:12px;opacity:.6;margin-top:2px}
+.hd nav{display:none;gap:4px}
+.hd nav a{padding:8px 14px;border-radius:999px;font-size:15px;opacity:.75;transition:opacity .2s var(--ease),background-color .2s var(--ease)}
+@media (hover:hover){.hd nav a:hover{opacity:1;background:oklch(50% .04 45/.1)}}
+.hd .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media (min-width:980px){.hd nav{display:flex}}
+@media (max-width:420px){.hd .btn span{display:none}.hd .btn{padding:0 14px}}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:130px 0 40px;overflow:hidden;background:radial-gradient(70% 55% at 70% 30%,oklch(96% .03 75),transparent 70%),linear-gradient(oklch(88% .045 65),var(--bg))}
+#gl{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:oklch(100% 0 0/.5);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.7);font-size:14px;font-weight:500}
+.chip i{width:8px;height:8px;border-radius:50%;background:oklch(62% .14 150)}
+.chip.off i{background:var(--ink-3)}
+.hero h1{font-size:clamp(58px,13.5vw,168px);max-width:10ch}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .ln span{display:block;animation:up 1.2s var(--ease) both}
+.hero h1 .ln:nth-child(2) span{animation-delay:.1s}
+.hero h1 em{color:var(--terra)}
+@keyframes up{from{transform:translateY(110%)}}
+.hb{display:grid;gap:22px;margin-top:20px;align-items:end}
+.hb p{font-size:19px;color:var(--ink-2);max-width:34ch;line-height:1.5}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+@media (min-width:980px){.hb{grid-template-columns:minmax(0,1fr) auto}}
+section.pad{padding:90px 0}
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px;margin-bottom:30px}
+.sh p{font-size:18px;color:var(--ink-2);max-width:38ch}
+/* tres planes en arcos */
+.arches{display:grid;gap:14px}
+@media (min-width:980px){.arches{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.arch{border-radius:999px 999px 26px 26px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);padding:56px 26px 26px;min-height:380px;display:flex;flex-direction:column;gap:12px;text-align:center;align-items:center;transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.arch:nth-child(2){background:var(--terra);color:#fff;box-shadow:none}
+.arch:nth-child(2) p{color:oklch(94% .03 60)}
+.arch h3{font-size:clamp(38px,4.4vw,54px)}
+.arch p{color:var(--ink-2);flex:1;max-width:30ch}
+@media (hover:hover){.arch:hover{transform:translateY(-6px)}}
+/* privado */
+.priv{display:grid;gap:18px;border-radius:32px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);padding:24px}
+@media (min-width:980px){.priv{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:44px;gap:44px;align-items:center}}
+.opts{display:grid;gap:8px;margin:20px 0}
+.opts button{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:60px;padding:0 18px;border-radius:18px;border:0;cursor:pointer;background:var(--bg);box-shadow:inset 0 0 0 1px var(--line);text-align:left;font-weight:500;transition:background-color .2s var(--ease),color .2s var(--ease),transform .12s var(--ease)}
+.opts button small{font-size:14px;opacity:.7}
+.opts button:active{transform:scale(.98)}
+.opts button[aria-pressed=true]{background:var(--ink);color:var(--bg);box-shadow:none}
+.sum{border-radius:28px;background:var(--night);color:var(--bg);padding:28px;display:grid;gap:10px}
+.sum .k{color:oklch(80% .06 60)}
+.sum big{display:block;font:500 clamp(72px,10vw,120px)/.9 var(--font-display)}
+.sum p{color:oklch(86% .03 60)}
+.sum .row{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid var(--night-line)}
+.note{font-size:13px;color:var(--ink-3);margin-top:12px}
+/* noche */
+.fuse{height:200px;background:linear-gradient(var(--bg),var(--night))}
+.night{background:var(--night);color:var(--bg);padding:20px 0 110px}
+.night h2{color:var(--bg)}
+.night .k{color:oklch(80% .06 60)}
+.night .lead{color:oklch(86% .03 60);font-size:20px;max-width:44ch;margin-top:20px}
+.quote{font:500 clamp(40px,6.5vw,84px)/1 var(--font-display);margin-top:40px;color:var(--sand)}
+.quote small{display:block;font:400 15px/1.4 var(--font-body);color:oklch(76% .04 60);margin-top:16px}
+/* contacto */
+.cg{display:grid;gap:12px}
+@media (min-width:980px){.cg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cc{border-radius:24px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);padding:22px;display:flex;flex-direction:column;gap:14px}
+.cc b{font-size:19px;font-weight:500}
+.addr{display:block;font:500 clamp(52px,11vw,140px)/.95 var(--font-display);margin:14px 0 30px;transition:color .3s var(--ease)}
+@media (hover:hover){.addr:hover{color:var(--terra)}}
+footer{padding:30px 0 120px;font-size:14px;color:var(--ink-3)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.dock{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:6px;padding:6px;border-radius:999px;background:oklch(27% .04 45/.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 20px 40px -16px oklch(10% .03 45/.6);transition:transform .4s var(--ease),opacity .3s var(--ease);opacity:0;transform:translate(-50%,140%)}
+.dock.show{opacity:1;transform:translateX(-50%)}
+.dock a{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;color:#fff;font-weight:500;font-size:15px;white-space:nowrap;transition:transform .12s var(--ease)}
+.dock a:active{transform:scale(.95)}
+.dock a:first-child{background:oklch(100% 0 0/.12)}.dock a:last-child{background:var(--terra)}
+.dock svg{width:18px;height:18px}
+@media (min-width:980px){.dock{display:none}footer{padding-bottom:30px}}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.dock{opacity:1;transform:translateX(-50%)}}
+</style>
+<script src="/ph.js" defer></script>
+</head>
+<body>
+<div class="demo-bar">Propuesta de rediseño preparada por MejoraPaginas · Demo no oficial</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></symbol>
+ <symbol id="cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+</svg>
+
+<header id="hdr"><div class="hd">
+ <a class="brand" href="#inicio"><b>Living Bakkali</b><small>Restaurante · València</small></a>
+ <nav aria-label="Principal"><a href="#planes">Ven a vernos</a><a href="#privado">Privados</a><a href="#lugar">El lugar</a><a href="#contacto">Contacto</a></nav>
+ <a class="btn b-terra" href="https://www.covermanager.com/reservation/module_restaurant/restaurante-livingbakkali/spanish" target="_blank" rel="noopener"><svg><use href="#cal"/></svg><span>Reservar</span></a>
+</div></header>
+
+<main id="inicio">
+<section class="hero" aria-label="Portada">
+ <canvas id="gl" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <div class="chips"><span class="chip" id="chip"><i></i><span>Todos los días</span></span><span class="chip">Calle Chile, 9</span></div>
+  <h1><span class="ln"><span>Aquí te</span></span><span class="ln"><span><em>encuentras.</em></span></span></h1>
+  <div class="hb">
+   <p>Un viaje al oriente fantástico sin salir de València, con cocina mediterránea viajera.</p>
+   <div class="cta"><a class="btn b-terra" href="https://www.covermanager.com/reservation/module_restaurant/restaurante-livingbakkali/spanish" target="_blank" rel="noopener"><svg><use href="#cal"/></svg>Reservar mesa</a><a class="btn b-glass" href="https://livingbakkali.com/wp-content/uploads/2026/11/Nov26_ESPANOL-CARTA-LIVING.pdf" target="_blank" rel="noopener">Ver la carta</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="pad" id="planes" style="padding-top:30px"><div class="wrap">
+ <div class="sh"><h2>¿A qué vienes?</h2><p>Para comer, para celebrar algo especial o para regalárselo a alguien.</p></div>
+ <div class="arches">
+  <article class="arch rv"><span class="k">Comer y cenar</span><h3>Una mesa</h3><p>Cocina mediterránea con influencias de otros países, para compartir o para darte un capricho.</p><a class="btn b-ink" href="https://www.covermanager.com/reservation/module_restaurant/restaurante-livingbakkali/spanish" target="_blank" rel="noopener">Reservar</a></article>
+  <article class="arch rv"><span class="k" style="color:oklch(94% .04 60)">Grupos y empresas</span><h3>Un privado</h3><p>Comidas, cenas, reuniones de empresa y experiencias de marca, con una propuesta a tu medida.</p><a class="btn b-glass" href="#privado">Calcular mi privado</a></article>
+  <article class="arch rv"><span class="k">Regala</span><h3>Una experiencia</h3><p>Vales regalo para que alguien viva Living Bakkali cuando quiera.</p><a class="btn b-ink" href="https://www.covermanager.com/eco/buy_products/restaurante-livingbakkali/spanish" target="_blank" rel="noopener">Comprar vale</a></article>
+ </div>
+</div></section>
+
+<section class="pad" id="privado" style="padding-top:20px"><div class="wrap">
+ <div class="priv rv">
+  <div>
+   <span class="k">Sala privada</span><h2>Tu privado, al momento.</h2>
+   <p style="font-size:18px;color:var(--ink-2);margin-top:14px;max-width:40ch">Elige cuándo y te decimos el consumo mínimo y la señal para confirmar.</p>
+   <div class="opts" role="group" aria-label="Cuándo">
+    <button type="button" aria-pressed="true" data-i="0">Domingo a jueves<small>Comida o cena</small></button>
+    <button type="button" aria-pressed="false" data-i="1">Viernes, sábado o festivo<small>Comida o cena</small></button>
+    <button type="button" aria-pressed="false" data-i="2">Uso exclusivo de tarde<small>17:30–21:00</small></button>
+   </div>
+  </div>
+  <div class="sum" aria-live="polite"><span class="k">Consumo mínimo</span><big id="min">300 €</big>
+   <div class="row"><span>Señal para confirmar (30 %)</span><b id="dep">90 €</b></div>
+   <div class="row"><span>Personas</span><b id="cap">Hasta 10</b></div>
+   <div class="row"><span>Horario</span><b id="hor">13:30–17:30 · desde 21:30</b></div>
+   <a class="btn b-wa" id="ask" href="#" target="_blank" rel="noopener" style="justify-self:start;margin-top:8px"><svg><use href="#wa"/></svg>Pedir el privado</a>
+  </div>
+ </div>
+ <p class="note">La señal se descuenta de la cuenta final. Condiciones completas en las <a href="https://livingbakkali.com/wp-content/uploads/2026/11/Condiciones_Reserva_Eventos_Grupo_Jugando_Con_Fuego.pdf" target="_blank" rel="noopener" style="text-decoration:underline">condiciones de reserva</a>.</p>
+</div></section>
+
+<div class="fuse" aria-hidden="true"></div>
+<section class="night" id="lugar"><div class="wrap">
+ <span class="k">El lugar</span><h2 class="rv">Un oasis de adobe en València.</h2>
+ <p class="lead rv">Curvas, tonos tierra y ventanas al estilo de la arquitectura árabe: un espacio diseñado por el estudio Masquespacio para que cada rincón esconda algo por descubrir.</p>
+ <p class="quote rv">«En un desierto te pierdes. Aquí te encuentras.»<small>It's time for Living</small></p>
+</div></section>
+
+<section class="pad" id="contacto"><div class="wrap">
+ <span class="k">Dónde estamos</span>
+ <a class="addr" href="https://maps.google.com/?q=Living+Bakkali+Calle+Chile+9+Valencia" target="_blank" rel="noopener">Calle Chile, 9</a>
+ <div class="cg">
+  <div class="cc"><span class="k">Restaurante</span><b>696 384 259</b><a class="btn b-terra" href="https://www.covermanager.com/reservation/module_restaurant/restaurante-livingbakkali/spanish" target="_blank" rel="noopener"><svg><use href="#cal"/></svg>Reservar mesa</a><a class="btn b-glass" href="tel:+34696384259"><svg><use href="#tel"/></svg>Llamar</a></div>
+  <div class="cc"><span class="k">Privados, grupos y eventos</span><b>682 64 80 54</b><a class="btn b-wa" href="https://wa.me/34682648054?text=Hola%20Living%20Bakkali%2C%20quer%C3%ADa%20informaci%C3%B3n%20sobre%20un%20evento" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a></div>
+  <div class="cc"><span class="k">Cómo llegar</span><b>Calle Chile, 9 · 46021 València</b><span style="color:var(--ink-2)">Muy cerca de Mestalla.</span><a class="btn b-glass" href="https://maps.google.com/?q=Living+Bakkali+Calle+Chile+9+Valencia" target="_blank" rel="noopener">Abrir mapa</a><span class="k">Horario</span><b style="font-size:17px">Todos los días, 13:00–00:30</b></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Living Bakkali · Calle Chile, 9 · València</span><span>It's time for Living</span></div></footer>
+<nav class="dock" aria-label="Contacto rápido"><a href="tel:+34696384259"><svg><use href="#tel"/></svg>Llamar</a><a href="https://www.covermanager.com/reservation/module_restaurant/restaurante-livingbakkali/spanish" target="_blank" rel="noopener"><svg><use href="#cal"/></svg>Reservar</a></nav>
+
+<script>
+document.documentElement.classList.add('js');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=id=>document.getElementById(id);
+/* calculadora del privado (datos de su web) */
+const P=[{n:'de domingo a jueves',m:300,c:'Hasta 10',h:'13:30–17:30 · desde 21:30'},{n:'en viernes, sábado o festivo',m:500,c:'Hasta 10',h:'13:30–17:30 · desde 21:30'},{n:'de uso exclusivo de tarde',m:300,c:'Hasta 12',h:'17:30–21:00'}];
+function priv(i){const p=P[i];$('min').textContent=p.m+' €';$('dep').textContent=Math.round(p.m*.3)+' €';$('cap').textContent=p.c;$('hor').textContent=p.h;
+ $('ask').href='https://wa.me/34682648054?text='+encodeURIComponent('Hola Living Bakkali, quería reservar el privado '+p.n+'. ¿Qué fechas tenéis?');
+ document.querySelectorAll('.opts button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===i))}
+document.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>priv(+b.dataset.i));priv(0);
+/* abierto ahora: todos los días de 13:00 a 00:30 */
+(function(){try{const f=new Intl.DateTimeFormat('es-ES',{timeZone:'Europe/Madrid',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());const m=+f.find(x=>x.type==='hour').value*60+ +f.find(x=>x.type==='minute').value;
+ const open=m>=780||m<30;const c=$('chip');c.classList.toggle('off',!open);c.querySelector('span').textContent=open?'Abierto ahora':'Cerrado · abre a las 13:00'}catch(e){}})();
+/* cabecera y barra */
+const hdr=$('hdr'),dock=document.querySelector('.dock'),night=$('lugar');
+function onS(){hdr.classList.toggle('up',scrollY>30);dock.classList.toggle('show',scrollY>innerHeight*.55);const r=night.getBoundingClientRect();hdr.classList.toggle('dark',r.top<60&&r.bottom>60)}
+addEventListener('scroll',onS,{passive:true});onS();
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+/* portada 3D: un muro de adobe con ventanas en arco y, delante, un cuenco de cerámica humeante; la luz del desierto va cambiando; dibujado en vivo con WebGL */
+(function(){const cv=$('gl'),gl=cv.getContext('webgl',{antialias:false,alpha:true,premultipliedAlpha:false});
+ if(!gl){cv.remove();return}
+ const VS='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+ const FS=`precision highp float;uniform vec2 R;uniform float T;uniform vec2 M;uniform float W;
+ mat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
+ float hash(vec3 p){p=fract(p*.3183+.1);p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}
+ float noise(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);
+  return mix(mix(mix(hash(i),hash(i+vec3(1,0,0)),f.x),mix(hash(i+vec3(0,1,0)),hash(i+vec3(1,1,0)),f.x),f.y),mix(mix(hash(i+vec3(0,0,1)),hash(i+vec3(1,0,1)),f.x),mix(hash(i+vec3(0,1,1)),hash(i+vec3(1,1,1)),f.x),f.y),f.z);}
+ float fbm(vec3 p){float a=.5,s=0.;for(int i=0;i<4;i++){s+=a*noise(p);p*=2.03;a*=.5;}return s;}
+ float arch(vec2 p,float w,float h){vec2 q=p;q.y-=h;float top=length(q)-w;float rect=max(abs(p.x)-w,max(-p.y,q.y));return q.y>0.?top:max(abs(p.x)-w,-p.y);}
+ vec3 pose(vec3 p){p.xz*=rot(-.35+M.x*.5+.08*sin(T*.2));p.yz*=rot(.12+M.y*.2);p.y+=.9;return p;}
+ vec2 map(vec3 p){vec3 q=pose(p);
+  float wall=abs(q.z+1.2+.25*sin(q.x*.9))-.22;wall=max(wall,max(abs(q.x)-3.6,max(q.y-3.2,-q.y)));
+  vec2 a1=vec2(mod(q.x+.9,1.8)-.9,q.y-.5);float hole=arch(a1,.45,1.1);wall=max(wall,-hole);
+  float flr=q.y+.0;flr=max(flr,max(abs(q.x)-4.,max(abs(q.z)-3.,-q.y-.2)));
+  vec2 r=vec2(wall,0.);if(flr<r.x)r=vec2(flr,1.);
+  vec3 b=q-vec3(.3,.0,.6);float sph=length(b-vec3(0.,.75,0.))-.75;float bowl=max(abs(sph)-.05,b.y-.72);bowl=max(bowl,-b.y);
+  float tbl=max(length(b.xz)-1.15,abs(b.y+.03)-.05);
+  float food=max(length((b-vec3(0.,.55,0.))*vec3(1.,1.6,1.))-.62,b.y-.84);
+  if(bowl<r.x)r=vec2(bowl,2.);if(food<r.x)r=vec2(food,3.);
+  return r;}
+ vec3 nor(vec3 p){vec2 e=vec2(.0015,0.);return normalize(vec3(map(p+e.xyy).x-map(p-e.xyy).x,map(p+e.yxy).x-map(p-e.yxy).x,map(p+e.yyx).x-map(p-e.yyx).x));}
+ void main(){vec2 uv=(gl_FragCoord.xy-.5*R)/min(R.x,R.y);uv.x-=W*.34;uv.y-=(1.-W)*.42+W*.05;
+  vec3 ro=vec3(0.,0.,7.5+(1.-W)*1.4+W*2.),rd=normalize(vec3(uv,-1.8));float t=0.;vec2 h;bool hit=false;
+  for(int i=0;i<110;i++){h=map(ro+rd*t);if(h.x<.001){hit=true;break;}t+=h.x*.8;if(t>20.)break;}
+  float tEnd=hit?t:20.;vec3 col=vec3(0.);float al=0.;
+  vec3 L=normalize(vec3(.6*cos(T*.15)-.2,.6,.5));
+  if(hit){vec3 p=ro+rd*t,n=nor(p),q=pose(p);float dif=max(dot(n,L),0.);float sh=1.;
+   vec3 so=p+n*.02;float st=.05;for(int i=0;i<24;i++){float d=map(so+L*st).x;if(d<.002){sh=.35;break;}st+=max(d,.04);if(st>6.)break;}
+   float grain=.92+.08*fbm(q*6.);
+   if(h.y<.5){col=vec3(.86,.62,.46)*grain*(.35+.75*dif*sh);col=mix(col,vec3(.95,.75,.58),.1);}
+   else if(h.y<1.5){col=vec3(.83,.65,.5)*grain*(.45+.6*dif*sh);al=smoothstep(4.,2.5,length(q.xz));}
+   else if(h.y<2.5){col=vec3(.25,.45,.5)*(.35+.7*dif*sh)+vec3(.9)*pow(max(dot(reflect(-L,n),-rd),0.),30.)*.6;}
+   else{float f=fbm(q*5.);col=mix(vec3(.75,.42,.2),vec3(.95,.8,.45),f)*(.45+.65*dif);}
+   if(h.y!=1.)al=1.;}
+  float acc=0.;vec3 cc=vec3(0.);
+  for(int i=0;i<28;i++){float s=ro.z-2.+float(i)*.12;if(s>tEnd)break;vec3 p=pose(ro+rd*s)-vec3(.3,.85,.6);
+   if(p.y<0.||p.y>2.6)continue;float rad=.2+p.y*.3;float fall=smoothstep(rad,rad*.2,length(p.xz-vec2(.18*sin(p.y*2.-T),0.)));
+   float dn=fbm(vec3(p.x*2.,p.y*1.4-T*.7,p.z*2.))*fall*smoothstep(2.6,.3,p.y);dn=max(dn-.16,0.)*1.3;
+   cc+=(1.-acc)*dn*vec3(1.,.97,.93);acc+=(1.-acc)*dn;}
+  col=col*(1.-acc)+cc;al=max(al,acc);
+  gl_FragColor=vec4(col/max(al,.001)*min(al,1.),al);}`;
+ function mk(t,s){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o}
+ const pr=gl.createProgram();gl.attachShader(pr,mk(gl.VERTEX_SHADER,VS));gl.attachShader(pr,mk(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);
+ if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){console.log(gl.getProgramInfoLog(pr));cv.remove();return}
+ gl.useProgram(pr);gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);const bf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+ const lp=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);
+ const U=x=>gl.getUniformLocation(pr,x),uR=U('R'),uT=U('T'),uM=U('M'),uW=U('W');
+ let mx=0,my=0,tx=0,ty=0,vis=true,run=false;const t0=performance.now();
+ function size(){const dpr=Math.min(devicePixelRatio||1,innerWidth<700?1.25:1.1);cv.width=cv.clientWidth*dpr;cv.height=cv.clientHeight*dpr;gl.viewport(0,0,cv.width,cv.height)}
+ size();addEventListener('resize',()=>{size();if(RM)draw(2)});
+ addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5},{passive:true});
+ function draw(t){mx+=(tx-mx)*.05;my+=(ty-my)*.05;gl.uniform2f(uR,cv.width,cv.height);gl.uniform1f(uT,t);gl.uniform2f(uM,mx,my);gl.uniform1f(uW,innerWidth>=980?1:0);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.drawArrays(gl.TRIANGLES,0,3)}
+ function f(x){if(!vis){run=false;return}draw((x-t0)/1000);requestAnimationFrame(f)}
+ new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis&&!RM&&!run){run=true;requestAnimationFrame(f)}}).observe(cv);
+ if(RM)draw(2)})();
+</script>
+</body>
+</html>
