@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Talleres Carlos · Adaptación de vehículos KIVI, chapa y mecánica en Burjassot</title>
+<meta name="description" content="Talleres Carlos, Burjassot: adaptación de vehículos para movilidad reducida (KIVI), chapa y pintura rápida y taller mecánico. Tel. 96 390 27 24 · WhatsApp 634 456 022.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f4f6f5">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:oklch(97% .005 170);--bg-2:oklch(99.6% .002 170);--ink:oklch(22% .02 200);--ink-2:oklch(43% .02 200);--ink-3:oklch(58% .02 200);
+  --line:oklch(89% .01 180);--teal:oklch(48% .1 190);--teal-2:oklch(40% .09 192);--teal-l:oklch(93% .03 185);--amber:oklch(74% .16 60);--wa:oklch(63% .15 150);
+  --night:oklch(21% .025 210);--night-2:oklch(27% .03 210);--night-line:oklch(35% .03 210);
+  --font-display:'Schibsted Grotesk',system-ui,sans-serif;--font-body:'Atkinson Hyperlegible',system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);--max:1200px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{-webkit-text-size-adjust:100%}
+body{font:18px/1.6 var(--font-body);color:var(--ink);background:var(--bg);-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:10px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.demo-bar{position:relative;z-index:50;background:var(--ink);color:var(--bg);font-size:13px;text-align:center;padding:7px 14px}
+h1,h2,h3{font-family:var(--font-display);font-weight:800;letter-spacing:-.04em;line-height:.95;overflow-wrap:break-word;min-width:0}
+h2{font-size:clamp(42px,7.6vw,90px)}
+.k{font-size:15px;color:var(--ink-3);font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:999px;font-weight:700;font-size:17px;border:0;cursor:pointer;transition:transform .12s var(--ease),background-color .2s var(--ease),box-shadow .2s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:20px;height:20px}
+.b-teal{background:var(--teal);color:#fff;box-shadow:0 12px 30px -12px var(--teal)}
+.b-wa{background:var(--wa);color:#fff}
+.b-glass{background:oklch(100% 0 0/.66);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.b-amber{background:var(--amber);color:var(--ink)}
+@media (hover:hover){.b-teal:hover{background:var(--teal-2)}.b-glass:hover{background:#fff}}
+header{position:fixed;left:0;right:0;top:44px;z-index:40;transition:top .3s var(--ease)}
+header.up{top:10px}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:10px;height:62px;margin:0 12px;padding:0 8px 0 16px;border-radius:999px;background:oklch(100% 0 0/.66);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.8),0 10px 30px -20px oklch(25% .02 200/.5);max-width:var(--max);transition:background-color .3s var(--ease),color .3s var(--ease)}
+@media (min-width:1224px){.hd{margin:0 auto}}
+header.dark .hd{background:oklch(27% .03 210/.66);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.08);color:var(--bg)}
+.brand b{font:800 21px/1 var(--font-display);letter-spacing:-.03em;display:block}
+.brand small{display:block;font-size:12px;opacity:.65;margin-top:3px}
+.hd nav{display:none;gap:4px}
+.hd nav a{padding:8px 14px;border-radius:999px;font-size:16px;opacity:.75;transition:opacity .2s var(--ease),background-color .2s var(--ease)}
+@media (hover:hover){.hd nav a:hover{opacity:1;background:oklch(50% .02 200/.1)}}
+.hd .btn{min-height:46px;padding:0 18px;font-size:16px}
+@media (min-width:980px){.hd nav{display:flex}}
+@media (max-width:420px){.hd .btn span{display:none}.hd .btn{padding:0 14px}}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:130px 0 40px;overflow:hidden;background:radial-gradient(70% 55% at 70% 32%,var(--bg-2),transparent 70%),linear-gradient(var(--teal-l),var(--bg))}
+#gl{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:oklch(100% 0 0/.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.9);font-size:15px;font-weight:700}
+.chip i{width:9px;height:9px;border-radius:50%;background:var(--wa)}
+.chip i.off{background:var(--ink-3)}
+.hero h1{font-size:clamp(58px,13.5vw,156px);max-width:9ch}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln span{display:block;animation:up 1.1s var(--ease) both}
+.hero h1 .ln:nth-child(2) span{animation-delay:.1s}
+.hero h1 em{font-style:normal;color:var(--teal)}
+@keyframes up{from{transform:translateY(110%)}}
+.hb{display:grid;gap:22px;margin-top:22px;align-items:end}
+.hb p{font-size:20px;color:var(--ink-2);max-width:34ch;line-height:1.5}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+@media (min-width:980px){.hb{grid-template-columns:minmax(0,1fr) auto}}
+section.pad{padding:90px 0}
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px;margin-bottom:30px}
+.sh p{font-size:19px;color:var(--ink-2);max-width:38ch}
+/* adaptaciones */
+.ad{display:grid;gap:18px}
+@media (min-width:980px){.ad{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}}
+.list{display:grid;gap:8px}
+.it{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;align-items:center;min-height:72px;padding:10px 16px;border-radius:20px;border:0;cursor:pointer;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);text-align:left;transition:background-color .2s var(--ease),color .2s var(--ease),transform .12s var(--ease)}
+.it:active{transform:scale(.98)}
+.it svg{width:44px;height:44px;color:var(--teal)}
+.it b{font:700 21px/1.15 var(--font-display);letter-spacing:-.02em;display:block}
+.it[aria-pressed=true]{background:var(--ink);color:#fff;box-shadow:none}
+.it[aria-pressed=true] svg{color:var(--amber)}
+.det{position:sticky;top:96px;border-radius:30px;background:var(--teal);color:#fff;padding:28px;display:grid;gap:14px;min-height:330px;align-content:start}
+.det h3{font-size:clamp(38px,4.6vw,58px)}
+.det p{font-size:19px;color:oklch(94% .02 185);max-width:36ch}
+.det .btn{justify-self:start}
+.det small{font-size:14px;color:oklch(88% .03 185)}
+/* chapa */
+.fuse{height:200px;background:linear-gradient(var(--bg),var(--night))}
+.night{background:var(--night);color:var(--bg);padding:20px 0 110px}
+.night h2{color:var(--bg)}
+.night .k{color:oklch(78% .08 70)}
+.ch{display:grid;gap:30px;align-items:center}
+@media (min-width:980px){.ch{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:60px}}
+.night .lead{color:oklch(84% .02 200);font-size:20px;max-width:40ch;margin-top:18px}
+.shot{border-radius:30px;background:var(--night-2);padding:26px;display:grid;gap:16px}
+.shot ol{list-style:none;display:grid;gap:4px;counter-reset:s}
+.shot li{display:flex;gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--night-line);font-size:19px;counter-increment:s}
+.shot li::before{content:counter(s);font:800 34px/1 var(--font-display);color:var(--amber);width:30px}
+/* mecanica */
+.mec{display:grid;gap:12px}
+@media (min-width:980px){.mec{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.mec article{border-radius:26px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);padding:24px;display:grid;gap:10px}
+.mec h3{font-size:34px}
+.mec p{color:var(--ink-2)}
+/* contacto */
+.now{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border-radius:999px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);font-weight:700}
+.now i{width:10px;height:10px;border-radius:50%;background:var(--wa)}
+.now.off i{background:var(--ink-3)}
+.tel{display:block;font:800 clamp(56px,13vw,160px)/.9 var(--font-display);letter-spacing:-.05em;margin:18px 0 30px;white-space:nowrap;transition:color .3s var(--ease)}
+@media (hover:hover){.tel:hover{color:var(--teal)}}
+.cg{display:grid;gap:12px}
+@media (min-width:980px){.cg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cc{border-radius:24px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);padding:22px;display:flex;flex-direction:column;gap:14px}
+.cc b{font-size:19px}
+.hours{display:grid;gap:6px}
+.hours div{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.hours div.today{font-weight:700;color:var(--teal)}
+form{display:grid;gap:10px}
+input,select{width:100%;font:17px var(--font-body);padding:14px 16px;border-radius:14px;border:0;box-shadow:inset 0 0 0 1px var(--line);background:var(--bg);color:var(--ink)}
+input:focus-visible,select:focus-visible{outline:none;box-shadow:inset 0 0 0 3px var(--teal)}
+.ok{display:none;color:var(--teal);font-weight:700}
+footer{padding:30px 0 120px;font-size:15px;color:var(--ink-3)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.dock{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:6px;padding:6px;border-radius:999px;background:oklch(22% .02 210/.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 20px 40px -16px oklch(10% .02 210/.6);transition:transform .4s var(--ease),opacity .3s var(--ease);opacity:0;transform:translate(-50%,140%)}
+.dock.show{opacity:1;transform:translateX(-50%)}
+.dock a{display:flex;align-items:center;gap:8px;min-height:50px;padding:0 20px;border-radius:999px;color:#fff;font-weight:700;font-size:16px;white-space:nowrap;transition:transform .12s var(--ease)}
+.dock a:active{transform:scale(.95)}
+.dock a:first-child{background:oklch(100% 0 0/.12)}.dock a:last-child{background:var(--wa)}
+.dock svg{width:18px;height:18px}
+@media (min-width:980px){.dock{display:none}footer{padding-bottom:30px}}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.dock{opacity:1;transform:translateX(-50%)}}
+</style>
+</head>
+<body>
+<div class="demo-bar">Propuesta de rediseño preparada por MejoraPaginas · Demo no oficial</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></symbol>
+ <symbol id="i-mandos" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="22" cy="22" r="16"/><circle cx="22" cy="22" r="4"/><path d="M6 22h12M26 22h12M22 26v12"/></symbol>
+ <symbol id="i-silla" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="8" r="3"/><path d="M20 13v12h11l4 9"/><path d="M20 19h9"/><path d="M15 20a10 10 0 1 0 14 12"/></symbol>
+ <symbol id="i-rampa" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 36h36"/><path d="M8 36 34 20v16"/><path d="M34 20V10h6v26"/></symbol>
+ <symbol id="i-piso" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 30V14h32v16"/><path d="M6 30h32"/><path d="M16 30v6h12v-6" stroke-dasharray="3 3"/><path d="M22 18v8m-3-3 3 3 3-3"/></symbol>
+ <symbol id="i-grua" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 38V8h20"/><path d="M30 8v8"/><path d="M26 16h8v6h-8z"/><path d="M6 38h12"/></symbol>
+ <symbol id="i-asiento" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M14 6h8l2 18h10v8H16z"/><path d="M20 32v6M30 32v6"/><path d="M34 12a8 8 0 0 1 4 7" stroke-linecap="round"/></symbol>
+</svg>
+
+<header id="hdr"><div class="hd">
+ <a class="brand" href="#inicio"><b>Talleres Carlos</b><small>Adaptaciones KIVI · Burjassot</small></a>
+ <nav aria-label="Principal"><a href="#adaptaciones">Adaptaciones</a><a href="#chapa">Chapa y pintura</a><a href="#mecanica">Mecánica</a><a href="#contacto">Contacto</a></nav>
+ <a class="btn b-wa" href="https://wa.me/34634456022?text=Hola%20Talleres%20Carlos%2C%20quer%C3%ADa%20consultaros%20una%20cosa" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span>WhatsApp</span></a>
+</div></header>
+
+<main id="inicio">
+<section class="hero" aria-label="Portada">
+ <canvas id="gl" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <div class="chips"><span class="chip" id="chip"><i></i><span>Horario de lunes a viernes</span></span><span class="chip">Adaptaciones KIVI</span></div>
+  <h1><span class="ln"><span>Tu coche,</span></span><span class="ln"><span><em>a tu medida.</em></span></span></h1>
+  <div class="hb">
+   <p>Adaptamos vehículos para conducir y viajar con movilidad reducida. Y arreglamos golpes y averías.</p>
+   <div class="cta"><a class="btn b-teal" href="tel:+34963902724"><svg><use href="#tel"/></svg>96 390 27 24</a><a class="btn b-glass" href="#adaptaciones">Ver adaptaciones</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="pad" id="adaptaciones" style="padding-top:30px"><div class="wrap">
+ <div class="sh"><h2>¿Qué necesitas?</h2><p>Elige una adaptación y cuéntanos tu caso: te orientamos sobre la solución que encaja con tu vehículo.</p></div>
+ <div class="ad">
+  <div class="list" role="group" aria-label="Adaptaciones">
+   <button class="it" type="button" aria-pressed="true" data-i="0"><svg><use href="#i-mandos"/></svg><span><b>Mandos adaptados</b></span></button>
+   <button class="it" type="button" aria-pressed="false" data-i="1"><svg><use href="#i-silla"/></svg><span><b>Conducir desde la silla</b></span></button>
+   <button class="it" type="button" aria-pressed="false" data-i="2"><svg><use href="#i-rampa"/></svg><span><b>Plataformas y rampas</b></span></button>
+   <button class="it" type="button" aria-pressed="false" data-i="3"><svg><use href="#i-piso"/></svg><span><b>Rebaje de piso</b></span></button>
+   <button class="it" type="button" aria-pressed="false" data-i="4"><svg><use href="#i-grua"/></svg><span><b>Grúas</b></span></button>
+   <button class="it" type="button" aria-pressed="false" data-i="5"><svg><use href="#i-asiento"/></svg><span><b>Asientos adaptados</b></span></button>
+  </div>
+  <div class="det rv" aria-live="polite"><span class="k" style="color:oklch(90% .05 185)">Adaptación KIVI</span><h3 id="dt"></h3><p id="dp"></p><a class="btn b-amber" id="dw" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Consultar mi caso</a><small>Te respondemos por WhatsApp o te llamamos, como prefieras.</small></div>
+ </div>
+</div></section>
+
+<div class="fuse" aria-hidden="true"></div>
+<section class="night" id="chapa"><div class="wrap ch">
+ <div class="rv"><span class="k">Chapa y pintura exprés</span><h2>¿Un golpe? Mándanos una foto.</h2><p class="lead">Roces aparcando, abolladuras o arañazos: los reparamos y pintamos rápido y a buen precio, para que estés sin coche el menor tiempo posible.</p></div>
+ <div class="shot rv"><ol><li>Haz una foto del golpe</li><li>Mándala por WhatsApp</li><li>Te damos presupuesto sin compromiso</li></ol><a class="btn b-wa" style="justify-self:start" href="https://wa.me/34634456022?text=Hola%2C%20os%20mando%20una%20foto%20del%20golpe%20para%20presupuesto" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Mandar foto del golpe</a></div>
+</div></section>
+
+<section class="pad" id="mecanica"><div class="wrap">
+ <div class="sh"><h2>Y la mecánica.</h2><p>Revisiones y averías en el mismo taller.</p></div>
+ <div class="mec">
+  <article class="rv"><h3>Electromecánica</h3><p>Mantenimiento, revisiones y reparación mecánica de tu vehículo.</p></article>
+  <article class="rv"><h3>Electricidad</h3><p>Diagnóstico y reparación del sistema eléctrico.</p></article>
+  <article class="rv"><h3>Electrónica</h3><p>Localización de averías en los sistemas electrónicos del coche.</p></article>
+ </div>
+</div></section>
+
+<section class="pad" id="contacto" style="padding-top:20px"><div class="wrap">
+ <span class="now" id="now"><i></i><span>Lunes a viernes, mañana y tarde</span></span>
+ <a class="tel" href="tel:+34963902724">96 390 27 24</a>
+ <div class="cg">
+  <div class="cc"><span class="k">Dónde estamos</span><b>Calle Ronda del Castell, s/n · Burjassot (Valencia)</b><a class="btn b-glass" href="https://maps.google.com/?q=Talleres+Carlos+Ronda+del+Castell+Burjassot" target="_blank" rel="noopener">Cómo llegar</a><span class="k">Correo</span><a href="mailto:tallerescarlos@tallerescarlos.net" style="font-weight:700;overflow-wrap:anywhere">tallerescarlos@tallerescarlos.net</a></div>
+  <div class="cc"><span class="k">Horario</span><div class="hours" id="hours"><div><span>Lunes a viernes</span><span>9:00–14:00 · 16:00–19:00</span></div><div><span>Sábado y domingo</span><span>Cerrado</span></div></div><a class="btn b-wa" href="https://wa.me/34634456022?text=Hola%20Talleres%20Carlos%2C%20quer%C3%ADa%20consultaros%20una%20cosa" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp 634 456 022</a></div>
+  <div class="cc"><span class="k">Te llamamos</span><form id="f" novalidate><input placeholder="Tu nombre" aria-label="Nombre" autocomplete="name"><input type="tel" inputmode="tel" placeholder="Tu teléfono" aria-label="Teléfono" autocomplete="tel"><select aria-label="Me interesa"><option>Adaptar mi vehículo</option><option>Chapa y pintura</option><option>Mecánica</option></select><button class="btn b-teal" type="submit">Enviar</button><p class="ok" id="ok" role="status">Mensaje enviado (demo)</p></form></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Talleres Carlos · Calle Ronda del Castell, s/n · Burjassot</span><span>Adaptación de vehículos KIVI, chapa y pintura y mecánica</span></div></footer>
+<nav class="dock" aria-label="Contacto rápido"><a href="tel:+34963902724"><svg><use href="#tel"/></svg>Llamar</a><a href="https://wa.me/34634456022?text=Hola%20Talleres%20Carlos%2C%20quer%C3%ADa%20consultaros%20una%20cosa" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a></nav>
+
+<script>
+document.documentElement.classList.add('js');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=id=>document.getElementById(id);
+/* adaptaciones */
+const A=[['Mandos adaptados','Mandos para manejar el vehículo según tu movilidad: acelerador, freno o dirección donde mejor te vengan.'],
+ ['Conducir desde la silla','Adaptaciones para conducir sin salir de tu silla de ruedas.'],
+ ['Plataformas y rampas','Para entrar y salir del vehículo en silla de ruedas, sin esfuerzo.'],
+ ['Rebaje de piso','Más altura interior para viajar cómodamente sentado en la silla.'],
+ ['Grúas','Para cargar la silla de ruedas o facilitar el paso de la silla al asiento.'],
+ ['Asientos adaptados','Asientos que facilitan subir y bajar del vehículo.']];
+function pick(i){$('dt').textContent=A[i][0];$('dp').textContent=A[i][1];$('dw').href='https://wa.me/34634456022?text='+encodeURIComponent('Hola Talleres Carlos, quería consultar sobre '+A[i][0].toLowerCase()+' para mi vehículo.');
+ document.querySelectorAll('.it').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===i))}
+document.querySelectorAll('.it').forEach(b=>b.onclick=()=>pick(+b.dataset.i));pick(0);
+/* abierto ahora (hora de España) */
+(function(){try{const f=new Intl.DateTimeFormat('es-ES',{timeZone:'Europe/Madrid',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+ const g=t=>f.find(x=>x.type===t).value,wd=g('weekday'),m=+g('hour')*60+ +g('minute');const lab=['lun','mar','mié','jue','vie'].some(d=>wd.startsWith(d));
+ const open=lab&&((m>=540&&m<840)||(m>=960&&m<1140));const txt=open?'Abierto ahora':(lab&&m<1140?'Cerrado · abre a las '+(m<540?'9:00':'16:00'):'Cerrado · abre el lunes a las 9:00');
+ const t2=!open&&lab&&m>=1140&&!wd.startsWith('vie')?'Cerrado · abre mañana a las 9:00':txt;
+ [$('now'),$('chip')].forEach(el=>{el.querySelector('span').textContent=t2;if(!open){el.classList.add('off');el.querySelector('i').classList.add('off')}});
+ if(lab)$('hours').firstElementChild.classList.add('today');else $('hours').lastElementChild.classList.add('today')}catch(e){}})();
+/* cabecera y barra */
+const hdr=$('hdr'),dock=document.querySelector('.dock'),night=$('chapa');
+function onS(){hdr.classList.toggle('up',scrollY>30);dock.classList.toggle('show',scrollY>innerHeight*.55);const r=night.getBoundingClientRect();hdr.classList.toggle('dark',r.top<60&&r.bottom>60)}
+addEventListener('scroll',onS,{passive:true});onS();
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+$('f').onsubmit=e=>{e.preventDefault();$('ok').style.display='block'};
+/* portada 3D: un coche adaptado que despliega su rampa trasera para la silla de ruedas y la vuelve a recoger; dibujado en vivo con WebGL */
+(function(){const cv=$('gl'),gl=cv.getContext('webgl',{antialias:false,alpha:true,premultipliedAlpha:false});
+ if(!gl){cv.remove();return}
+ const VS='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+ const FS=`precision highp float;uniform vec2 R;uniform float T;uniform vec2 M;uniform float W;
+ mat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
+ float rbox(vec3 p,vec3 b,float r){vec3 q=abs(p)-b+r;return length(max(q,0.))+min(max(q.x,max(q.y,q.z)),0.)-r;}
+ float smin(float a,float b,float k){float h=clamp(.5+.5*(b-a)/k,0.,1.);return mix(b,a,h)-k*h*(1.-h);}
+ float whl(vec3 q){vec2 d=vec2(length(q.xy)-.4,abs(q.z)-.15);return min(max(d.x,d.y),0.)+length(max(d,0.))-.04;}
+ float OP(){float f=fract(T/8.);return smoothstep(.1,.35,f)*(1.-smoothstep(.65,.9,f));}
+ vec3 pose(vec3 p){p.xz*=rot(2.35+M.x*.7+.18*sin(T*.2));p.yz*=rot(.18+M.y*.25);p.y+=.6;return p;}
+ vec2 map(vec3 p){p=pose(p);
+  float b=rbox(p-vec3(0.,.62,0.),vec3(1.9,.3,.82),.24);
+  vec3 c=p-vec3(-.35,1.12,0.);c.x*=1.+max(c.y+.1,0.)*.5;float cab=rbox(c,vec3(1.35,.32,.74),.24)*.85;
+  float d=smin(b,cab,.18);
+  for(int i=0;i<2;i++){float sx=i==0?1.2:-1.2;float cut=max(length(p.xy-vec2(sx,.4))-.52,.44-abs(p.z));d=max(d,-cut);}
+  float door=max(abs(p.x+1.98)-.2,max(abs(p.z)-.52,abs(p.y-.95)-.55));d=max(d,-door*step(.02,OP()));
+  vec2 r=vec2(d,0.);
+  for(int i=0;i<4;i++){float sx=i<2?1.2:-1.2;float sz=mod(float(i),2.)<.5?.74:-.74;float w=whl(p-vec3(sx,.4,sz));if(w<r.x)r=vec2(w,length((p-vec3(sx,.4,sz)).xy)>.27?2.:3.);}
+  float th=mix(1.5708,3.36,OP());vec2 u=vec2(cos(th),sin(th));vec3 q=p-vec3(-2.05,.36,0.);float hh=clamp(dot(q.xy,u),0.,1.25);
+  float rp=max(length(q.xy-u*hh)-.035,abs(q.z)-.48)-.01;if(rp<r.x)r=vec2(rp,4.);
+  float fl=max(length(p.xz*vec2(.6,1.))-2.2,abs(p.y+.04)-.04);if(fl<r.x)r=vec2(fl,5.);
+  return r;}
+ vec3 nor(vec3 p){vec2 e=vec2(.0015,0.);return normalize(vec3(map(p+e.xyy).x-map(p-e.xyy).x,map(p+e.yxy).x-map(p-e.yxy).x,map(p+e.yyx).x-map(p-e.yyx).x));}
+ vec3 env(vec3 d){float y=d.y*.5+.5;vec3 c=mix(vec3(.85,.88,.87),vec3(.99,.995,.99),y);float a=atan(d.x,d.z);c-=vec3(.5)*smoothstep(.9,.99,sin(a*3.+.6))*smoothstep(-.3,.4,d.y);return c;}
+ void main(){vec2 uv=(gl_FragCoord.xy-.5*R)/min(R.x,R.y);uv.x-=W*.4;uv.y-=(1.-W)*.52+W*.14;
+  vec3 ro=vec3(0.,0.,9.4+(1.-W)*1.+W*5.),rd=normalize(vec3(uv,-1.8));float t=0.;vec2 h;bool hit=false;
+  for(int i=0;i<110;i++){h=map(ro+rd*t);if(h.x<.001){hit=true;break;}t+=h.x*.8;if(t>20.)break;}
+  if(!hit){gl_FragColor=vec4(0.);return;}
+  vec3 p=ro+rd*t,n=nor(p),q=pose(p);float fr=pow(1.-max(dot(n,-rd),0.),3.);vec3 rf=env(reflect(rd,n));vec3 col;float al=1.;
+  float dif=max(dot(n,normalize(vec3(.4,.8,.5))),0.);
+  if(h.y<.5){bool gl2=q.y>.98&&q.y<1.34&&abs(q.z)<.72&&q.x<.95;col=gl2?vec3(.05,.08,.09)+rf*.45:mix(vec3(.1,.42,.45)*(.35+.65*dif),rf,.12+.6*fr);
+   if(q.x>2.02&&q.y>.55&&q.y<.76&&abs(q.z)>.38)col=vec3(1.);if(q.x<-1.9&&q.y>.62&&q.y<.8&&abs(q.z)>.56)col=vec3(.95,.2,.1);
+   if(q.x<-1.7&&abs(q.z)<.52&&q.y>.4&&q.y<1.5&&OP()>.02)col=vec3(.12,.14,.15)*(.5+.5*dif);}
+  else if(h.y<2.5){col=vec3(.06)*(.4+.6*dif)+rf*.06;}
+  else if(h.y<3.5){col=rf*vec3(.92,.93,.95);}
+  else if(h.y<4.5){col=vec3(.8,.82,.84)*(.4+.6*dif)+rf*.3;vec3 qq=q-vec3(-2.05,.36,0.);if(abs(qq.z)>.42)col=vec3(.98,.6,.12)*(.5+.5*dif);}
+  else{al=smoothstep(2.2,1.,length(q.xz*vec2(.6,1.)));col=vec3(.86,.88,.87)*(.8+.2*dif);}
+  gl_FragColor=vec4(col,al);}`;
+ function mk(t,s){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o}
+ const pr=gl.createProgram();gl.attachShader(pr,mk(gl.VERTEX_SHADER,VS));gl.attachShader(pr,mk(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);
+ if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){cv.remove();return}
+ gl.useProgram(pr);gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);const bf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+ const lp=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);
+ const U=x=>gl.getUniformLocation(pr,x),uR=U('R'),uT=U('T'),uM=U('M'),uW=U('W');
+ let mx=0,my=0,tx=0,ty=0,vis=true,run=false;const t0=performance.now();
+ function size(){const dpr=Math.min(devicePixelRatio||1,innerWidth<700?1.5:1.25);cv.width=cv.clientWidth*dpr;cv.height=cv.clientHeight*dpr;gl.viewport(0,0,cv.width,cv.height)}
+ size();addEventListener('resize',()=>{size();if(RM)draw(4)});
+ addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5},{passive:true});
+ function draw(t){mx+=(tx-mx)*.05;my+=(ty-my)*.05;gl.uniform2f(uR,cv.width,cv.height);gl.uniform1f(uT,t);gl.uniform2f(uM,mx,my);gl.uniform1f(uW,innerWidth>=980?1:0);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.drawArrays(gl.TRIANGLES,0,3)}
+ function f(x){if(!vis){run=false;return}draw((x-t0)/1000);requestAnimationFrame(f)}
+ new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis&&!RM&&!run){run=true;requestAnimationFrame(f)}}).observe(cv);
+ if(RM)draw(4)})();
+</script>
+</body>
+</html>
