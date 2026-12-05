@@ -53,7 +53,7 @@ h3{font-size:22px;letter-spacing:-.03em}
 /* cabecera */
 header{position:sticky;top:0;z-index:60;background:oklch(12% 0 0/.8);backdrop-filter:saturate(1.8) blur(20px);-webkit-backdrop-filter:saturate(1.8) blur(20px);color:var(--w)}
 .hd{display:flex;align-items:center;gap:6px;height:var(--hh);max-width:var(--max);margin:0 auto;padding:0 12px 0 20px}
-.brand{font-weight:800;font-size:18px;letter-spacing:-.04em;margin-right:auto;display:flex;align-items:center;gap:8px}
+.brand{white-space:nowrap;font-weight:800;font-size:18px;letter-spacing:-.04em;margin-right:auto;display:flex;align-items:center;gap:8px}
 .brand i{width:22px;height:22px;border-radius:7px;background:linear-gradient(135deg,var(--ti1),var(--ti2));display:block}
 .nav{display:none;gap:2px;font-size:13px;color:var(--w2);margin-right:auto}
 .nav>div{position:static}
@@ -72,6 +72,7 @@ header{position:sticky;top:0;z-index:60;background:oklch(12% 0 0/.8);backdrop-fi
 .mega .cols a{height:auto;padding:5px 0;font-size:14px;color:var(--w2);break-inside:avoid}
 .mega .cols a small{color:var(--w3);margin-left:6px}
 @media (min-width:1000px){.nav{display:flex}.hd .menu-btn{display:none}}
+@media (max-width:400px){.hd{padding:0 6px 0 16px;gap:0}.ic{width:40px}.brand{font-size:17px}}
 .top-promo{background:var(--bk2);color:var(--w2);font-size:13px;text-align:center;padding:9px 16px;position:relative;z-index:59}
 .top-promo b{color:#fff;font-weight:600}
 .top-promo a{color:var(--link-d)}
@@ -115,15 +116,15 @@ header{position:sticky;top:0;z-index:60;background:oklch(12% 0 0/.8);backdrop-fi
 .sh p{color:var(--ink-2);font-size:19px;margin-top:10px;max-width:40ch}
 .tiles{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
 @media (min-width:880px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.tile{position:relative;border-radius:26px;background:var(--card);padding:20px;min-height:230px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.tile{position:relative;border-radius:26px;background:var(--card);padding:20px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
 .tile b{font-size:22px;letter-spacing:-.03em;position:relative;z-index:1}
 .tile span{font-size:14px;color:var(--ink-2);position:relative;z-index:1}
-.tile .im{position:absolute;inset:auto -6% -4% auto;width:72%;aspect-ratio:1;display:grid;place-items:center}
-.tile .im img{width:100%;height:100%;object-fit:contain}
-.tile.dk{background:var(--bk);color:var(--w)}
-.tile.dk span{color:var(--w2)}
-.tile.sale{background:linear-gradient(160deg,oklch(30% .12 25),var(--bk) 70%);color:var(--w)}
-.tile.sale span{color:oklch(85% .06 25)}
+.tile .im{position:relative;width:100%;aspect-ratio:4/3;margin-top:14px;display:grid;place-items:center}
+.tile .im img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.tile .im svg{width:60%;height:100%}
+.tile.dk{background:#fff}
+.tile.sale{background:oklch(95% .035 25)}
+.tile.sale b{color:var(--sale)}
 @media (hover:hover){.tile:hover{transform:translateY(-4px);box-shadow:0 24px 40px -24px oklch(20% 0 0/.35)}}
 
 /* tarjetas de producto */
@@ -133,7 +134,7 @@ header{position:sticky;top:0;z-index:60;background:oklch(12% 0 0/.8);backdrop-fi
 .pc{position:relative;border-radius:22px;background:var(--card);padding:14px 14px 16px;display:flex;flex-direction:column;gap:6px;transition:transform .35s var(--ease),box-shadow .35s var(--ease);min-width:0}
 @media (hover:hover){.pc:hover{transform:translateY(-3px);box-shadow:0 22px 36px -24px oklch(20% 0 0/.35)}.pc:hover .ph img{transform:scale(1.04)}}
 .ph{aspect-ratio:1;border-radius:14px;display:grid;place-items:center;overflow:hidden;background:var(--card)}
-.ph img{width:88%;height:88%;object-fit:contain;transition:transform .5s var(--ease)}
+.ph img{width:88%;height:88%;object-fit:contain;mix-blend-mode:multiply;transition:transform .5s var(--ease)}
 .ph svg{width:62%;height:62%}
 .pc .nm{font-weight:600;font-size:15px;line-height:1.25;letter-spacing:-.015em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.5em}
 .pr{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
