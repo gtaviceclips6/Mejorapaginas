@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Judiestetik · Centre d'Estètica en Sueca</title>
+<meta name="description" content="Judiestetik, centre d'estètica en Sueca: estética avanzada facial y corporal, cuidado de la piel y maquillaje corrector. C/ Fillola, 4. Tel. 667 33 28 89.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f3f0f6">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:oklch(96.2% .01 305);--bg-2:oklch(99.2% .004 305);--ink:oklch(21% .035 300);--ink-2:oklch(45% .035 300);--ink-3:oklch(62% .03 300);
+  --line:oklch(89% .02 305);--pur:oklch(37% .09 300);--pur-2:oklch(52% .12 305);--lil:oklch(80% .08 310);--lil-l:oklch(93% .035 310);--skin:oklch(84% .05 50);--ok:oklch(64% .15 155);--wa:oklch(63% .15 150);
+  --night:oklch(19% .04 300);--night-2:oklch(26% .05 300);--night-line:oklch(34% .05 300);
+  --font-display:'Marcellus',Georgia,serif;--font-body:'Geist',system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);--max:1200px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{-webkit-text-size-adjust:100%}
+body{font:17px/1.55 var(--font-body);color:var(--ink);background:var(--bg);-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--pur-2);outline-offset:3px;border-radius:10px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.demo-bar{position:relative;z-index:50;background:var(--ink);color:var(--bg);font-size:13px;text-align:center;padding:7px 14px}
+h1,h2,h3{font-family:var(--font-display);font-weight:400;letter-spacing:-.02em;line-height:1;overflow-wrap:break-word;min-width:0}
+h2{font-size:clamp(40px,8.4vw,92px)}
+h3{font-size:28px;line-height:1.1}
+.k{font-size:14px;color:var(--ink-3);font-weight:500}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;font-weight:600;font-size:16px;border:0;cursor:pointer;transition:transform .12s var(--ease),background-color .2s var(--ease),box-shadow .2s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:19px;height:19px}
+.b-pur{background:var(--pur);color:#fff;box-shadow:0 12px 30px -12px var(--pur)}
+.b-ink{background:var(--ink);color:var(--bg)}
+.b-glass{background:oklch(100% 0 0/.6);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.b-wa{background:var(--wa);color:#fff}
+@media (hover:hover){.b-pur:hover{background:var(--pur-2)}.b-ink:hover{background:var(--pur)}.b-glass:hover{background:#fff}}
+header{position:fixed;left:0;right:0;top:44px;z-index:40;transition:top .3s var(--ease)}
+header.up{top:10px}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:10px;height:62px;margin:0 12px;padding:0 8px 0 18px;border-radius:999px;background:oklch(100% 0 0/.62);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.8),0 10px 30px -20px oklch(30% .06 300/.5);max-width:var(--max);transition:background-color .3s var(--ease)}
+@media (min-width:1224px){.hd{margin:0 auto}}
+header.dark .hd{background:oklch(95% .02 305/.88)}
+.brand img{height:36px;width:auto}
+.hd nav{display:none;gap:4px}
+.hd nav a{padding:8px 14px;border-radius:999px;font-size:15px;opacity:.75;transition:opacity .2s var(--ease),background-color .2s var(--ease)}
+@media (hover:hover){.hd nav a:hover{opacity:1;background:oklch(50% .03 300/.1)}}
+.hd .btn{min-height:46px;padding:0 18px;font-size:15px}
+@media (min-width:980px){.hd nav{display:flex}}
+@media (max-width:420px){.hd .btn span{display:none}.hd .btn{padding:0 14px}.brand img{height:30px}}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:130px 0 40px;overflow:hidden}
+#gl{position:absolute;inset:0;width:100%;height:100%}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:26%;background:linear-gradient(transparent,var(--bg));pointer-events:none}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:oklch(100% 0 0/.66);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.9);font-size:14px;font-weight:600}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--pur-2)}
+.chip.closed i{background:var(--ink-3)}
+.hero h1{font-size:clamp(56px,13.5vw,150px);max-width:10ch}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln span{display:block;animation:up 1.1s var(--ease) both}
+.hero h1 .ln:nth-child(2) span{animation-delay:.1s}
+.hero h1 em{font-style:normal;color:var(--pur-2)}
+@keyframes up{from{transform:translateY(110%)}}
+.hb{display:grid;gap:22px;margin-top:20px;align-items:end}
+.hb p{font-size:19px;color:var(--ink-2);max-width:32ch;line-height:1.45}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+@media (min-width:980px){.hb{grid-template-columns:minmax(0,1fr) auto}}
+section.pad{padding:90px 0}
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px;margin-bottom:30px}
+.sh p{font-size:18px;color:var(--ink-2);max-width:38ch}
+/* camuflaje */
+.cam{display:grid;gap:24px;align-items:center}
+@media (min-width:980px){.cam{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px}}
+.face{position:relative;border-radius:30px;background:linear-gradient(160deg,var(--lil-l),oklch(97% .015 40));aspect-ratio:1/1;max-width:480px;width:100%;margin:0 auto;overflow:hidden;box-shadow:0 40px 80px -40px oklch(30% .08 300/.5)}
+.face svg{width:100%;height:100%}
+.rng{margin-top:22px}
+.rng input{width:100%;accent-color:var(--pur)}
+.rng .lb{display:flex;justify-content:space-between;font-size:14px;color:var(--ink-3);margin-top:6px}
+.cam p{font-size:18px;color:var(--ink-2);margin-top:16px;max-width:40ch}
+/* objetivo */
+.gn{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:6px;margin-bottom:18px}
+.gn::-webkit-scrollbar{display:none}
+.gn button{flex:none;min-height:50px;padding:0 20px;border-radius:999px;border:0;box-shadow:inset 0 0 0 1px var(--line);background:var(--bg-2);font-weight:600;font-size:15px;cursor:pointer;transition:background-color .2s var(--ease),color .2s var(--ease),transform .12s var(--ease)}
+.gn button:active{transform:scale(.96)}
+.gn button[aria-pressed=true]{background:var(--pur);color:#fff;box-shadow:none}
+.gp{display:grid;gap:14px}
+@media (min-width:980px){.gp{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}}
+.gcard{border-radius:28px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);padding:26px;display:flex;flex-direction:column;gap:16px}
+.gcard h3{font-size:clamp(36px,5.4vw,58px)}
+.gcard p{color:var(--ink-2)}
+.steps{list-style:none;counter-reset:s;display:grid;gap:8px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:center;padding:12px 14px;border-radius:16px;background:var(--bg);box-shadow:inset 0 0 0 1px var(--line);animation:pop .35s var(--ease) both}
+.steps li::before{content:counter(s);width:30px;height:30px;border-radius:50%;background:var(--lil-l);color:var(--pur);display:grid;place-items:center;font:400 16px var(--font-display)}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}}
+.gart{border-radius:28px;background:var(--night);display:grid;place-items:center;min-height:300px;overflow:hidden}
+.gart svg{width:80%}
+/* lista */
+.list{border-top:1px solid var(--line)}
+.it{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.it b{font:400 clamp(30px,6vw,60px)/1.05 var(--font-display);display:block;transition:color .3s var(--ease),transform .4s var(--ease)}
+.it small{display:block;font-size:15px;color:var(--ink-2);margin-top:6px}
+.it .go{width:46px;height:46px;border-radius:50%;box-shadow:inset 0 0 0 1px var(--line);display:grid;place-items:center;transition:background-color .25s var(--ease),color .25s var(--ease),transform .25s var(--ease)}
+@media (hover:hover){.it:hover b{color:var(--pur-2);transform:translateX(6px)}.it:hover .go{background:var(--pur);color:#fff;transform:rotate(-45deg)}}
+.note{font-size:14px;color:var(--ink-3);margin-top:14px}
+/* noche */
+.fuse{height:200px;background:linear-gradient(var(--bg),var(--night))}
+.night{background:var(--night);color:var(--bg);padding:20px 0 100px}
+.night h2{color:var(--bg)}
+.night .k{color:oklch(70% .05 305)}
+.night .lead{color:oklch(80% .03 305);font-size:19px;max-width:42ch;margin-top:18px}
+.jd{display:grid;gap:26px;align-items:end}
+@media (min-width:980px){.jd{grid-template-columns:auto minmax(0,1fr);gap:60px}}
+.J{font:400 clamp(84px,19vw,230px)/.85 var(--font-display);background:linear-gradient(180deg,var(--bg) 30%,var(--lil));-webkit-background-clip:text;background-clip:text;color:transparent}
+.vals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--night-line);border-radius:24px;overflow:hidden;box-shadow:inset 0 0 0 1px var(--night-line);margin-top:70px}
+@media (min-width:980px){.vals{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.vals div{background:var(--night);padding:22px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.vals b{font:400 24px/1.1 var(--font-display)}
+.vals p{font-size:15px;color:oklch(76% .03 305);margin-top:6px}
+/* contacto */
+.tel{display:block;font:400 clamp(54px,13vw,160px)/.92 var(--font-display);margin:14px 0 30px;transition:color .3s var(--ease)}
+@media (hover:hover){.tel:hover{color:var(--pur-2)}}
+.cg{display:grid;gap:12px}
+@media (min-width:980px){.cg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cc{border-radius:24px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);padding:22px;display:flex;flex-direction:column;gap:14px}
+.cc b{font-size:18px;letter-spacing:-.01em}
+.cc .logo{width:100%;max-width:260px;height:auto}
+form{display:grid;gap:10px}
+input,select{width:100%;font:16px var(--font-body);padding:14px 16px;border-radius:14px;border:0;box-shadow:inset 0 0 0 1px var(--line);background:var(--bg);color:var(--ink)}
+input:focus-visible,select:focus-visible{outline:none;box-shadow:inset 0 0 0 2px var(--pur-2)}
+.ok{display:none;color:var(--ok);font-weight:600}
+footer{padding:30px 0 120px;font-size:14px;color:var(--ink-3)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.dock{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:6px;padding:6px;border-radius:999px;background:oklch(22% .04 300/.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 20px 40px -16px oklch(10% .04 300/.6);transition:transform .4s var(--ease),opacity .3s var(--ease);opacity:0;transform:translate(-50%,140%)}
+.dock.show{opacity:1;transform:translateX(-50%)}
+.dock a{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;color:#fff;font-weight:600;font-size:15px;white-space:nowrap;transition:transform .12s var(--ease)}
+.dock a:active{transform:scale(.95)}
+.dock a:first-child{background:oklch(100% 0 0/.12)}.dock a:last-child{background:var(--wa)}
+.dock svg{width:18px;height:18px}
+@media (min-width:980px){.dock{display:none}footer{padding-bottom:30px}}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.dock{opacity:1;transform:translateX(-50%)}}
+</style>
+</head>
+<body>
+<div class="demo-bar">Propuesta de rediseño preparada por MejoraPaginas · Demo no oficial</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+ <symbol id="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<header id="hdr"><div class="hd">
+ <a class="brand" href="#inicio" aria-label="Judiestetik, inicio"><img src="img/logo.png" alt="Judiestetik Centre d'Estètica" width="1030" height="360"></a>
+ <nav aria-label="Principal"><a href="#camuflaje">Camuflaje</a><a href="#piel">Tu piel</a><a href="#tratamientos">Tratamientos</a><a href="#contacto">Contacto</a></nav>
+ <a class="btn b-wa" href="https://wa.me/34667332889?text=Hola%20Judith%2C%20quer%C3%ADa%20pedir%20cita" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span>Pedir cita</span></a>
+</div></header>
+
+<main id="inicio">
+<section class="hero" aria-label="Portada">
+ <canvas id="gl" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <div class="chips"><span class="chip"><i></i>Centre d'Estètica · Sueca</span><span class="chip"><i></i>Estética avanzada</span></div>
+  <h1><span class="ln"><span>Tu piel,</span></span><span class="ln"><span>en <em>buenas manos.</em></span></span></h1>
+  <div class="hb">
+   <p>Tratamientos faciales y corporales con aparatología, y el trato cercano de Judith.</p>
+   <div class="cta"><a class="btn b-pur" href="https://wa.me/34667332889?text=Hola%20Judith%2C%20quer%C3%ADa%20pedir%20cita" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Pedir cita</a><a class="btn b-glass" href="#piel">¿Qué necesita tu piel?</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="pad" id="piel" style="padding-top:30px"><div class="wrap">
+ <div class="sh"><h2>¿Qué necesita tu piel?</h2><p>Elige y te contamos cómo lo trabajamos en cabina.</p></div>
+ <div class="gn" id="gn"></div>
+ <div class="gp"><div class="gcard rv"><span class="k" id="gk"></span><h3 id="gt"></h3><p id="gpx"></p><ol class="steps" id="gs"></ol><a class="btn b-ink" id="gwa" href="#" target="_blank" rel="noopener" style="align-self:flex-start"><svg><use href="#wa"/></svg>Preguntar a Judith</a></div><div class="gart rv" id="gart" aria-hidden="true"></div></div>
+</div></section>
+
+<section class="pad" id="camuflaje" style="padding-top:10px"><div class="wrap cam">
+ <div class="face rv" aria-hidden="true">
+  <svg viewBox="0 0 400 400">
+   <defs><radialGradient id="sk" cx=".42" cy=".38" r=".7"><stop offset="0" stop-color="#f6d8c8"/><stop offset="1" stop-color="#e3b39e"/></radialGradient>
+   <radialGradient id="mk" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#b8645e" stop-opacity=".75"/><stop offset=".6" stop-color="#c77b70" stop-opacity=".45"/><stop offset="1" stop-color="#d59a8b" stop-opacity="0"/></radialGradient>
+   <linearGradient id="cv" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ebc3b0"/><stop offset="1" stop-color="#e8bea9"/></linearGradient>
+   <clipPath id="cl"><rect id="clr" x="0" y="0" width="0" height="400"/></clipPath></defs>
+   <path d="M60 400 C70 300 90 230 150 190 C120 150 118 80 170 50 C230 15 300 50 310 120 C318 170 300 205 270 222 C320 250 340 320 345 400Z" fill="url(#sk)"/>
+   <path d="M150 190 C165 220 205 240 250 232" stroke="#d7a48f" stroke-width="3" fill="none" opacity=".6"/>
+   <ellipse cx="238" cy="118" rx="22" ry="9" fill="#2b1d2a" opacity=".75"/><path d="M212 103 Q238 92 262 104" stroke="#3a2638" stroke-width="5" fill="none" stroke-linecap="round"/>
+   <path d="M262 160 Q275 170 268 182" stroke="#c98d79" stroke-width="3" fill="none" stroke-linecap="round"/>
+   <path d="M226 200 Q244 210 262 200" stroke="#b5645d" stroke-width="7" fill="none" stroke-linecap="round"/>
+   <g id="spot"><ellipse cx="190" cy="160" rx="46" ry="34" fill="url(#mk)"/><circle cx="178" cy="150" r="5" fill="#a75a52" opacity=".5"/><circle cx="203" cy="168" r="4" fill="#a75a52" opacity=".45"/><circle cx="192" cy="146" r="3" fill="#a75a52" opacity=".4"/></g>
+   <g clip-path="url(#cl)"><ellipse cx="190" cy="160" rx="58" ry="44" fill="url(#cv)"/></g>
+   <rect id="bar" x="0" y="40" width="3" height="320" rx="1.5" fill="#fff" opacity=".9"/>
+  </svg>
+ </div>
+ <div class="rv">
+  <span class="k">Maquillaje corrector</span>
+  <h2>Que no se note.</h2>
+  <p>Camuflaje con líneas de maquillaje corrector profesional para manchas, rojeces o marcas, y fotoprotección para cuidarlas. Mueve la barra y mira cómo se cubre.</p>
+  <div class="rng"><input type="range" id="cr" min="0" max="100" value="0" aria-label="Cobertura del maquillaje corrector"><div class="lb"><span>Sin cubrir</span><span>Cubierta</span></div></div>
+ </div>
+</div></section>
+
+<section class="pad" id="tratamientos" style="padding-top:10px"><div class="wrap">
+ <div class="sh"><h2>Tratamientos.</h2><span class="k">Toca uno para pedir cita</span></div>
+ <div class="list">
+  <a class="it" href="https://wa.me/34667332889?text=Hola%20Judith%2C%20quer%C3%ADa%20informaci%C3%B3n%20sobre%20tratamientos%20faciales" target="_blank" rel="noopener"><span><b>Tratamientos faciales</b><small>Higiene, hidratación y antiedad, con aparatología</small></span><span class="go"><svg width="18" height="18"><use href="#arr"/></svg></span></a>
+  <a class="it" href="https://wa.me/34667332889?text=Hola%20Judith%2C%20quer%C3%ADa%20informaci%C3%B3n%20sobre%20peelings" target="_blank" rel="noopener"><span><b>Peelings</b><small>Renovación de la piel con ácido glicólico</small></span><span class="go"><svg width="18" height="18"><use href="#arr"/></svg></span></a>
+  <a class="it" href="https://wa.me/34667332889?text=Hola%20Judith%2C%20quer%C3%ADa%20informaci%C3%B3n%20sobre%20tratamientos%20corporales" target="_blank" rel="noopener"><span><b>Tratamientos corporales</b><small>Estética avanzada para el cuerpo</small></span><span class="go"><svg width="18" height="18"><use href="#arr"/></svg></span></a>
+  <a class="it" href="https://wa.me/34667332889?text=Hola%20Judith%2C%20quer%C3%ADa%20informaci%C3%B3n%20sobre%20maquillaje%20corrector" target="_blank" rel="noopener"><span><b>Maquillaje corrector</b><small>Camuflaje de manchas, rojeces y marcas</small></span><span class="go"><svg width="18" height="18"><use href="#arr"/></svg></span></a>
+  <a class="it" href="https://wa.me/34667332889?text=Hola%20Judith%2C%20quer%C3%ADa%20un%20consejo%20para%20mi%20piel" target="_blank" rel="noopener"><span><b>Cosmética para casa</b><small>Te recomendamos la rutina que necesita tu piel</small></span><span class="go"><svg width="18" height="18"><use href="#arr"/></svg></span></a>
+ </div>
+ <p class="note">Tratamientos orientativos: los ajustamos con vuestra carta real.</p>
+</div></section>
+
+<div class="fuse" aria-hidden="true"></div>
+<section class="night" id="judith"><div class="wrap">
+ <div class="jd rv"><span class="J">Judith</span><div><span class="k">Quién te atiende</span><h2>Esteticista profesional.</h2><p class="lead">Al frente del centro en Sueca, con técnicas actuales de estética avanzada y productos profesionales.</p></div></div>
+ <div class="vals rv">
+  <div><span class="k">01</span><span><b>Trato cercano</b><p>Te escucha y te explica cada paso.</p></span></div>
+  <div><span class="k">02</span><span><b>Estética avanzada</b><p>Aparatología para cara y cuerpo.</p></span></div>
+  <div><span class="k">03</span><span><b>Producto profesional</b><p>Líneas de cosmética de cabina.</p></span></div>
+  <div><span class="k">04</span><span><b>Calidad y precio</b><p>Lo que más destacan sus clientas.</p></span></div>
+ </div>
+</div></section>
+
+<section class="pad" id="contacto"><div class="wrap">
+ <span class="k">Llama o escribe a Judith</span>
+ <a class="tel" href="https://wa.me/34667332889?text=Hola%20Judith%2C%20quer%C3%ADa%20pedir%20cita" target="_blank" rel="noopener">667 33 28 89</a>
+ <div class="cg">
+  <div class="cc"><img class="logo" src="img/logo.png" alt="" width="1030" height="360" loading="lazy"><span class="k">Dónde estamos</span><b>C/ Fillola, 4, 46410 Sueca (Valencia)</b><a class="btn b-glass" href="https://maps.google.com/?q=Judiestetik+Calle+Fillola+4+Sueca" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Cómo llegar</a></div>
+  <div class="cc"><span class="k">Contacto</span><b>Teléfono y WhatsApp: 667 33 28 89</b><a class="btn b-wa" href="https://wa.me/34667332889?text=Hola%20Judith%2C%20quer%C3%ADa%20pedir%20cita" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Escribir por WhatsApp</a><a class="btn b-glass" href="tel:+34667332889"><svg><use href="#tel"/></svg>Llamar</a><span class="k">Horario: aquí irá el vuestro</span></div>
+  <div class="cc"><span class="k">Pide tu cita</span><form id="f" novalidate><input placeholder="Tu nombre" aria-label="Nombre" autocomplete="name"><input type="tel" inputmode="tel" placeholder="Tu teléfono" aria-label="Teléfono" autocomplete="tel"><select aria-label="Tratamiento"><option>Facial</option><option>Peeling</option><option>Corporal</option><option>Maquillaje corrector</option><option>Consejo de cosmética</option></select><button class="btn b-ink" type="submit">Pedir cita</button><p class="ok" id="ok" role="status">Mensaje enviado (demo)</p></form></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Judiestetik · Centre d'Estètica · Sueca</span><span>Estética avanzada facial y corporal</span></div></footer>
+<nav class="dock" aria-label="Contacto rápido"><a href="tel:+34667332889"><svg><use href="#tel"/></svg>Llamar</a><a href="https://wa.me/34667332889?text=Hola%20Judith%2C%20quer%C3%ADa%20pedir%20cita" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a></nav>
+
+<script>
+document.documentElement.classList.add('js');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const WA=t=>'https://wa.me/34667332889?text='+encodeURIComponent('Hola Judith, quería información sobre '+t);
+/* que necesita tu piel (orientativo) */
+const G=[
+ {k:'Hidratación',t:'Piel con sed',p:'Cuando la piel tira, se ve apagada o con líneas finas por falta de agua.',s:['Limpieza y valoración de tu piel','Tratamiento hidratante en cabina','Mascarilla y sérum para casa'],c:['#c9a7e0','#7b5aa6']},
+ {k:'Renovación',t:'Piel renovada',p:'Para textura irregular, poros o tono poco uniforme.',s:['Valoración de tu piel','Peeling suave de ácido glicólico','Rutina de mantenimiento en casa'],c:['#e7b6c9','#9b4f7a']},
+ {k:'Antiedad',t:'Firmeza y luz',p:'Para arrugas finas y pérdida de firmeza, con aparatología de cabina.',s:['Valoración de tu piel','Tratamiento facial con aparatología','Plan de sesiones a tu medida'],c:['#b7b0e8','#4d3f99']},
+ {k:'Manchas',t:'Que no se note',p:'Para manchas, rojeces o marcas que quieres cubrir con naturalidad.',s:['Te asesoramos el tono','Maquillaje corrector profesional','Fotoprotección para cuidarlas'],c:['#e9c1a8','#a5634a']},
+ {k:'Cuerpo',t:'Cuerpo cuidado',p:'Estética avanzada para el cuerpo.',s:['Valoración de la zona','Tratamiento corporal en cabina','Consejos para casa'],c:['#d7b9e6','#6f3f8f']}
+];
+const gn=document.getElementById('gn'),gart=document.getElementById('gart');
+gn.innerHTML=G.map((g,i)=>`<button type="button" aria-pressed="${i===0}" data-i="${i}">${g.k}</button>`).join('');
+function pick(i){const g=G[i];document.getElementById('gk').textContent=g.k;document.getElementById('gt').textContent=g.t;document.getElementById('gpx').textContent=g.p;
+ document.getElementById('gs').innerHTML=g.s.map((x,j)=>`<li style="animation-delay:${j*50}ms">${x}</li>`).join('');
+ document.getElementById('gwa').href=WA(g.t.toLowerCase());
+ const b=Array.from({length:9},(_,j)=>{const a=j/9*6.283+i,r=60+((j*37)%40);return `<circle cx="${150+Math.cos(a)*r}" cy="${150+Math.sin(a)*r}" r="${10+((j*13)%22)}" fill="url(#gg${i})" opacity=".9"><animate attributeName="cy" values="${150+Math.sin(a)*r};${150+Math.sin(a)*r-8};${150+Math.sin(a)*r}" dur="${4+j%3}s" repeatCount="indefinite"/></circle>`}).join('');
+ gart.innerHTML=`<svg viewBox="0 0 300 300"><defs><radialGradient id="gg${i}" cx=".35" cy=".3" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".35" stop-color="${g.c[0]}"/><stop offset="1" stop-color="${g.c[1]}"/></radialGradient></defs><circle cx="150" cy="150" r="54" fill="url(#gg${i})"/>${RM?b.replace(/<animate[^>]*\/>/g,''):b}</svg>`;
+ gn.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.i==i))}
+gn.querySelectorAll('button').forEach(b=>b.onclick=()=>pick(+b.dataset.i));pick(0);
+/* camuflaje */
+const cr=document.getElementById('cr'),clr=document.getElementById('clr'),bar=document.getElementById('bar');
+function cov(v){const x=120+v/100*150;clr.setAttribute('width',x);bar.setAttribute('x',x-1.5);bar.style.opacity=v>0&&v<100?.9:0}
+cr.oninput=()=>cov(+cr.value);cov(0);
+if(!RM){let done=false;new IntersectionObserver(e=>{if(e[0].isIntersecting&&!done){done=true;const s=performance.now();const f=n=>{const k=Math.min(1,(n-s)/1800),v=Math.sin(k*Math.PI)*70;cov(v);cr.value=v;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}},{threshold:.6}).observe(cr)}
+/* cabecera y barra */
+const hdr=document.getElementById('hdr'),dock=document.querySelector('.dock'),night=document.getElementById('judith');
+function onS(){hdr.classList.toggle('up',scrollY>30);dock.classList.toggle('show',scrollY>innerHeight*.55);const b=night.getBoundingClientRect();hdr.classList.toggle('dark',b.top<60&&b.bottom>60)}
+addEventListener('scroll',onS,{passive:true});onS();
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.getElementById('f').onsubmit=e=>{e.preventDefault();document.getElementById('ok').style.display='block'};
+/* portada 3D: perlas de cristal lila que se funden entre sí, como gotas de sérum, dibujadas en vivo con WebGL */
+(function(){const cv=document.getElementById('gl'),gl=cv.getContext('webgl',{antialias:false,alpha:true,premultipliedAlpha:false});
+ if(!gl){cv.remove();return}
+ const VS='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+ const FS=`precision highp float;uniform vec2 R;uniform float T;uniform vec2 M;uniform float W;
+ mat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
+ float smin(float a,float b,float k){float h=clamp(.5+.5*(b-a)/k,0.,1.);return mix(b,a,h)-k*h*(1.-h);}
+ float map(vec3 p){p.xz*=rot(T*.15+M.x*.7);p.yz*=rot(M.y*.4);
+  float d=length(p)-.72;
+  for(int i=0;i<6;i++){float f=float(i);vec3 c=vec3(sin(T*.5+f*1.7)*1.25,cos(T*.43+f*2.3)*.95,sin(T*.37+f*1.1)*.7);d=smin(d,length(p-c)-(.22+.08*mod(f,3.)),.45);}
+  return d;}
+ vec3 nor(vec3 p){vec2 e=vec2(.0015,0.);return normalize(vec3(map(p+e.xyy)-map(p-e.xyy),map(p+e.yxy)-map(p-e.yxy),map(p+e.yyx)-map(p-e.yyx)));}
+ vec3 env(vec3 d){float y=d.y*.5+.5;vec3 c=mix(vec3(.91,.89,.94),vec3(.99,.985,1.),y);float a=atan(d.x,d.z);
+  c-=vec3(.45,.45,.3)*smoothstep(.9,.99,sin(a*3.+.6))*smoothstep(-.3,.4,d.y);
+  c=mix(c,vec3(.3,.18,.45),smoothstep(.86,1.,sin(a*2.-1.2)));
+  c=mix(c,vec3(.72,.55,.88),pow(max(0.,-d.y),2.)*.8);c+=vec3(.15)*smoothstep(.98,1.,d.y);return c;}
+ void main(){vec2 uv=(gl_FragCoord.xy-.5*R)/min(R.x,R.y);uv.x-=W*.5;uv.y-=(1.-W)*.46-W*.03;
+  vec3 ro=vec3(0.,0.,5.6+(1.-W)*.9),rd=normalize(vec3(uv,-1.8));float t=0.,d;bool hit=false;
+  for(int i=0;i<90;i++){d=map(ro+rd*t);if(d<.001){hit=true;break;}t+=d*.9;if(t>11.)break;}
+  if(!hit){gl_FragColor=vec4(0.);return;}
+  vec3 p=ro+rd*t,n=nor(p);float fr=pow(1.-max(dot(n,-rd),0.),3.);
+  vec3 refl=env(reflect(rd,n));vec3 refr=vec3(env(refract(rd,n,.62)).r,env(refract(rd,n,.65)).g,env(refract(rd,n,.68)).b);
+  vec3 col=mix(refr*vec3(1.,.96,1.05),refl,.22+.78*fr);col=mix(col,vec3(.28,.15,.42),pow(fr,1.2)*.7);
+  gl_FragColor=vec4(col,1.);}`;
+ function mk(t,s){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o}
+ const pr=gl.createProgram();gl.attachShader(pr,mk(gl.VERTEX_SHADER,VS));gl.attachShader(pr,mk(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);
+ if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){cv.remove();return}
+ gl.useProgram(pr);const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+ const lp=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);
+ const uR=gl.getUniformLocation(pr,'R'),uT=gl.getUniformLocation(pr,'T'),uM=gl.getUniformLocation(pr,'M'),uW=gl.getUniformLocation(pr,'W');
+ let mx=0,my=0,tx=0,ty=0,vis=true,run=false;const t0=performance.now();
+ function size(){const dpr=Math.min(devicePixelRatio||1,innerWidth<700?1.5:1.25);cv.width=cv.clientWidth*dpr;cv.height=cv.clientHeight*dpr;gl.viewport(0,0,cv.width,cv.height)}
+ size();addEventListener('resize',()=>{size();if(RM)draw(2)});
+ addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5},{passive:true});
+ function draw(t){mx+=(tx-mx)*.05;my+=(ty-my)*.05;gl.uniform2f(uR,cv.width,cv.height);gl.uniform1f(uT,t);gl.uniform2f(uM,mx,my);gl.uniform1f(uW,innerWidth>=980?1:0);gl.drawArrays(gl.TRIANGLES,0,3)}
+ function f(n){if(!vis){run=false;return}draw((n-t0)/1000);requestAnimationFrame(f)}
+ new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis&&!RM&&!run){run=true;requestAnimationFrame(f)}}).observe(cv);
+ if(RM)draw(2)})();
+</script>
+</body>
+</html>
