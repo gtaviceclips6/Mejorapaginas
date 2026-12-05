@@ -253,7 +253,7 @@ def build(wr, head, header, footer, WA, bot_cards):
 ''' + footer() + '''<script>
 (function () {
   var $ = function (s) { return document.querySelector(s); };
-  var KEY = ''; /* clave de Google PageSpeed opcional (restringida a mejorapaginas.com); sin ella también funciona */
+  var KEY = 'AIzaSyDA4jgUn4WwfmbdszsNSvMPacfJS0zxKmk'; /* clave de Google PageSpeed opcional (restringida a mejorapaginas.com); sin ella también funciona */
   var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var lab = $('#lab'), rep = $('#rep'), log = $('#log'), scr = $('#dev-scr'), slices = $('#slices');
   var WA = '34634045679', busy = false, timers = [], lastErr = '';
