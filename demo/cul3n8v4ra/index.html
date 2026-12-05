@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cullerneu · Taller mecánico y neumáticos en Cullera</title>
+<meta name="description" content="Cullerneu, taller mecánico y especialista en neumáticos en Cullera: coche, 4x4, furgoneta, camión y agrícola. Carrer Sueca, 53. Tel. 961 72 36 57.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f2f2f3">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:oklch(96% .003 20);--bg-2:oklch(99.3% .001 20);--ink:oklch(17% .01 20);--ink-2:oklch(44% .01 20);--ink-3:oklch(61% .01 20);
+  --line:oklch(89% .005 20);--red:oklch(57% .22 27);--red-2:oklch(66% .2 30);--red-l:oklch(94% .03 25);--amb:oklch(80% .16 75);--ok:oklch(64% .15 155);
+  --night:oklch(14% .008 20);--night-2:oklch(21% .012 20);--night-line:oklch(30% .012 20);
+  --font-display:'Archivo',system-ui,sans-serif;--font-body:'Geist',system-ui,sans-serif;--font-mono:'Geist Mono',ui-monospace,monospace;
+  --ease:cubic-bezier(.16,1,.3,1);--max:1200px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{-webkit-text-size-adjust:100%}
+body{font:17px/1.55 var(--font-body);color:var(--ink);background:var(--bg);-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:10px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.demo-bar{position:relative;z-index:50;background:var(--ink);color:var(--bg);font-size:13px;text-align:center;padding:7px 14px}
+h1,h2,h3{font-family:var(--font-display);font-weight:800;font-stretch:72%;font-variation-settings:'wdth' 72;letter-spacing:-.01em;line-height:.92;text-transform:none;overflow-wrap:break-word;min-width:0}
+h2{font-size:clamp(46px,10vw,108px)}
+h3{font-size:24px;font-stretch:85%;line-height:1.1}
+.k{font-family:var(--font-mono);font-size:13px;color:var(--ink-3)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:14px;font-weight:600;font-size:16px;border:0;cursor:pointer;transition:transform .12s var(--ease),background-color .2s var(--ease),box-shadow .2s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:19px;height:19px}
+.b-red{background:var(--red);color:#fff;box-shadow:0 12px 30px -12px var(--red)}
+.b-ink{background:var(--ink);color:var(--bg)}
+.b-glass{background:oklch(100% 0 0/.62);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+@media (hover:hover){.b-red:hover{background:var(--red-2)}.b-ink:hover{background:var(--red)}.b-glass:hover{background:#fff}}
+header{position:fixed;left:0;right:0;top:44px;z-index:40;transition:top .3s var(--ease)}
+header.up{top:10px}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:10px;height:60px;margin:0 12px;padding:0 8px 0 12px;border-radius:18px;background:oklch(100% 0 0/.64);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.8),0 10px 30px -20px oklch(20% .02 20/.5);max-width:var(--max);transition:background-color .3s var(--ease),color .3s var(--ease)}
+@media (min-width:1224px){.hd{margin:0 auto}}
+header.dark .hd{background:oklch(22% .01 20/.62);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.08);color:var(--bg)}
+.brand{display:flex;align-items:center;gap:10px}
+.mk{width:40px;height:40px;border-radius:12px;background:var(--red);display:grid;place-items:center}
+.mk svg{width:26px;height:26px}
+.brand b{font:800 22px/1 var(--font-display);font-stretch:72%;font-variation-settings:'wdth' 72;letter-spacing:.01em}
+.brand small{display:block;font-size:12px;opacity:.6}
+.hd nav{display:none;gap:4px}
+.hd nav a{padding:8px 14px;border-radius:12px;font-size:15px;opacity:.75;transition:opacity .2s var(--ease),background-color .2s var(--ease)}
+@media (hover:hover){.hd nav a:hover{opacity:1;background:oklch(50% .01 20/.1)}}
+.hd .btn{min-height:44px;padding:0 16px;font-size:15px}
+header.dark .hd .b-ink{background:var(--bg);color:var(--ink)}
+@media (min-width:980px){.hd nav{display:flex}}
+@media (max-width:420px){.hd .btn span{display:none}.hd .btn{padding:0 14px}}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:130px 0 40px;overflow:hidden}
+#gl{position:absolute;inset:0;width:100%;height:100%}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:26%;background:linear-gradient(transparent,var(--bg));pointer-events:none}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:oklch(100% 0 0/.7);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.9);font-size:14px;font-weight:600}
+.chip .st{color:var(--amb)}
+.hero h1{font-size:clamp(64px,17vw,190px);max-width:9ch}
+.hero h1 .ln{display:block;overflow:hidden}
+.hero h1 .ln span{display:block;animation:up 1s var(--ease) both}
+.hero h1 .ln:nth-child(2) span{animation-delay:.09s}
+.hero h1 em{font-style:normal;color:var(--red)}
+@keyframes up{from{transform:translateY(110%)}}
+.hb{display:grid;gap:22px;margin-top:22px;align-items:end}
+.hb p{font-size:19px;color:var(--ink-2);max-width:32ch;line-height:1.45}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+@media (min-width:980px){.hb{grid-template-columns:minmax(0,1fr) auto}}
+section.pad{padding:90px 0}
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px;margin-bottom:30px}
+.sh p{font-size:18px;color:var(--ink-2);max-width:40ch}
+/* vehiculos */
+.veh{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:6px;margin-bottom:18px}
+.veh::-webkit-scrollbar{display:none}
+.veh button{flex:none;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 18px;border-radius:14px;border:0;box-shadow:inset 0 0 0 1px var(--line);background:var(--bg-2);font-weight:600;cursor:pointer;transition:background-color .2s var(--ease),color .2s var(--ease),transform .12s var(--ease)}
+.veh button:active{transform:scale(.96)}
+.veh button svg{width:30px;height:20px}
+.veh button[aria-pressed=true]{background:var(--ink);color:var(--bg);box-shadow:none}
+.vp{display:grid;gap:14px}
+@media (min-width:980px){.vp{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}}
+.vcard{border-radius:24px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);padding:24px;display:flex;flex-direction:column;gap:16px;min-height:280px}
+.vcard h3{font-size:clamp(34px,5vw,54px);font-stretch:72%}
+.vcard ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.vcard li{padding:8px 14px;border-radius:999px;background:var(--bg);box-shadow:inset 0 0 0 1px var(--line);font-size:15px;animation:pop .35s var(--ease) both}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}}
+.vart{border-radius:24px;background:linear-gradient(160deg,var(--red-l),oklch(97% .01 25));display:grid;place-items:center;min-height:260px;overflow:hidden}
+.vart svg{width:86%;height:auto;transition:transform .6s var(--ease)}
+/* descifrador */
+.dec{border-radius:28px;background:var(--night);color:var(--bg);padding:26px;overflow:hidden;position:relative}
+.dec .k{color:oklch(62% .01 20)}
+.code{display:flex;flex-wrap:wrap;gap:6px 4px;font:600 clamp(40px,10vw,92px)/1 var(--font-mono);letter-spacing:-.04em;margin:18px 0 22px}
+.code button{background:none;border:0;cursor:pointer;padding:4px 6px;border-radius:12px;color:oklch(75% .01 20);transition:color .2s var(--ease),background-color .2s var(--ease)}
+.code button.on{color:#fff;background:var(--red)}
+.code span{color:oklch(45% .01 20);align-self:center}
+.exp{display:grid;gap:4px;min-height:96px}
+.exp b{font:800 30px/1.05 var(--font-display);font-stretch:75%;font-variation-settings:'wdth' 75}
+.exp p{color:oklch(78% .01 20);max-width:46ch}
+.dec .hint{font-size:14px;color:oklch(60% .01 20);margin-top:14px}
+/* servicios */
+.list{border-top:1px solid var(--line)}
+.it{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
+.it b{font:800 clamp(30px,6.2vw,64px)/1 var(--font-display);font-stretch:72%;font-variation-settings:'wdth' 72;transition:color .3s var(--ease),transform .4s var(--ease);display:block}
+.it small{display:block;font-size:15px;color:var(--ink-2);margin-top:6px}
+.it .go{width:46px;height:46px;border-radius:14px;box-shadow:inset 0 0 0 1px var(--line);display:grid;place-items:center;transition:background-color .25s var(--ease),color .25s var(--ease)}
+@media (hover:hover){.it:hover b{color:var(--red);transform:translateX(6px)}.it:hover .go{background:var(--red);color:#fff}}
+/* noche */
+.fuse{height:200px;background:linear-gradient(var(--bg),var(--night))}
+.night{background:var(--night);color:var(--bg);padding:20px 0 100px}
+.night h2{color:var(--bg)}
+.night .k{color:oklch(62% .01 20)}
+.rate{display:grid;gap:26px;align-items:end}
+@media (min-width:980px){.rate{grid-template-columns:auto minmax(0,1fr);gap:60px}}
+.big{font:900 clamp(140px,32vw,320px)/.8 var(--font-display);font-stretch:70%;font-variation-settings:'wdth' 70;letter-spacing:-.02em;background:linear-gradient(180deg,var(--bg) 35%,var(--red-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.rate h2{font-size:clamp(40px,6.4vw,84px);overflow-wrap:normal}
+.night .lead{color:oklch(78% .01 20);font-size:19px;max-width:38ch;margin-top:14px}
+.agr{display:grid;gap:12px;margin-top:70px}
+@media (min-width:980px){.agr{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.agr div{border-radius:22px;background:var(--night-2);padding:22px;min-height:170px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.agr b{font:800 28px/1 var(--font-display);font-stretch:75%;font-variation-settings:'wdth' 75}
+.agr p{color:oklch(76% .01 20);font-size:15px;margin-top:8px}
+.ph{margin-top:12px;border-radius:22px;overflow:hidden;position:relative;aspect-ratio:16/9}
+@media (min-width:980px){.ph{aspect-ratio:21/8}}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph span{position:absolute;left:14px;bottom:14px;padding:8px 14px;border-radius:999px;background:oklch(15% .01 20/.7);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-size:14px;font-weight:600}
+/* visita */
+.tel{display:block;font:900 clamp(56px,14vw,170px)/.9 var(--font-display);font-stretch:70%;font-variation-settings:'wdth' 70;margin:14px 0 30px;transition:color .3s var(--ease)}
+@media (hover:hover){.tel:hover{color:var(--red)}}
+.cg{display:grid;gap:12px}
+@media (min-width:980px){.cg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cc{border-radius:24px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);padding:22px;display:flex;flex-direction:column;gap:14px}
+.cc b{font-size:18px;letter-spacing:-.01em}
+.cc .tall{border-radius:16px;aspect-ratio:1/1.1;object-fit:cover;width:100%;height:auto}
+form{display:grid;gap:10px}
+input,select{width:100%;font:16px var(--font-body);padding:14px 16px;border-radius:14px;border:0;box-shadow:inset 0 0 0 1px var(--line);background:var(--bg);color:var(--ink)}
+input:focus-visible,select:focus-visible{outline:none;box-shadow:inset 0 0 0 2px var(--red)}
+.ok{display:none;color:var(--ok);font-weight:600}
+footer{padding:30px 0 120px;font-size:14px;color:var(--ink-3)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.dock{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:6px;padding:6px;border-radius:20px;background:oklch(18% .01 20/.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 20px 40px -16px oklch(10% .02 20/.6);transition:transform .4s var(--ease),opacity .3s var(--ease);opacity:0;transform:translate(-50%,140%)}
+.dock.show{opacity:1;transform:translateX(-50%)}
+.dock a{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:15px;color:#fff;font-weight:600;font-size:15px;white-space:nowrap;transition:transform .12s var(--ease)}
+.dock a:active{transform:scale(.95)}
+.dock a:first-child{background:oklch(100% 0 0/.12)}.dock a:last-child{background:var(--red)}
+.dock svg{width:18px;height:18px}
+@media (min-width:980px){.dock{display:none}footer{padding-bottom:30px}}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.dock{opacity:1;transform:translateX(-50%)}}
+</style>
+</head>
+<body>
+<div class="demo-bar">Propuesta de rediseño preparada por MejoraPaginas · Demo no oficial</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+ <symbol id="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+ <symbol id="tyre" viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.2"><circle cx="16" cy="16" r="12"/><circle cx="16" cy="16" r="5"/><path d="M16 4v4M16 24v4M4 16h4M24 16h4M7.5 7.5l2.8 2.8M21.7 21.7l2.8 2.8M7.5 24.5l2.8-2.8M21.7 10.3l2.8-2.8"/></symbol>
+</svg>
+
+<header id="hdr"><div class="hd">
+ <a class="brand" href="#inicio"><span class="mk" aria-hidden="true"><svg><use href="#tyre"/></svg></span><span><b>CULLERNEU</b><small>Taller y neumáticos</small></span></a>
+ <nav aria-label="Principal"><a href="#vehiculos">Vehículos</a><a href="#medida">Tu medida</a><a href="#servicios">Servicios</a><a href="#visita">Dónde estamos</a></nav>
+ <a class="btn b-ink" href="tel:+34961723657"><svg><use href="#tel"/></svg><span>961 72 36 57</span></a>
+</div></header>
+
+<main id="inicio">
+<section class="hero" aria-label="Portada">
+ <canvas id="gl" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <div class="chips"><span class="chip"><span class="st">★★★★★</span>4,5 en Google · 236 opiniones</span><span class="chip">Red Confortauto</span></div>
+  <h1><span class="ln"><span>Ruedas y</span></span><span class="ln"><span>taller, en <em>Cullera.</em></span></span></h1>
+  <div class="hb">
+   <p>Neumáticos y mecánica para coche, 4x4, furgoneta, camión y vehículo agrícola.</p>
+   <div class="cta"><a class="btn b-red" href="tel:+34961723657"><svg><use href="#tel"/></svg>Llamar al taller</a><a class="btn b-glass" href="#medida">Descifra tu rueda</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="pad" id="vehiculos" style="padding-top:30px"><div class="wrap">
+ <div class="sh"><h2>¿Qué conduces?</h2><p>Elige tu vehículo y mira qué te hacemos.</p></div>
+ <div class="veh" id="veh"></div>
+ <div class="vp"><div class="vcard rv"><span class="k" id="vk">Coche</span><h3 id="vt"></h3><ul id="vl"></ul><a class="btn b-ink" href="tel:+34961723657" style="margin-top:auto;align-self:flex-start"><svg><use href="#tel"/></svg>Pedir cita</a></div><div class="vart rv" id="vart" aria-hidden="true"></div></div>
+</div></section>
+
+<section class="pad" id="medida" style="padding-top:10px"><div class="wrap"><div class="dec rv">
+ <span class="k">Descifra tu rueda · toca cada parte</span>
+ <div class="code" id="code"><button data-i="0" class="on">205</button><span>/</span><button data-i="1">55</button><button data-i="2">R</button><button data-i="3">16</button><button data-i="4">91</button><button data-i="5">V</button></div>
+ <div class="exp" aria-live="polite"><b id="et"></b><p id="ep"></p></div>
+ <p class="hint">Es la medida que va escrita en el lateral de tu neumático. Dínosla por teléfono y te decimos si la tenemos.</p>
+</div></div></section>
+
+<section class="pad" id="servicios" style="padding-top:10px"><div class="wrap">
+ <div class="sh"><h2>Servicios.</h2><span class="k">Toca uno para llamar</span></div>
+ <div class="list">
+  <a class="it" href="tel:+34961723657"><span><b>Neumáticos</b><small>Venta, montaje y reparación</small></span><span class="go"><svg width="18" height="18"><use href="#arr"/></svg></span></a>
+  <a class="it" href="tel:+34961723657"><span><b>Alineación de dirección</b><small>Para que el coche vaya recto y la rueda no se gaste</small></span><span class="go"><svg width="18" height="18"><use href="#arr"/></svg></span></a>
+  <a class="it" href="tel:+34961723657"><span><b>Aceite y filtros</b><small>Mecánica rápida, sin esperas largas</small></span><span class="go"><svg width="18" height="18"><use href="#arr"/></svg></span></a>
+  <a class="it" href="tel:+34961723657"><span><b>Revisión pre-ITV</b><small>Llega a la ITV sabiendo que pasas</small></span><span class="go"><svg width="18" height="18"><use href="#arr"/></svg></span></a>
+  <a class="it" href="tel:+34961723657"><span><b>Frenos y amortiguadores</b><small>Pastillas de freno, amortiguadores y escapes</small></span><span class="go"><svg width="18" height="18"><use href="#arr"/></svg></span></a>
+  <a class="it" href="tel:+34961723657"><span><b>Baterías y aire acondicionado</b><small>Cambio de batería y carga de aire</small></span><span class="go"><svg width="18" height="18"><use href="#arr"/></svg></span></a>
+  <a class="it" href="tel:+34961723657"><span><b>Autogas y accesorios</b><small>Autogas, y venta y montaje de accesorios</small></span><span class="go"><svg width="18" height="18"><use href="#arr"/></svg></span></a>
+ </div>
+</div></section>
+
+<div class="fuse" aria-hidden="true"></div>
+<section class="night" id="opiniones"><div class="wrap">
+ <div class="rate rv"><span class="big">4,5</span><div><span class="k">Google</span><h2>236 opiniones de conductores.</h2><p class="lead">Taller de proximidad de la red Confortauto en Cullera.</p></div></div>
+ <div class="agr rv">
+  <div><span class="k">agrícola</span><span><b>Tractores y maquinaria</b><p>Neumáticos, mantenimiento y engrase de vehículos agrícolas.</p></span></div>
+  <div><span class="k">industrial</span><span><b>Camiones y furgonetas</b><p>Neumáticos y servicios adaptados a vehículos industriales.</p></span></div>
+  <div><span class="k">particular</span><span><b>Coche y 4x4</b><p>Todo el mantenimiento del día a día.</p></span></div>
+ </div>
+ <div class="ph rv"><img src="img/cullera.webp" alt="Calle Sueca de Cullera, con la montaña al fondo" loading="lazy" width="752" height="594"><span>Carrer Sueca, Cullera</span></div>
+</div></section>
+
+<section class="pad" id="visita"><div class="wrap">
+ <span class="k">Llámanos</span>
+ <a class="tel" href="tel:+34961723657">961 72 36 57</a>
+ <div class="cg">
+  <div class="cc"><span class="k">Dónde estamos</span><b>Carrer Sueca, 53, 46400 Cullera (Valencia)</b><a class="btn b-glass" href="https://maps.google.com/?q=Cullerneu+Carrer+Sueca+53+Cullera" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Cómo llegar</a></div>
+  <div class="cc"><img class="tall" src="img/taller.webp" alt="Interior del taller con un coche en el elevador" loading="lazy" width="274" height="550"><span class="k">El taller</span><b>Abrimos el lunes a las 8:00</b><span class="k">Horario completo: pendiente de confirmar</span></div>
+  <div class="cc"><span class="k">Pide cita</span><form id="f" novalidate><input placeholder="Tu nombre" aria-label="Nombre" autocomplete="name"><input type="tel" inputmode="tel" placeholder="Tu teléfono" aria-label="Teléfono" autocomplete="tel"><input placeholder="Matrícula o medida de rueda" aria-label="Matrícula o medida de rueda"><select aria-label="Servicio"><option>Neumáticos</option><option>Aceite y filtros</option><option>Revisión pre-ITV</option><option>Frenos</option><option>Vehículo agrícola</option><option>Otra cosa</option></select><button class="btn b-ink" type="submit">Pedir cita</button><p class="ok" id="ok" role="status">Mensaje enviado (demo)</p></form></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Cullerneu, S.L. · Cullera</span><span>Taller mecánico y neumáticos</span></div></footer>
+<nav class="dock" aria-label="Contacto rápido"><a href="https://maps.google.com/?q=Cullerneu+Carrer+Sueca+53+Cullera" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Cómo llegar</a><a href="tel:+34961723657"><svg><use href="#tel"/></svg>Llamar</a></nav>
+
+<script>
+document.documentElement.classList.add('js');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* vehiculos (servicios reales de su ficha) */
+const car='<path d="M40 150h320" stroke="#e3c7c4" stroke-width="3"/><path d="M80 120l30-40h150l40 40h30q14 0 14 14v14H66v-14q0-14 14-14z" fill="#d23b32"/><path d="M118 86h56v34h-80zM186 86h70l30 34H186z" fill="#fde9e7"/>';
+const W=(x,r)=>`<g class="wh"><circle cx="${x}" cy="150" r="${r}" fill="#1b1414"/><circle cx="${x}" cy="150" r="${r*.45}" fill="#cfc8c7"/><circle cx="${x}" cy="150" r="${r*.12}" fill="#1b1414"/></g>`;
+const V=[
+ {k:'Coche',t:'Turismo',l:['Neumáticos','Alineación','Aceite y filtros','Pre-ITV','Frenos','Batería','Aire acondicionado'],i:'<path d="M110 150 L120 115 Q130 92 160 90 L240 90 Q265 92 280 115 L300 128 Q320 132 322 150Z" fill="#d23b32"/><path d="M140 115 L152 98 H195 V115Z M205 98 H240 L258 115 H205Z" fill="#fde9e7"/>'+W(150,24)+W(285,24),ic:'M3 13l2-5h12l3 4h2v4H3z'},
+ {k:'4x4',t:'Todoterreno',l:['Neumáticos 4x4','Alineación','Amortiguadores','Aceite y filtros','Escapes'],i:'<path d="M100 145 V108 Q100 82 126 82 H250 L290 112 H318 Q330 112 330 126 V145Z" fill="#a62a23"/><path d="M128 96 H180 V112 H128Z M192 96 H244 L262 112 H192Z" fill="#fde9e7"/><rect x="100" y="76" width="150" height="6" rx="3" fill="#1b1414"/>'+W(150,30)+W(285,30),ic:'M3 15V9a2 2 0 0 1 2-2h10l4 4h2v4z'},
+ {k:'Furgoneta',t:'Furgoneta',l:['Neumáticos','Frenos','Aceite y filtros','Pre-ITV','Batería'],i:'<path d="M90 145 V80 Q90 70 100 70 H260 L300 110 Q326 114 326 132 V145Z" fill="#d23b32"/><path d="M262 82 L292 110 H262Z" fill="#fde9e7"/>'+W(140,24)+W(290,24),ic:'M3 15V6h12l5 5v4z'},
+ {k:'Camión',t:'Camión',l:['Neumáticos de camión','Montaje y reparación','Mantenimiento','Engrase'],i:'<rect x="70" y="60" width="180" height="82" rx="6" fill="#efe6e5"/><path d="M256 82 H300 L330 112 V142 H256Z" fill="#d23b32"/><path d="M270 92 H296 L316 112 H270Z" fill="#fde9e7"/>'+W(115,22)+W(175,22)+W(295,22),ic:'M2 15V5h11v10zm11-7h4l4 4v3h-8z'},
+ {k:'Agrícola',t:'Tractor',l:['Neumáticos agrícolas','Mantenimiento','Engrase','Reparación'],i:'<path d="M150 120 V80 H230 V60 H260 V120Z" fill="#d23b32"/><path d="M160 88 H222 V118 H160Z" fill="#fde9e7"/><rect x="240" y="40" width="8" height="24" fill="#1b1414"/>'+W(155,42)+W(290,24),ic:'M4 15a3 3 0 1 0 0-.1zM8 12V6h6v3h4v6'}
+];
+const veh=document.getElementById('veh'),vart=document.getElementById('vart');
+veh.innerHTML=V.map((v,i)=>`<button type="button" aria-pressed="${i===0}" data-i="${i}"><svg viewBox="0 0 24 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="${v.ic}"/></svg>${v.k}</button>`).join('');
+function pick(i){const v=V[i];document.getElementById('vk').textContent=v.k;document.getElementById('vt').textContent=v.t;
+ document.getElementById('vl').innerHTML=v.l.map((x,j)=>`<li style="animation-delay:${j*40}ms">${x}</li>`).join('');
+ vart.innerHTML=`<svg viewBox="40 20 320 180"><ellipse cx="210" cy="180" rx="150" ry="8" fill="#e8d2cf"/>${v.i}</svg>`;
+ veh.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i))}
+veh.querySelectorAll('button').forEach(b=>b.onclick=()=>pick(+b.dataset.i));pick(0);
+/* descifrador de la medida */
+const E=[['205 · Ancho','El ancho del neumático en milímetros, de lado a lado.'],['55 · Perfil','La altura del lateral: un 55 % del ancho. Cuanto más bajo, más deportivo.'],['R · Radial','La construcción interna. Casi todos los neumáticos de coche son radiales.'],['16 · Llanta','El diámetro de la llanta en pulgadas. Tiene que coincidir con la tuya.'],['91 · Carga','Índice de carga: cuánto peso aguanta cada rueda (91 son 615 kg).'],['V · Velocidad','Código de velocidad máxima: la V son 240 km/h.']];
+const cb=[...document.querySelectorAll('#code button')];let ci=0,auto=null;
+function show(i){ci=i;cb.forEach((b,j)=>b.classList.toggle('on',j===i));document.getElementById('et').textContent=E[i][0];document.getElementById('ep').textContent=E[i][1]}
+cb.forEach(b=>b.onclick=()=>{clearInterval(auto);show(+b.dataset.i)});show(0);
+if(!RM){const io3=new IntersectionObserver(e=>{if(e[0].isIntersecting&&!auto){auto=setInterval(()=>show((ci+1)%6),2400)}},{threshold:.5});io3.observe(document.getElementById('code'))}
+/* cabecera y barra */
+const hdr=document.getElementById('hdr'),dock=document.querySelector('.dock'),night=document.getElementById('opiniones');
+function onS(){hdr.classList.toggle('up',scrollY>30);dock.classList.toggle('show',scrollY>innerHeight*.55);const r=night.getBoundingClientRect();hdr.classList.toggle('dark',r.top<60&&r.bottom>60)}
+addEventListener('scroll',onS,{passive:true});onS();
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.getElementById('f').onsubmit=e=>{e.preventDefault();document.getElementById('ok').style.display='block'};
+/* portada 3D: un neumático con dibujo y llanta de cristal rojo, girando en vivo con WebGL */
+(function(){const cv=document.getElementById('gl'),gl=cv.getContext('webgl',{antialias:false,alpha:true,premultipliedAlpha:false});
+ if(!gl){cv.remove();return}
+ const VS='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+ const FS=`precision highp float;uniform vec2 R;uniform float T;uniform vec2 M;uniform float W;
+ mat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
+ vec3 pose(vec3 p){p.xz*=rot(.75+M.x*.6);p.yz*=rot(.18+M.y*.4);p.xy*=rot(-.12);return p;}
+ float tyre(vec3 p){float a=atan(p.y,p.x)+T*.9;vec2 q=vec2(length(p.xy)-1.,p.z);
+  float d=length(max(abs(q)-vec2(.2,.27),0.))-.12;
+  float tr=smoothstep(.0,.6,sin(a*36.+p.z*9.))*.03*smoothstep(1.2,1.3,length(p.xy));return d+tr;}
+ float rim(vec3 p){float a=atan(p.y,p.x)+T*.9;float r=length(p.xy);
+  float disc=max(abs(p.z)-.05,r-.74);float hub=length(vec2(max(r-.17,0.),p.z))-.1;
+  float sp=abs(sin(a*2.5))*r-.07;float spokes=max(max(sp,r-.74),abs(p.z)-.11);
+  float ring=length(vec2(r-.76,p.z))-.07;return min(min(ring,hub),min(spokes,disc+.02*0.));}
+ vec2 map(vec3 p){p=pose(p);float a=tyre(p),b=rim(p);return a<b?vec2(a,0.):vec2(b,1.);}
+ vec3 nor(vec3 p){vec2 e=vec2(.0015,0.);return normalize(vec3(map(p+e.xyy).x-map(p-e.xyy).x,map(p+e.yxy).x-map(p-e.yxy).x,map(p+e.yyx).x-map(p-e.yyx).x));}
+ vec3 env(vec3 d){float y=d.y*.5+.5;vec3 c=mix(vec3(.9,.9,.91),vec3(.99,.99,.99),y);float a=atan(d.x,d.z);
+  c-=vec3(.35)*smoothstep(.9,.99,sin(a*3.+.6))*smoothstep(-.3,.4,d.y);
+  c=mix(c,vec3(.86,.18,.14),smoothstep(.86,1.,sin(a*2.-1.2)));c+=vec3(.2)*smoothstep(.97,1.,d.y);return c;}
+ void main(){vec2 uv=(gl_FragCoord.xy-.5*R)/min(R.x,R.y);uv.x-=W*.62+(1.-W)*.12;uv.y-=(1.-W)*.66-W*.04;
+  vec3 ro=vec3(0.,0.,5.2+(1.-W)*1.4),rd=normalize(vec3(uv,-1.75));float t=0.;vec2 h;bool hit=false;
+  for(int i=0;i<96;i++){h=map(ro+rd*t);if(h.x<.001){hit=true;break;}t+=h.x*.85;if(t>9.)break;}
+  if(!hit){gl_FragColor=vec4(0.);return;}
+  vec3 p=ro+rd*t,n=nor(p);float fr=pow(1.-max(dot(n,-rd),0.),3.);vec3 rf=env(reflect(rd,n));vec3 col;
+  if(h.y<.5){float dif=max(dot(n,normalize(vec3(.4,.8,.6))),0.);col=vec3(.06,.055,.055)+vec3(.12)*dif+rf*(.08+.5*fr);}
+  else{float r=length(pose(p).xy);col=rf*vec3(.9,.91,.94)*(.7+.3*fr);if(r<.3)col=mix(vec3(.78,.1,.08),rf,.25+.5*fr);}
+  gl_FragColor=vec4(col,1.);}`;
+ function mk(t,s){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o}
+ const pr=gl.createProgram();gl.attachShader(pr,mk(gl.VERTEX_SHADER,VS));gl.attachShader(pr,mk(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);
+ if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){cv.remove();return}
+ gl.useProgram(pr);const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+ const lp=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);
+ const uR=gl.getUniformLocation(pr,'R'),uT=gl.getUniformLocation(pr,'T'),uM=gl.getUniformLocation(pr,'M'),uW=gl.getUniformLocation(pr,'W');
+ let mx=0,my=0,tx=0,ty=0,vis=true,run=false;const t0=performance.now();
+ function size(){const dpr=Math.min(devicePixelRatio||1,innerWidth<700?1.5:1.25);cv.width=cv.clientWidth*dpr;cv.height=cv.clientHeight*dpr;gl.viewport(0,0,cv.width,cv.height)}
+ size();addEventListener('resize',()=>{size();if(RM)draw(2)});
+ addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5},{passive:true});
+ function draw(t){mx+=(tx-mx)*.05;my+=(ty-my)*.05;gl.uniform2f(uR,cv.width,cv.height);gl.uniform1f(uT,t);gl.uniform2f(uM,mx,my);gl.uniform1f(uW,innerWidth>=980?1:0);gl.drawArrays(gl.TRIANGLES,0,3)}
+ function f(n){if(!vis){run=false;return}draw((n-t0)/1000);requestAnimationFrame(f)}
+ new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis&&!RM&&!run){run=true;requestAnimationFrame(f)}}).observe(cv);
+ if(RM)draw(2)})();
+</script>
+</body>
+</html>
