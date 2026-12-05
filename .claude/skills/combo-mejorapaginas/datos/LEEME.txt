@@ -1,0 +1,1 @@
+Los CSV de esta carpeta vienen de nextlevelbuilder/ui-ux-pro-max-skill (commit 81926e8), licencia MIT (ver LICENSE-ui-ux-pro-max). Se usan solo como datos de consulta.
