@@ -5,7 +5,7 @@ Web de MejoraPaginas (GitHub Pages, dominio mejorapaginas.com). Todo en español
 ## Qué manda cuando hay choque
 
 1. Lo que pida Nacho en el chat.
-2. Las reglas de las demos (skill demo-mejorapaginas y el prompt de la tarea «preparar demos»): un único archivo HTML, CSS y JS en línea, sin imágenes externas (ilustraciones SVG propias), sin datos inventados, franja «Demo no oficial», respeta prefers-reduced-motion.
+2. Las reglas de las demos (skill demo-mejorapaginas): un único archivo HTML, CSS y JS en línea, sin imágenes externas (ilustraciones SVG propias), sin datos inventados, franja «Demo no oficial», respeta prefers-reduced-motion.
 3. La identidad de mejorapaginas.com: fuente Inter, azul #2445d4, fondo #f5f7fc, tarjetas blancas con borde #e1e6f2 y esquinas redondeadas. Las páginas nuevas del sitio (planes, oferta, red…) siguen este estilo; no se rediseña el sitio salvo que se pida.
 4. Las skills de diseño, por debajo de todo lo anterior. Si una skill pide fotos reales, imágenes externas, varios archivos, frameworks o textos en inglés, se ignora esa parte.
 

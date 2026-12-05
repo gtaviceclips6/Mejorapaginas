@@ -11,7 +11,7 @@ Una sola forma de trabajar el diseño en este proyecto. Cada fase tiene **una** 
 
 | Tipo | Ejemplo | Reglas que mandan |
 |---|---|---|
-| **Demo** | la web de muestra de un negocio para enviarle | skill de la cuenta `demo-mejorapaginas` (o el prompt de la tarea «preparar demos»): un archivo, sin imágenes externas, ilustraciones SVG animadas, franja «Demo no oficial», sin datos inventados |
+| **Demo** | la web de muestra de un negocio para enviarle | skill de la cuenta `demo-mejorapaginas`: un archivo, sin imágenes externas, ilustraciones SVG animadas, franja «Demo no oficial», sin datos inventados |
 | **Página del sitio** | mejorapaginas.com/red/, /planes/, /nueva/ | identidad de mejorapaginas.com (`CLAUDE.md`): Inter, azul #2445d4; salvo que Nacho pida algo nuevo |
 | **Web de cliente** | la web definitiva que se cobra (360 €) | los datos y el material reales del cliente; su logo y sus colores mandan |
 | **Web premium** | una web que se anima al bajar o un «mundo 3D» por el que se vuela, para vender como extra | solo si Nacho lo pide: la fase 3 la hace scroll-craft o scroll-world |
