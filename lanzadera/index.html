@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lanzadera MejoraPaginas: vuestra empresa nueva, lanzada en 30 días</title>
+<meta name="description" content="Para empresas recién creadas: web publicada al día siguiente, ficha de Google, WhatsApp Business y entrada en la Red MejoraPaginas para conseguir proveedores y clientes desde el primer mes.">
+<link rel="canonical" href="https://mejorapaginas.com/lanzadera/">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="website"><meta property="og:site_name" content="MejoraPaginas"><meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Lanzadera MejoraPaginas: vuestra empresa, lanzada en 30 días"><meta property="og:description" content="Para empresas recién creadas: web publicada al día siguiente, ficha de Google, WhatsApp Business y entrada en la Red MejoraPaginas para conseguir proveedores y clientes desde el primer mes."><meta property="og:url" content="https://mejorapaginas.com/lanzadera/"><meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f7f8fc">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232445d4'/%3E%3Cpath d='M9 22V10l7 7 7-7v12' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/mp.css?v=7fd30c98">
+<style>
+/* Hallmark · shape: programme page (Lanzadera) · genre: editorial · theme: MejoraPaginas system · job: apply
+ * hero: night stage with the 30-day route drawing itself · nav/footer: shared · imagery: none (drawn route + network)
+ * signature: the route draws in and each stop lights up in turn; the start-up test fills a ring as you tick */
+.lz-hero { padding: clamp(56px, 8vw, 120px) 0 clamp(56px, 7vw, 96px); overflow: hidden; }
+.lz-hero .wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
+.lz-hero h1 { font-size: clamp(2.6rem, 1.3rem + 5vw, 5.6rem); }
+.lz-kick { color: var(--night-accent); font-weight: 600; font-size: var(--t-sm); margin-bottom: var(--s-4); }
+.lz-hero .lead { margin-top: var(--s-5); }
+.lz-hero .ctas { margin-top: var(--s-6); }
+.lz-free { margin-top: var(--s-4); color: var(--night-soft); font-size: var(--t-sm); }
+.lz-route { width: 100%; height: auto; max-width: 480px; justify-self: center; }
+.lz-path { fill: none; stroke: var(--night-accent); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1600ms var(--ease); }
+.lz-route.in .lz-path, html:not(.js) .lz-path { stroke-dashoffset: 0; }
+.lz-stop circle { fill: var(--night-2); stroke: var(--night-accent); stroke-width: 3; }
+.lz-stop text { font: 700 16px var(--text); fill: var(--night-ink); }
+.lz-stop text.s { font: 500 13px var(--text); fill: var(--night-soft); }
+html.js .lz-stop { opacity: 0; transform: translateY(8px); transition: opacity 400ms var(--ease), transform 400ms var(--ease); transition-delay: calc(400ms + var(--d) * 300ms); }
+html.js .lz-route.in .lz-stop { opacity: 1; transform: none; }
+.lz-top circle { fill: var(--accent); stroke: var(--accent); }
+.lz-tick { fill: none; stroke: var(--accent-ink); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.lz-days { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-4); }
+.lz-days li { display: flex; flex-direction: column; gap: var(--s-2); }
+.lz-when { font: 800 1.05rem var(--display); color: var(--accent-text); }
+.lz-days h3 { font-size: 1.2rem; }
+.lz-days p { color: var(--muted); font-size: var(--t-sm); }
+.lz-days .lz-you { margin-top: auto; padding-top: var(--s-3); border-top: 1px solid var(--line); color: var(--ink); }
+.lz-testsec { background: var(--surface-2); border-block: 1px solid var(--line); }
+.lz-test { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: clamp(28px, 5vw, 80px); align-items: start; }
+.lz-score { display: grid; grid-template-columns: 112px minmax(0, 1fr); grid-template-areas: "ring num" "ring verd"; column-gap: var(--s-5); align-items: center; margin-top: var(--s-6); }
+.lz-score svg { grid-area: ring; width: 112px; height: 112px; transform: rotate(-90deg); }
+.lz-score circle { fill: none; stroke-width: 10; }
+.lz-score .bg { stroke: var(--line); }
+.lz-score .fg { stroke: var(--accent); stroke-linecap: round; stroke-dasharray: 0 100; transition: stroke-dasharray 400ms var(--ease), stroke 200ms; }
+.lz-num { grid-area: num; align-self: end; }
+.lz-num b { font: 800 2.6rem/1 var(--display); font-variant-numeric: tabular-nums; }
+.lz-num span { color: var(--muted); margin-left: 8px; }
+.lz-verdict { grid-area: verd; align-self: start; color: var(--muted); font-size: var(--t-sm); margin-top: var(--s-1); }
+.lz-checks { display: grid; gap: var(--s-2); }
+.lz-todo { grid-column: 1 / -1; }
+.lz-todo h3 { font-size: 1.3rem; }
+.lz-todo ol { margin: var(--s-4) 0 var(--s-5); padding-left: 1.3em; display: grid; gap: var(--s-2); max-width: 70ch; }
+.lz-todo li b { color: var(--ink); }
+.lz-todo li span { color: var(--muted); }
+.lz-red { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: clamp(28px, 5vw, 80px); align-items: center; }
+.lz-red .lead { margin-top: var(--s-4); }
+.lz-ticks { list-style: none; padding: 0; margin: var(--s-5) 0 var(--s-6); display: grid; gap: var(--s-3); }
+.lz-ticks li { padding-left: 32px; position: relative; color: var(--muted); }
+.lz-ticks li::before { content: ""; position: absolute; left: 0; top: 2px; width: 20px; height: 20px; border-radius: 50%; background: var(--ok-soft); box-shadow: inset 0 0 0 2px var(--ok); }
+.lz-ticks li::after { content: ""; position: absolute; left: 6px; top: 7px; width: 8px; height: 5px; border: solid var(--ok); border-width: 0 0 2px 2px; transform: rotate(-45deg); }
+.lz-net { width: 100%; height: auto; max-width: 440px; justify-self: center; }
+.lz-net .ln { stroke: var(--line); stroke-width: 2; fill: none; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1400ms var(--ease); }
+.lz-net.in .ln, html:not(.js) .lz-net .ln { stroke-dashoffset: 0; }
+.lz-net .nd circle { fill: var(--surface); stroke: var(--accent); stroke-width: 2; }
+.lz-net text { font: 600 14px var(--text); fill: var(--ink); text-anchor: middle; }
+.lz-net .hub { fill: var(--accent); }
+.lz-net .hub-t { fill: var(--accent-ink); font: 800 15px var(--display); }
+.lz-price { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(24px, 5vw, 64px); align-items: center; border: 2px solid var(--accent); max-width: 980px; }
+.lz-price .tagline { font-size: 0.85rem; font-weight: 600; color: var(--accent-text); }
+.lz-price .big { font: 800 clamp(2.8rem, 2rem + 2.4vw, 4rem)/1 var(--display); letter-spacing: -0.04em; margin: var(--s-2) 0 var(--s-3); font-variant-numeric: tabular-nums; }
+.lz-price .big small { font: 500 1rem var(--text); letter-spacing: 0; color: var(--muted); }
+.lz-offer { margin-bottom: var(--s-4); color: var(--muted); }
+.lz-offer b { color: var(--ink); }
+.lz-price ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-3); }
+.lz-price li { padding-left: 32px; position: relative; }
+.lz-price li::before { content: ""; position: absolute; left: 4px; top: 6px; width: 10px; height: 6px; border: solid var(--ok); border-width: 0 0 2.5px 2.5px; transform: rotate(-45deg); }
+.note { margin-top: var(--s-5); color: var(--muted); max-width: 70ch; }
+.faq-grid { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(32px, 6vw, 96px); align-items: start; }
+.join { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(32px, 6vw, 96px); align-items: start; }
+.join-form { display: grid; gap: var(--s-4); }
+.g2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-4); }
+.form-foot { display: flex; flex-wrap: wrap; gap: var(--s-4); align-items: center; }
+.lz-wa { margin-top: var(--s-6); background: var(--wa); color: var(--wa-ink); }
+@media (hover: hover) { .lz-wa:hover { filter: brightness(1.05); } }
+@media (prefers-reduced-motion: reduce) { .lz-path, .lz-net .ln { transition: none; stroke-dashoffset: 0; } .lz-stop { transition: none; opacity: 1; transform: none; } .lz-score .fg { transition: none; } }
+@media (max-width: 980px) { .lz-days { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 900px) {
+  .lz-hero .wrap, .lz-test, .lz-red, .lz-price, .faq-grid, .join { grid-template-columns: minmax(0, 1fr); }
+  .lz-route { max-width: 340px; } .g2 { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 560px) { .lz-days { grid-template-columns: minmax(0, 1fr); } .lz-route { max-width: 280px; } }
+</style>
+<script>document.documentElement.classList.add('js');</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NR6P39ZSTB"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NR6P39ZSTB');</script>
+<script src="/ph.js?v=cb6ab8aa" defer></script>
+<script src="/assets/mp.js?v=13c0f804" defer></script>
+</head>
+<body>
+<div class="promo" data-promo-block hidden>Diciembre: vuestra web por <s>300 €</s> <b>249,99 €</b> hasta el 31. <a data-promo="banner" href="https://wa.me/34634045679?text=Hola%2C%20quiero%20la%20oferta%20de%20diciembre%3A%20mi%20web%20en%20oferta%20%28249%2C99%20%E2%82%AC%20en%20vez%20de%20300%20%E2%82%AC%29." target="_blank" rel="noopener">Pedirlo por WhatsApp</a></div>
+<header class="bar">
+  <div class="bar-in">
+    <a class="word" href="/" aria-label="MejoraPaginas, portada">Mejora<span>Paginas</span></a>
+    <nav class="nv" aria-label="Menú principal"><ul class="nav-links"><li class="nv-i has-sub"><button class="nv-top" type="button" aria-expanded="false" aria-controls="sub-webs">Webs<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="sub" id="sub-webs"><ul><li><a class="mi" href="/#ejemplos"><svg class="mi-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M11 18h2"/></svg><span><b>Ejemplos</b><small>Cuatro webs de muestra</small></span></a></li><li><a class="mi" href="/#servicios"><svg class="mi-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01"/></svg><span><b>Qué incluye</b><small>Buscad por necesidad o negocio</small></span></a></li><li><a class="mi" href="/#precio"><svg class="mi-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9z"/><path d="M8 8h.01"/></svg><span><b>Precio</b><small>300 €, cerrado</small></span></a></li><li><a class="mi" href="/diseno-web/"><svg class="mi-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span><b>Zonas y sectores</b><small>Vuestro pueblo o vuestro gremio</small></span></a></li></ul></div></li><li class="nv-i has-sub"><button class="nv-top" type="button" aria-expanded="false" aria-controls="sub-planes">Pequerobots<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="sub" id="sub-planes"><ul><li><a class="mi" href="/planes/"><svg class="mi-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01"/></svg><span><b>Los 12 robots</b><small>Qué hace cada uno</small></span></a></li><li><a class="mi" href="/planes/#pedir"><svg class="mi-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h2l2 11h10l2-8H7"/><circle cx="10" cy="20" r="1"/><circle cx="17" cy="20" r="1"/></svg><span><b>Elegir robots</b><small>Desde 5 € al mes</small></span></a></li><li><a class="mi" href="/ejemplos/taller-mecanico/#cita"><svg class="mi-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 9l5 3-5 3z"/></svg><span><b>Verlos trabajar</b><small>En una web de ejemplo</small></span></a></li></ul></div></li><li class="nv-i"><a class="nv-top" href="/red/">La Red</a></li><li class="nv-i has-sub"><button class="nv-top" type="button" aria-expanded="false" aria-controls="sub-ayuda">Ayuda<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="sub" id="sub-ayuda"><ul><li><a class="mi" href="/#como"><svg class="mi-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18h5v-5h5V8h6"/></svg><span><b>Cómo funciona</b><small>De la demo a la web publicada</small></span></a></li><li><a class="mi" href="/#preguntas"><svg class="mi-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.7M12 17h.01"/></svg><span><b>Preguntas</b><small>Las dudas de siempre</small></span></a></li><li><a class="mi" href="https://wa.me/34634045679?text=Hola%2C%20tengo%20una%20duda%20sobre%20mi%20web" target="_blank" rel="noopener"><svg class="mi-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span><b>Escribidnos</b><small>WhatsApp, 634 045 679</small></span></a></li></ul></div></li></ul></nav>
+    <a class="btn btn-p btn-sm" href="/#presupuesto">Pedir demo gratis</a>
+    <button class="menu-btn" type="button" aria-label="Abrir el menú" aria-expanded="false"><span class="mb-l"></span><span class="mb-l"></span></button>
+  </div>
+</header>
+<main>
+<section class="lz-hero night" aria-labelledby="h1">
+  <div class="wrap">
+    <div class="rv">
+      <p class="lz-kick">Lanzadera MejoraPaginas · para empresas recién creadas</p>
+      <h1 id="h1">Vuestra empresa, lanzada en 30 días.</h1>
+      <p class="lead">Web publicada al día siguiente, ficha en Google y vuestros primeros proveedores y clientes en la Red MejoraPaginas.</p>
+      <div class="ctas"><a class="btn btn-p" href="#solicitud">Quiero lanzar mi empresa</a><a class="btn btn-s" href="#test">Test de arranque, 1 minuto</a></div>
+      <p class="lz-free">Sin permanencia. El dominio y el correo, siempre a vuestro nombre.</p>
+    </div>
+    <svg class="lz-route rv" viewBox="0 0 480 420" role="img" aria-label="El camino de los 30 días: día 1 web, semana 1 Google, semana 2 la Red, día 30 informe">
+      <path class="lz-path" pathLength="1" d="M60 370 C 100 330, 110 300, 150 270 S 200 195, 240 170 S 300 95, 330 70"/>
+      <g class="lz-stop" style="--d:0"><circle cx="60" cy="370" r="20"/><text x="92" y="368">Día 1</text><text class="s" x="92" y="388">Web publicada</text></g>
+      <g class="lz-stop" style="--d:1"><circle cx="150" cy="270" r="20"/><text x="182" y="276">Semana 1</text><text class="s" x="182" y="296">Ficha de Google</text></g>
+      <g class="lz-stop" style="--d:2"><circle cx="240" cy="170" r="20"/><text x="272" y="182">Semana 2</text><text class="s" x="272" y="202">Entráis en la Red</text></g>
+      <g class="lz-stop lz-top" style="--d:3"><circle cx="330" cy="70" r="26"/><path d="M319 70l8 8 14-16" class="lz-tick"/><text x="366" y="72">Día 30</text><text class="s" x="366" y="92">Primer informe</text></g>
+    </svg>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="h-plan">
+  <div class="wrap">
+    <div class="sec-head rv"><h2 id="h-plan">El plan de los 30 días.</h2><p class="lead">Lo que hacemos nosotros y lo poco que tenéis que hacer vosotros.</p></div>
+    <ol class="lz-days">
+      <li class="card rv"><p class="lz-when">Día 1</p><h3>Web publicada</h3><p>Vuestra web, pensada para el móvil, con botones de llamar, WhatsApp y cómo llegar. Al día siguiente del pago.</p><p class="lz-you"><b>Vosotros:</b> nombre, servicios y fotos si tenéis.</p></li>
+      <li class="card rv"><p class="lz-when">Semana 1</p><h3>Que os encuentren en Google</h3><p>Os dejamos lista la ficha de Google Maps y el WhatsApp Business, o os guiamos paso a paso.</p><p class="lz-you"><b>Vosotros:</b> confirmar el código que manda Google.</p></li>
+      <li class="card rv"><p class="lz-when">Semana 2</p><h3>Entráis en la Red</h3><p>Os presentamos a los socios en «Recién llegados»: proveedores a precio coste y negocios que pueden ser clientes.</p><p class="lz-you"><b>Vosotros:</b> elegir vuestro producto estrella.</p></li>
+      <li class="card rv"><p class="lz-when">Día 30</p><h3>Primer informe</h3><p>Cuántos han visitado la web, cuántos han llamado y cuántos os han escrito. Y qué mejorar el mes siguiente.</p><p class="lz-you"><b>Vosotros:</b> leerlo con un café.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="test" class="sec lz-testsec" aria-labelledby="h-test">
+  <div class="wrap lz-test">
+    <div class="rv">
+      <h2 id="h-test">Test de arranque.</h2>
+      <p class="lead">Marcad lo que ya tenéis. En un minuto sabéis qué os falta para que os encuentren y os escriban.</p>
+      <div class="lz-score card" aria-live="polite">
+        <svg viewBox="0 0 120 120" aria-hidden="true"><circle class="bg" cx="60" cy="60" r="52"/><circle class="fg" id="lz-ring" cx="60" cy="60" r="52" pathLength="100"/></svg>
+        <p class="lz-num"><b id="lz-n">0</b><span>de 100</span></p>
+        <p class="lz-verdict" id="lz-v">Empezad marcando lo que ya tenéis.</p>
+      </div>
+    </div>
+    <form class="card lz-checks rv" id="lz-form" aria-label="Lo que ya tiene vuestra empresa">
+      <label class="opt"><input type="checkbox" name="c" value="15" data-k="web"> Web propia que se ve bien en el móvil</label>
+      <label class="opt"><input type="checkbox" name="c" value="15" data-k="google"> Ficha en Google Maps</label>
+      <label class="opt"><input type="checkbox" name="c" value="10" data-k="wa"> WhatsApp Business con horario y catálogo</label>
+      <label class="opt"><input type="checkbox" name="c" value="10" data-k="dominio"> Dominio propio (vuestronegocio.es)</label>
+      <label class="opt"><input type="checkbox" name="c" value="10" data-k="email"> Correo con vuestro dominio, no @gmail</label>
+      <label class="opt"><input type="checkbox" name="c" value="10" data-k="opiniones"> Al menos 5 opiniones en Google</label>
+      <label class="opt"><input type="checkbox" name="c" value="10" data-k="redes"> Instagram o Facebook con publicaciones recientes</label>
+      <label class="opt"><input type="checkbox" name="c" value="10" data-k="proveedores"> Proveedores de confianza para imprenta, gestoría y demás</label>
+      <label class="opt"><input type="checkbox" name="c" value="10" data-k="medir"> Sabéis cuántos clientes os llegan por internet</label>
+    </form>
+    <div class="lz-todo rv" id="lz-todo" hidden>
+      <h3>Lo que os falta, por orden.</h3>
+      <ol id="lz-list"></ol>
+      <a class="btn btn-p" href="#solicitud" id="lz-go">Que lo haga la Lanzadera</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="h-red">
+  <div class="wrap lz-red">
+    <div class="rv">
+      <h2 id="h-red">La Red os empuja desde el primer día.</h2>
+      <p class="lead">Una empresa nueva necesita dos cosas a la vez: clientes y proveedores. En la Red MejoraPaginas los negocios se compran entre ellos a precio coste.</p>
+      <ul class="lz-ticks">
+        <li>Ahorráis en imprenta, gestoría, reformas o informática desde el primer mes.</li>
+        <li>Los demás socios os conocen porque les vendéis vuestro producto estrella sin margen.</li>
+        <li>Salís en «Recién llegados», donde los socios miran primero.</li>
+      </ul>
+      <a class="btn btn-s" href="/red/">Ver cómo funciona la Red</a>
+    </div>
+    <svg class="lz-net rv" viewBox="0 0 420 340" role="img" aria-label="Vuestra empresa nueva en el centro, conectada con otros negocios de la Red">
+      <path class="ln" pathLength="1" d="M210 170 L80 70 M210 170 L340 70 M210 170 L70 260 M210 170 L350 260 M80 70 L340 70 M70 260 L350 260"/>
+      <g class="nd"><circle cx="80" cy="70" r="24"/><text x="80" y="112">Imprenta</text></g>
+      <g class="nd"><circle cx="340" cy="70" r="24"/><text x="340" y="112">Gestoría</text></g>
+      <g class="nd"><circle cx="70" cy="260" r="24"/><text x="70" y="302">Reformas</text></g>
+      <g class="nd"><circle cx="350" cy="260" r="24"/><text x="350" y="302">Informática</text></g>
+      <circle class="hub" cx="210" cy="170" r="50"/><text class="hub-t" x="210" y="166">Vuestra</text><text class="hub-t" x="210" y="186">empresa</text>
+    </svg>
+  </div>
+</section>
+
+<section id="precio" class="sec" aria-labelledby="h-pr">
+  <div class="wrap">
+    <div class="sec-head rv"><h2 id="h-pr">Un precio, todo dentro.</h2></div>
+    <div class="lz-price card rv">
+      <div>
+        <p class="tagline">Plan Lanzadera</p>
+        <p class="big"><span data-precio>300 €</span><small> una sola vez</small></p>
+        <p class="lz-offer" data-oferta hidden>Diciembre: <s>300 €</s> <b>249,99 €</b> hasta el 31.</p>
+        <a class="btn btn-p" href="#solicitud">Quiero lanzar mi empresa</a>
+      </div>
+      <ul>
+        <li>Web completa pensada para el móvil, publicada al día siguiente</li>
+        <li>2 Pequerobots gratis para siempre: respuesta automática e informe</li>
+        <li>Ficha de Google Maps y WhatsApp Business, listos</li>
+        <li>3 meses de Socio Potencia en la Red, gratis</li>
+        <li>Presentación en «Recién llegados» de la Red</li>
+        <li>Informe del primer mes</li>
+        <li>7 días para pedir cambios en la web</li>
+      </ul>
+    </div>
+    <p class="note rv">Después de los 3 meses seguís como Socio gratis, o Socio Potencia por 29 € al mes si queréis. Sin permanencia.</p>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="h-faq">
+  <div class="wrap faq-grid">
+    <h2 id="h-faq" class="rv">Preguntas de empresas nuevas.</h2>
+    <div class="faq rv">
+      <details><summary>¿Quién puede entrar?</summary><p>Empresas y autónomos que acaban de empezar, en cualquier pueblo o ciudad de España. Si os constituisteis hace poco, es vuestro momento.</p></details>
+      <details><summary>Todavía no tenemos local, ¿sirve?</summary><p>Sí. La web y la ficha de Google se pueden hacer como zona de servicio, sin dirección pública.</p></details>
+      <details><summary>No tenemos logo ni fotos.</summary><p>Empezamos con vuestro nombre bien tipografiado e ilustraciones propias. Cuando tengáis fotos, las cambiamos dentro de los 7 días de cambios.</p></details>
+      <details><summary>¿Qué es la Red MejoraPaginas?</summary><p>Negocios que se compran entre ellos a precio coste. Cada socio ofrece su producto estrella sin margen y compra lo de los demás igual.</p></details>
+      <details><summary>¿Hay permanencia?</summary><p>No. La web es vuestra y el dominio y el correo van a vuestro nombre.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="solicitud" class="sec night" aria-labelledby="h-sol">
+  <div class="wrap join">
+    <div class="rv"><h2 id="h-sol">Lanzar mi empresa.</h2><p class="lead">Os escribimos hoy mismo y en 24 h tenéis una demo de vuestra web, gratis y sin compromiso.</p>
+      <a class="btn btn-wa lz-wa" href="https://wa.me/34634045679?text=Hola%2C%20acabamos%20de%20crear%20la%20empresa%20y%20queremos%20entrar%20en%20la%20Lanzadera" target="_blank" rel="noopener" data-lz="wa">O escribidnos por WhatsApp</a></div>
+    <form id="lz-sol" class="card join-form rv">
+      <div class="g2">
+        <div class="field"><label for="s-n">Vuestro nombre</label><input id="s-n" name="nombre" required autocomplete="name"></div>
+        <div class="field"><label for="s-b">Nombre de la empresa</label><input id="s-b" name="negocio" required autocomplete="organization"></div>
+        <div class="field"><label for="s-e">Email</label><input id="s-e" name="email" type="email" required autocomplete="email"></div>
+        <div class="field"><label for="s-t">Teléfono</label><input id="s-t" name="telefono" type="tel" inputmode="tel" autocomplete="tel"></div>
+        <div class="field"><label for="s-s">A qué os dedicáis</label><input id="s-s" name="sector" required placeholder="Fisioterapia, reformas, cafetería…"></div>
+        <div class="field"><label for="s-p">Pueblo o ciudad</label><input id="s-p" name="pueblo" required autocomplete="address-level2"></div>
+        <div class="field"><label for="s-f">¿Cuándo empezasteis?</label><select id="s-f" name="inicio"><option>Este mes</option><option>Hace 1 a 3 meses</option><option>Hace 3 a 12 meses</option><option>Aún no hemos abierto</option></select></div>
+        <div class="field"><label for="s-w">Vuestra web, si tenéis</label><input id="s-w" name="web" inputmode="url" autocomplete="url" placeholder="www.vuestraempresa.es"></div>
+      </div>
+      <input type="hidden" name="test" id="s-test" value="">
+      <input class="hp" name="empresa-web" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="form-foot"><button class="btn btn-p" type="submit">Enviar solicitud</button><p class="status" id="lz-st" role="status"></p></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-big" aria-hidden="true">Mejora<span>Paginas</span></p>
+    <div class="foot-grid">
+      <div>
+        <p class="lead">Webs para negocios de toda España, desde Valencia. 300 €, publicada al día siguiente del pago.</p>
+        <div class="ctas foot-cta"><a class="btn btn-p" href="https://wa.me/34634045679?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20web%20para%20mi%20negocio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>634 045 679</a></div>
+      </div>
+      <div><h3 class="fh">MejoraPaginas</h3><ul><li><a href="/#ejemplos">Ejemplos</a></li><li><a href="/#precio">Precio</a></li><li><a href="/planes/">Pequerobots</a></li><li><a href="/red/">La Red</a></li><li><a href="/oferta/">Oferta</a></li><li><a href="/#presupuesto">Pedir presupuesto</a></li></ul></div>
+      <div><h3 class="fh">Por sector</h3><ul><li><a href="/diseno-web/restaurantes/">Restaurantes y bares</a></li><li><a href="/diseno-web/clinicas-dentales/">Clínicas dentales y fisioterapia</a></li><li><a href="/diseno-web/talleres/">Talleres mecánicos</a></li><li><a href="/diseno-web/peluquerias/">Peluquerías y estética</a></li><li><a href="/diseno-web/reformas/">Reformas, carpintería y oficios</a></li><li><a href="/diseno-web/inmobiliarias/">Inmobiliarias</a></li><li><a href="/diseno-web/gestorias/">Gestorías y asesorías</a></li><li><a href="/diseno-web/academias/">Academias y autoescuelas</a></li></ul></div>
+      <div><h3 class="fh">Por zona</h3><ul class="foot-zones"><li><a href="/diseno-web/valencia/">Valencia</a></li><li><a href="/diseno-web/tavernes-blanques/">Tavernes Blanques</a></li><li><a href="/diseno-web/bonrepos-i-mirambell/">Bonrepòs i Mirambell</a></li><li><a href="/diseno-web/vinalesa/">Vinalesa</a></li><li><a href="/diseno-web/foios/">Foios</a></li><li><a href="/diseno-web/meliana/">Meliana</a></li><li><a href="/diseno-web/albalat-dels-sorells/">Albalat dels Sorells</a></li><li><a href="/diseno-web/museros/">Museros</a></li><li><a href="/diseno-web/massamagrell/">Massamagrell</a></li><li><a href="/diseno-web/la-pobla-de-farnals/">La Pobla de Farnals</a></li><li><a href="/diseno-web/rafelbunyol/">Rafelbunyol</a></li><li><a href="/diseno-web/burjassot/">Burjassot</a></li><li><a href="/diseno-web/godella/">Godella</a></li><li><a href="/diseno-web/rocafort/">Rocafort</a></li><li><a href="/diseno-web/moncada/">Moncada</a></li><li><a href="/diseno-web/alfara-del-patriarca/">Alfara del Patriarca</a></li><li><a href="/diseno-web/alboraia/">Alboraia</a></li><li><a href="/diseno-web/almassera/">Almàssera</a></li><li><a href="/diseno-web/paterna/">Paterna</a></li><li><a href="/diseno-web/el-puig/">El Puig</a></li><li><a href="/diseno-web/pucol/">Puçol</a></li><li><a href="/diseno-web/mislata/">Mislata</a></li><li><a href="/diseno-web/quart-de-poblet/">Quart de Poblet</a></li><li><a href="/diseno-web/torrent/">Torrent</a></li></ul></div>
+    </div>
+    <div class="foot-base"><span>© <span data-year>2026</span> MejoraPaginas</span><span>El dominio y el correo siempre a vuestro nombre.</span></div>
+  </div>
+</footer>
+<script>
+(function(){
+  function cap(ev,p){try{if(window.posthog)posthog.capture(ev,p||{})}catch(x){}}
+  /* Dibujos que entran al verse */
+  var draw=[].slice.call(document.querySelectorAll('.lz-route,.lz-net'));
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.3});draw.forEach(function(d){io.observe(d)})}else draw.forEach(function(d){d.classList.add('in')});
+  /* Oferta de diciembre */
+  if(new Date()<new Date('2027-01-01T00:00:00+01:00')){var o=document.querySelector('[data-oferta]');if(o)o.hidden=false}
+  /* Test de arranque */
+  var TODO={web:['Web propia para el móvil','La primera impresión: sin web, muchos ni os llaman.'],google:['Ficha en Google Maps','Es lo primero que sale al buscar «cerca de mí».'],wa:['WhatsApp Business','Horario, catálogo y respuestas rápidas.'],dominio:['Dominio propio','vuestronegocio.es da confianza y es vuestro para siempre.'],email:['Correo con vuestro dominio','Un @gmail parece provisional.'],opiniones:['Primeras opiniones en Google','Pedidlas a vuestros primeros clientes con un enlace directo.'],redes:['Redes con vida','Una publicación a la semana basta para parecer abiertos.'],proveedores:['Proveedores a precio coste','En la Red MejoraPaginas, desde el primer mes.'],medir:['Saber de dónde vienen los clientes','El informe mensual de la Lanzadera os lo cuenta.']};
+  var f=document.getElementById('lz-form');if(f){
+    var ring=document.getElementById('lz-ring'),n=document.getElementById('lz-n'),v=document.getElementById('lz-v'),todo=document.getElementById('lz-todo'),list=document.getElementById('lz-list'),touched=false,sent=0;
+    function upd(){var s=0,miss=[];[].forEach.call(f.querySelectorAll('input'),function(i){if(i.checked)s+=+i.value;else miss.push(i.getAttribute('data-k'))});
+      n.textContent=s;ring.style.strokeDasharray=s+' 100';ring.style.stroke=s<40?'var(--warn)':s<75?'var(--accent)':'var(--ok)';
+      v.textContent=s<40?'Arranque flojo: hoy casi nadie os encuentra por internet.':s<75?'Vais bien, pero os faltan piezas que traen clientes.':s<100?'Muy bien: solo quedan detalles.':'Perfecto: estáis listos para crecer.';
+      document.getElementById('s-test').value=s+' ('+miss.join(',')+')';
+      if(touched){todo.hidden=!miss.length;list.innerHTML=miss.map(function(k){return '<li><b>'+TODO[k][0]+'.</b> <span>'+TODO[k][1]+'</span></li>'}).join('')}
+    }
+    f.addEventListener('change',function(){touched=true;upd();clearTimeout(sent);sent=setTimeout(function(){cap('lanzadera_test',{puntos:+n.textContent})},1500)});upd();
+    var go=document.getElementById('lz-go');if(go)go.addEventListener('click',function(){cap('lanzadera_test_cta',{puntos:+n.textContent})});
+  }
+  /* Solicitud */
+  var s=document.getElementById('lz-sol');if(s)s.addEventListener('submit',function(e){e.preventDefault();var st=document.getElementById('lz-st');
+    if(s.elements['empresa-web'].value){st.className='status ok';st.textContent='Recibido.';return}
+    function v(k,m){return (s.elements[k].value||'').trim().slice(0,m||200)}
+    var d={nombre:v('nombre'),negocio:v('negocio'),email:v('email'),telefono:v('telefono',40),sector:v('sector'),pueblo:v('pueblo'),inicio:v('inicio'),web_actual:v('web'),test:v('test')};
+    if(!window.posthog){st.className='status err';st.textContent='No se ha podido enviar. Escribidnos por WhatsApp al 634 045 679, por favor.';return}
+    cap('lanzadera_solicitud',d);if(window.gtag)gtag('event','generate_lead',{form_name:'lanzadera'});
+    st.className='status ok';st.textContent='¡Recibido! Os escribimos hoy mismo y en 24 h tenéis la demo de vuestra web.';s.reset()});
+  var wa=document.querySelector('[data-lz=wa]');if(wa)wa.addEventListener('click',function(){cap('web_click',{tipo:'whatsapp',donde:'lanzadera'});if(window.gtag)gtag('event','contact',{method:'whatsapp'})});
+})();
+</script>
+</body>
+</html>

@@ -63,6 +63,33 @@
 .opt:has(input:checked) { border-color: var(--night-accent); background: var(--accent-soft); }
 .opt input { width: 20px; height: 20px; flex-shrink: 0; accent-color: var(--accent); }
 .form-foot { display: flex; flex-wrap: wrap; gap: var(--s-4); align-items: center; }
+
+.calc { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: clamp(24px, 5vw, 64px); align-items: start; }
+.calc-rows { display: grid; gap: var(--s-3); }
+.calc-row { display: grid; grid-template-columns: minmax(0, 1fr) 132px; gap: var(--s-3); align-items: center; }
+.calc-row label { font-weight: 600; }
+.calc-row small { display: block; color: var(--muted); font-weight: 400; font-size: var(--t-sm); }
+.calc-in { position: relative; }
+.calc-in input { width: 100%; min-height: 48px; font: 600 1rem var(--text); padding: 0 36px 0 16px; border-radius: var(--r-sm); border: 1.5px solid var(--line); background: var(--surface); color: var(--ink); text-align: right; font-variant-numeric: tabular-nums; }
+.calc-in span { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); color: var(--muted); }
+.calc-res { text-align: left; }
+.calc-res .big { font: 800 clamp(2.8rem, 2rem + 2.6vw, 4.4rem)/1 var(--display); letter-spacing: -0.04em; font-variant-numeric: tabular-nums; margin: var(--s-2) 0; }
+.calc-res .big small { font: 500 1rem var(--text); color: var(--night-soft); letter-spacing: 0; }
+.calc-res label { display: block; margin-top: var(--s-5); font-size: var(--t-sm); color: var(--night-soft); }
+.calc-res input[type=range] { width: 100%; accent-color: var(--night-accent); margin-top: var(--s-2); }
+.calc-res .tiny { font-size: 0.85rem; color: var(--night-soft); margin-top: var(--s-4); }
+.ejemplo { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-4); list-style: none; padding: 0; margin: 0; }
+.ejemplo li { display: flex; flex-direction: column; gap: var(--s-2); }
+.ejemplo .who { font: 800 1.05rem var(--display); color: var(--accent-text); }
+.ejemplo p { color: var(--muted); font-size: var(--t-sm); }
+.fund { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 64px); align-items: center; border: 2px solid var(--accent); }
+.fund ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-3); }
+.fund li { padding-left: 32px; position: relative; }
+.fund li::before { content: ""; position: absolute; left: 4px; top: 6px; width: 10px; height: 6px; border: solid var(--ok); border-width: 0 0 2.5px 2.5px; transform: rotate(-45deg); }
+.fund .badge { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: var(--r-pill); background: var(--accent-soft); color: var(--accent-text); font-weight: 700; font-size: var(--t-sm); }
+.lz-link { display: flex; flex-wrap: wrap; gap: var(--s-4); align-items: center; justify-content: space-between; margin-top: var(--s-6); }
+.lz-link p { max-width: 52ch; color: var(--muted); }
+@media (max-width: 900px) { .calc, .fund { grid-template-columns: minmax(0, 1fr); } .ejemplo { grid-template-columns: minmax(0, 1fr); } }
 @media (prefers-reduced-motion: reduce) { .net-map .ln { transition: none; stroke-dashoffset: 0; } }
 @media (max-width: 900px) {
   .rd-hero .wrap, .faq-grid, .join { grid-template-columns: minmax(0, 1fr); }
@@ -117,10 +144,59 @@
   </div>
 </section>
 
+<section class="sec" aria-labelledby="h-ej">
+  <div class="wrap">
+    <div class="sec-head rv"><h2 id="h-ej">Una compra en la red, paso a paso.</h2><p class="lead">Un ejemplo para entenderlo, con negocios inventados.</p></div>
+    <ol class="ejemplo">
+      <li class="card rv"><p class="who">La imprenta</p><h3>Ofrece tarjetas a precio coste</h3><p>Lo que le cuesta el papel y la tinta, sin su margen.</p></li>
+      <li class="card rv"><p class="who">El taller</p><h3>Pide 500 tarjetas</h3><p>Paga lo que cuestan de verdad y ofrece a cambio la revisión del coche a precio coste.</p></li>
+      <li class="card rv"><p class="who">Los dos</p><h3>Ganan un cliente</h3><p>La imprenta lleva ahora su furgoneta a ese taller. Y el taller le encarga los carteles de su próxima oferta.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="ahorro" class="sec" aria-labelledby="h-ah">
+  <div class="wrap calc">
+    <div class="rv">
+      <h2 id="h-ah">¿Cuánto ahorraríais al año?</h2>
+      <p class="lead">Poned lo que gastáis al mes en cada cosa. Si no lo usáis, dejadlo en 0.</p>
+      <form class="calc-rows" id="calc" style="margin-top:var(--s-6)" aria-label="Gasto mensual">
+        <div class="calc-row"><label for="c1">Imprenta<small>Tarjetas, carteles, rótulos</small></label><div class="calc-in"><input id="c1" type="number" inputmode="numeric" min="0" step="10" value="40"><span>€</span></div></div>
+        <div class="calc-row"><label for="c2">Gestoría<small>Fiscal, laboral, contable</small></label><div class="calc-in"><input id="c2" type="number" inputmode="numeric" min="0" step="10" value="90"><span>€</span></div></div>
+        <div class="calc-row"><label for="c3">Informática<small>Equipos y soporte</small></label><div class="calc-in"><input id="c3" type="number" inputmode="numeric" min="0" step="10" value="30"><span>€</span></div></div>
+        <div class="calc-row"><label for="c4">Mantenimiento y reformas<small>Pintura, arreglos del local</small></label><div class="calc-in"><input id="c4" type="number" inputmode="numeric" min="0" step="10" value="50"><span>€</span></div></div>
+        <div class="calc-row"><label for="c5">Comidas y regalos de empresa<small>Hostelería y catering</small></label><div class="calc-in"><input id="c5" type="number" inputmode="numeric" min="0" step="10" value="30"><span>€</span></div></div>
+      </form>
+    </div>
+    <div class="card night calc-res rv" aria-live="polite">
+      <p>Ahorro estimado al año</p>
+      <p class="big"><span id="c-tot">0</span> €<small> al año</small></p>
+      <label for="c-m">Margen que os ahorráis: <b id="c-mv">25</b> %</label>
+      <input id="c-m" type="range" min="10" max="40" step="5" value="25">
+      <p class="tiny">Es una estimación: el ahorro real depende del margen de cada socio. Precio coste sin margen; IVA y envío aparte.</p>
+      <a class="btn btn-p" href="#unirse" style="margin-top:var(--s-5)">Quiero ese ahorro</a>
+    </div>
+  </div>
+</section>
+
 <section class="sec" aria-labelledby="h-bus">
   <div class="wrap">
     <div class="sec-head rv"><h2 id="h-bus">Lo que buscamos en la red.</h2><p class="lead">El catálogo crece con cada negocio que entra.</p></div>
     <div class="ex3"><div class="card rv"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 18H4v-7h16v7h-2M7 14h10v7H7z"/></svg><div><h3>Imprenta</h3><p>Tarjetas, carteles y rótulos.</p></div></div><div class="card rv"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-6 7 6v11M10 21v-6h4v6"/></svg><div><h3>Reformas</h3><p>Pintura y obra del local.</p></div></div><div class="card rv"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16v12H4zM8 20h8M12 16v4"/></svg><div><h3>Informática</h3><p>Equipos, redes y soporte.</p></div></div><div class="card rv"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h7"/></svg><div><h3>Gestoría</h3><p>Fiscal, laboral y contable.</p></div></div><div class="card rv"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v8a3 3 0 0 0 6 0V3M10 3v18M17 3c-2 2-2 6 0 8v10"/></svg><div><h3>Hostelería</h3><p>Comidas de empresa y catering.</p></div></div><div class="card rv"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h16v13H4zM9 7V4h6v3M4 12h16"/></svg><div><h3>Webs y robots</h3><p>Lo nuestro, de MejoraPaginas.</p></div></div></div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="h-fu">
+  <div class="wrap">
+    <div class="card fund rv">
+      <div><h2 id="h-fu">Socios fundadores: los primeros 50, con ventaja.</h2><p class="lead">La red acaba de empezar. Quien entra ahora la construye con nosotros.</p></div>
+      <ul>
+        <li>Insignia de Socio fundador en vuestra ficha, para siempre</li>
+        <li>Vuestro producto, destacado gratis durante 6 meses</li>
+        <li>Votáis qué sectores buscamos primero</li>
+        <li>Si acabáis de crear la empresa, entráis por la <a href="/lanzadera/">Lanzadera</a></li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -157,7 +233,9 @@
     <div class="faq rv">
       <details><summary>¿Por qué iba a vender a precio coste?</summary><p>Porque ganáis clientes nuevos y ahorráis en todo lo que compráis a los demás socios.</p></details>
       <details><summary>¿De verdad es gratis entrar?</summary><p>Sí. Con el plan gratis aparecéis en la red y hacéis hasta 2 compras al mes.</p></details>
-      <details><summary>Acabamos de crear la empresa, ¿podemos entrar?</summary><p>Sí, y es cuando más os sirve: proveedores y clientes desde el primer día.</p></details>
+      <details><summary>Acabamos de crear la empresa, ¿podemos entrar?</summary><p>Sí, y es cuando más os sirve: proveedores y clientes desde el primer día. Para empresas recién creadas tenemos la <a href="/lanzadera/">Lanzadera</a>: web, ficha de Google y 3 meses de Socio Potencia gratis.</p></details>
+      <details><summary>¿Cómo se paga una compra?</summary><p>Directamente al socio que os vende, como a cualquier proveedor. La red solo os presenta y vigila que el precio sea de coste.</p></details>
+      <details><summary>¿Y si un socio no cumple?</summary><p>Nos lo decís y lo revisamos. Quien no respeta el precio coste o las normas sale de la red.</p></details>
     </div>
   </div>
 </section>
@@ -200,6 +278,12 @@
   </div>
 </footer>
 <script>
+(function(){var f=document.getElementById('calc');if(!f)return;var m=document.getElementById('c-m'),mv=document.getElementById('c-mv'),t=document.getElementById('c-tot'),sent=0;
+function upd(){var sum=0;[].forEach.call(f.querySelectorAll('input'),function(i){sum+=Math.max(0,+i.value||0)});var p=+m.value;mv.textContent=p;
+ var tot=Math.round(sum*12*p/(100+p));t.textContent=tot.toLocaleString('es-ES')}
+f.addEventListener('input',upd);m.addEventListener('input',upd);upd();
+function cap(){clearTimeout(sent);sent=setTimeout(function(){try{if(window.posthog)posthog.capture('red_calculadora',{ahorro:+t.textContent.replace(/\./g,'')})}catch(x){}},1500)}
+f.addEventListener('change',cap);m.addEventListener('change',cap);})();
 (function(){var f=document.getElementById('r-form');if(!f)return;
 [].forEach.call(document.querySelectorAll('[data-plan]'),function(a){a.addEventListener('click',function(){var r=f.querySelector('input[name=plan][value='+a.getAttribute('data-plan')+']');if(r)r.checked=true})});
 f.addEventListener('submit',function(e){e.preventDefault();var st=document.getElementById('r-st');
