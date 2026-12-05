@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mimarte Valencia · Uñas, cejas, pestañas y estética en Valencia</title>
+<meta name="description" content="Mimarte Valencia: manicura, lifting de pestañas, laminado de cejas, HIFU facial y depilación láser indolora en Valencia. Pide tu cita.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#fbe4e7">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&family=Montserrat:ital,wght@0,400..600;1,400..500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:oklch(95.5% .025 5);--cream:oklch(98.6% .008 30);--rose:oklch(64% .1 5);--rose-d:oklch(52% .11 5);
+  --ink:oklch(36% .04 35);--ink-2:oklch(50% .03 30);--line:oklch(89% .03 5);--lip:oklch(55% .2 22);--wa:oklch(63% .15 150);
+  --font-display:'Bodoni Moda',Didot,'Times New Roman',serif;--font-body:'Montserrat',system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);--r:22px;--max:1160px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:16px/1.6 var(--font-body);color:var(--ink);background:var(--bg);-webkit-tap-highlight-color:transparent}
+img,video{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--rose-d);outline-offset:3px;border-radius:8px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.demo-bar{background:var(--ink);color:var(--cream);font-size:13px;text-align:center;padding:7px 14px}
+h1,h2,h3{font-family:var(--font-display);font-weight:500;line-height:1.08;color:var(--ink);overflow-wrap:break-word;min-width:0}
+h1{font-size:clamp(46px,11vw,92px);letter-spacing:-.01em}
+h2{font-size:clamp(34px,6.5vw,56px)}
+h3{font-size:24px}
+.lead{font-size:17px;color:var(--ink-2);max-width:34ch}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font:600 15px var(--font-body);text-decoration:none;border:0;cursor:pointer;transition:transform .12s var(--ease),background-color .2s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn-p{background:var(--ink);color:var(--cream)}
+.btn-s{background:var(--cream);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+@media (hover:hover){.btn-p:hover{background:var(--rose-d)}.btn-s:hover{background:#fff}}
+.btn svg{width:18px;height:18px}
+/* header */
+header{position:sticky;top:0;z-index:20;background:color-mix(in oklch,var(--bg) 86%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:44px;height:44px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px var(--line)}
+.brand b{font:500 24px/1 var(--font-display)}
+.brand small{display:block;font-size:12px;color:var(--ink-2);margin-top:3px}
+.hd nav{display:none;gap:26px;font-size:15px}
+.hd nav a{text-decoration:none;color:var(--ink-2)}
+@media (hover:hover){.hd nav a:hover{color:var(--ink)}}
+.hd .btn{min-height:44px;padding:0 18px;font-size:14px}
+@media (min-width:900px){.hd nav{display:flex}}
+/* hero */
+.hero{padding:34px 0 56px}
+.hero-g{display:grid;gap:34px;align-items:center}
+.hero p.lead{margin:18px 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.collage{position:relative;height:420px;max-width:520px;width:100%;margin:0 auto}
+.card{position:absolute;border-radius:var(--r);overflow:hidden;background:var(--cream);box-shadow:0 24px 50px -24px oklch(40% .08 10/.45);border:6px solid var(--cream)}
+.card img,.card video{width:100%;height:100%;object-fit:cover}
+.c-vid{left:18%;top:0;width:64%;height:330px;z-index:2;animation:fl 7s ease-in-out infinite}
+.c-eye{left:0;bottom:6px;width:52%;height:150px;z-index:3;transform:rotate(-4deg);animation:fl2 8s ease-in-out infinite}
+.c-hifu{right:0;bottom:36px;width:44%;height:170px;z-index:1;transform:rotate(5deg);animation:fl3 9s ease-in-out infinite}
+.tag{position:absolute;z-index:4;background:var(--cream);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:500;box-shadow:0 10px 24px -14px oklch(40% .08 10/.5)}
+.tag i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--lip);margin-right:7px;vertical-align:1px}
+.t1{right:2%;top:24px}.t2{left:4%;top:120px}
+@keyframes fl{50%{transform:translateY(-10px)}}
+@keyframes fl2{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(-4deg) translateY(8px)}}
+@keyframes fl3{0%,100%{transform:rotate(5deg)}50%{transform:rotate(5deg) translateY(-8px)}}
+@media (min-width:900px){.hero{padding:70px 0 90px}.hero-g{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}.collage{height:520px}.c-vid{height:420px}.c-eye{height:180px}.c-hifu{height:200px}}
+/* sections */
+section{padding:72px 0}
+.sh{display:grid;gap:12px;margin-bottom:34px}
+.sh p{color:var(--ink-2);max-width:46ch}
+.cream{background:var(--cream)}
+/* services */
+.svc{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 18px;margin:0 -20px;scrollbar-width:none}
+.svc::-webkit-scrollbar{display:none}
+.sv{scroll-snap-align:start;background:var(--cream);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.bg .sv{background:#fff}
+.sv figure{aspect-ratio:4/3.4;overflow:hidden;background:var(--bg)}
+.sv figure img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+@media (hover:hover){.sv:hover figure img{transform:scale(1.04)}}
+.sv div{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.sv p{font-size:15px;color:var(--ink-2);flex:1}
+.sv a{font-weight:600;font-size:14px;color:var(--rose-d);text-decoration:none;min-height:44px;display:flex;align-items:center}
+.svc-nav{display:flex;gap:8px;justify-content:flex-end;margin-top:4px}
+.svc-nav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--cream);color:var(--ink);cursor:pointer;transition:transform .12s var(--ease)}
+.svc-nav button:active{transform:scale(.94)}
+@media (min-width:900px){.svc{grid-auto-columns:calc((100% - 48px)/3.3)}}
+.laser{width:100%;height:100%;background:linear-gradient(160deg,oklch(93% .04 5),oklch(88% .06 5))}
+/* before/after */
+.ba-g{display:grid;gap:28px;align-items:start}
+@media (min-width:900px){.ba-g{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px}}
+.ba{position:relative;aspect-ratio:702/380;border-radius:var(--r);overflow:hidden;user-select:none;touch-action:pan-y;background:var(--bg);border:6px solid #fff;box-shadow:0 24px 50px -28px oklch(40% .08 10/.4)}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .after{clip-path:inset(0 0 0 var(--p,50%))}
+.ba .hand{position:absolute;top:0;bottom:0;left:var(--p,50%);width:2px;background:#fff;transform:translateX(-1px)}
+.ba .hand span{position:absolute;top:50%;left:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 6px 18px -6px oklch(30% .05 10/.5)}
+.ba .lbl{position:absolute;bottom:12px;padding:4px 12px;border-radius:999px;background:oklch(100% 0 0/.86);font-size:13px;font-weight:500}
+.ba .l1{left:12px}.ba .l2{right:12px}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.seg{display:inline-flex;gap:4px;padding:4px;border-radius:999px;background:#fff;border:1px solid var(--line);margin-bottom:16px}
+.seg button{border:0;background:none;font:500 14px var(--font-body);color:var(--ink-2);padding:0 16px;min-height:40px;border-radius:999px;cursor:pointer;transition:background-color .2s var(--ease),color .2s var(--ease)}
+.seg button[aria-selected=true]{background:var(--ink);color:var(--cream)}
+.hint{font-size:14px;color:var(--ink-2);margin-top:12px}
+/* cejas steps */
+.steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.steps3 figure{border-radius:16px;overflow:hidden;background:#fff;border:1px solid var(--line);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.steps3 img{aspect-ratio:257/400;object-fit:cover;width:100%}
+.steps3 figcaption{font-size:13px;text-align:center;padding:8px 4px;font-weight:500}
+.steps3 figure.on{transform:translateY(-6px);box-shadow:0 18px 30px -18px oklch(40% .08 10/.5);border-color:var(--rose)}
+.laminado{display:grid;gap:16px;grid-template-columns:minmax(0,120px) minmax(0,1fr);align-items:center;margin-top:22px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:12px}
+.laminado img{border-radius:14px;aspect-ratio:594/730;object-fit:cover}
+.laminado p{font-size:15px;color:var(--ink-2)}
+.laminado b{font-family:var(--font-display);font-weight:500;font-size:20px;color:var(--ink);display:block;margin-bottom:4px}
+/* zonas */
+.zg{display:grid;gap:24px}
+@media (min-width:900px){.zg{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:56px}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chips button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:#fff;font:500 15px var(--font-body);color:var(--ink);cursor:pointer;transition:background-color .2s var(--ease),color .2s var(--ease),transform .12s var(--ease)}
+.chips button:active{transform:scale(.96)}
+.chips button[aria-pressed=true]{background:var(--rose-d);border-color:var(--rose-d);color:#fff}
+.zbox{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.zbox ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px}
+.zbox li{background:var(--bg);border-radius:999px;padding:6px 14px;font-size:14px;animation:pop .35s var(--ease) both}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}}
+.zbox p{font-size:15px;color:var(--ink-2)}
+.zart{max-width:360px;margin:0 auto;width:100%}
+/* cita */
+.how{display:grid;gap:14px;counter-reset:s}
+@media (min-width:900px){.how{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.how li{list-style:none;background:var(--cream);border:1px solid var(--line);border-radius:var(--r);padding:22px;counter-increment:s}
+.how li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--bg);font:500 20px var(--font-display);margin-bottom:12px}
+.how p{color:var(--ink-2);font-size:15px;margin-top:4px}
+/* contacto */
+.ct{display:grid;gap:22px}
+@media (min-width:900px){.ct{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}}
+.row{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 16px;text-decoration:none;margin-bottom:10px}
+.row .ic{width:42px;height:42px;border-radius:50%;background:var(--bg);display:grid;place-items:center;flex:none}
+.row .ic svg{width:20px;height:20px}
+.row small{display:block;font-size:13px;color:var(--ink-2)}
+.row span{font-weight:500}
+.row.miss{border-style:dashed;background:transparent}
+form{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;display:grid;gap:12px}
+label{font-size:14px;font-weight:500}
+input,textarea,select{width:100%;font:16px var(--font-body);padding:13px 14px;border-radius:14px;border:1px solid var(--line);background:var(--cream);color:var(--ink)}
+textarea{min-height:96px;resize:vertical}
+.ok{display:none;color:var(--rose-d);font-weight:600}
+footer{padding:34px 0 100px;font-size:14px;color:var(--ink-2);text-align:center}
+footer b{font:500 22px var(--font-display);color:var(--ink);display:block;margin-bottom:6px}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:30;display:flex;align-items:center;gap:8px;min-height:52px;padding:0 20px 0 16px;border-radius:999px;background:var(--ink);color:var(--cream);text-decoration:none;font-weight:600;font-size:15px;box-shadow:0 14px 30px -12px oklch(30% .06 20/.6);transition:transform .12s var(--ease)}
+.fab:active{transform:scale(.96)}
+.fab svg{width:20px;height:20px}
+.rv{opacity:1}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="demo-bar">Propuesta de rediseño preparada por MejoraPaginas · Demo no oficial</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></symbol>
+ <symbol id="msg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.6L3 21l1.5-5A8.5 8.5 0 1 1 21 12z"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+ <symbol id="tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+</svg>
+
+<header><div class="wrap hd">
+ <a class="brand" href="#inicio"><img src="img/logo.webp" alt="Logotipo de Mimarte" width="44" height="44"><span><b>Mimarte</b><small>Valencia</small></span></a>
+ <nav aria-label="Principal"><a href="#tratamientos">Tratamientos</a><a href="#resultados">Resultados</a><a href="#laser">Láser</a><a href="#contacto">Contacto</a></nav>
+ <a class="btn btn-p" href="https://ig.me/m/mimartevalencia" target="_blank" rel="noopener">Pedir cita</a>
+</div></header>
+
+<main id="inicio">
+<section class="hero"><div class="wrap hero-g">
+ <div>
+  <h1>El arte de mimarte.</h1>
+  <p class="lead">Uñas, cejas, pestañas, facial y láser en Valencia, con el cuidado de siempre.</p>
+  <div class="cta">
+   <a class="btn btn-p" href="https://ig.me/m/mimartevalencia" target="_blank" rel="noopener"><svg><use href="#msg"/></svg>Pedir cita</a>
+   <a class="btn btn-s" href="#tratamientos">Ver tratamientos</a>
+  </div>
+ </div>
+ <div class="collage" aria-hidden="true">
+  <div class="card c-vid"><video id="vid" src="img/unas.mp4" poster="img/unas.jpg" muted loop playsinline preload="metadata"></video></div>
+  <div class="card c-eye"><img src="img/pest2-despues.webp" alt="" width="702" height="380"></div>
+  <div class="card c-hifu"><img src="img/hifu.webp" alt="" width="1040" height="770"></div>
+  <span class="tag t1"><i></i>Mimarte Nails</span>
+  <span class="tag t2"><i></i>Lifting de pestañas</span>
+ </div>
+</div></section>
+
+<section id="tratamientos" class="cream"><div class="wrap">
+ <div class="sh"><h2>Tratamientos.</h2><p>Desliza y toca el que te interese: te respondemos por Instagram.</p></div>
+ <div class="svc" id="svc">
+  <article class="sv"><figure><img src="img/nails.webp" alt="Manicura francesa con tonos rosa y lila en Mimarte Nails" loading="lazy" width="1056" height="920"></figure><div><h3>Manicura</h3><p>Francesa clásica o con color, y una preparación cuidada de la uña.</p><a href="https://ig.me/m/mimartevalencia" target="_blank" rel="noopener">Pedir cita</a></div></article>
+  <article class="sv"><figure><img src="img/pest-despues.webp" alt="Pestañas tras el lifting" loading="lazy" width="702" height="380"></figure><div><h3>Lifting de pestañas</h3><p>Realza tu mirada de forma natural, sin extensiones.</p><a href="https://ig.me/m/mimartevalencia" target="_blank" rel="noopener">Pedir cita</a></div></article>
+  <article class="sv"><figure><img src="img/ceja3.webp" alt="Cejas tras el laminado y diseño" loading="lazy" width="257" height="467" style="object-position:50% 30%"></figure><div><h3>Laminado y diseño de cejas</h3><p>Una mirada más definida, con un diseño adaptado a ti.</p><a href="https://ig.me/m/mimartevalencia" target="_blank" rel="noopener">Pedir cita</a></div></article>
+  <article class="sv"><figure><img src="img/hifu.webp" alt="Tratamiento HIFU facial en cabina" loading="lazy" width="1040" height="770"></figure><div><h3>HIFU facial</h3><p>Tratamiento facial con tecnología HIFU en cabina.</p><a href="https://ig.me/m/mimartevalencia" target="_blank" rel="noopener">Pedir cita</a></div></article>
+  <article class="sv"><figure><svg class="laser" viewBox="0 0 400 340" role="img" aria-label="Ilustración de depilación láser">
+   <defs><linearGradient id="lb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#f3b6c0" stop-opacity="0"/></linearGradient><radialGradient id="gl"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+   <path d="M40 300 C120 250 280 250 360 300 L360 340 L40 340Z" fill="#efc9c4"/><path d="M40 300 C120 250 280 250 360 300" fill="none" stroke="#e3b2ac" stroke-width="2"/>
+   <g class="lz"><rect x="168" y="60" width="64" height="120" rx="22" fill="#fff" stroke="#e8cfd3" stroke-width="2"/><rect x="182" y="176" width="36" height="22" rx="6" fill="#f2dde1"/><circle cx="200" cy="96" r="7" fill="#c9707e"/>
+   <path d="M186 198 L214 198 L236 270 L164 270Z" fill="url(#lb)"/><ellipse cx="200" cy="272" rx="40" ry="9" fill="url(#gl)"/></g>
+  </svg></figure><div><h3>Depilación láser indolora</h3><p>Por zonas, adaptada a cada parte del cuerpo y a lo que necesitas.</p><a href="#laser">Ver zonas</a></div></article>
+ </div>
+ <div class="svc-nav"><button type="button" data-d="-1" aria-label="Anterior">&#8592;</button><button type="button" data-d="1" aria-label="Siguiente">&#8594;</button></div>
+</div></section>
+
+<section id="resultados"><div class="wrap ba-g">
+ <div>
+  <div class="sh"><h2>El antes y el después.</h2><p>Arrastra la línea para comparar. Fotos reales de clientas de Mimarte.</p></div>
+  <div class="seg" role="tablist" aria-label="Elige caso"><button role="tab" aria-selected="true" data-c="2">Pestañas 1</button><button role="tab" aria-selected="false" data-c="1">Pestañas 2</button></div>
+  <div class="ba" id="ba">
+   <img id="bA" src="img/pest2-antes.webp" alt="Pestañas antes del lifting" width="702" height="380">
+   <img id="bD" class="after" src="img/pest2-despues.webp" alt="Pestañas después del lifting" width="702" height="380">
+   <div class="hand"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></div>
+   <span class="lbl l1">Antes</span><span class="lbl l2">Después</span>
+   <input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después">
+  </div>
+  <p class="hint">Lifting de pestañas</p>
+ </div>
+ <div class="rv">
+  <h3 style="margin-bottom:14px">Laminado de cejas, paso a paso</h3>
+  <div class="steps3" id="st">
+   <figure class="on"><img src="img/ceja1.webp" alt="Cejas antes" loading="lazy" width="257" height="468"><figcaption>Antes</figcaption></figure>
+   <figure><img src="img/ceja2.webp" alt="Cejas durante el laminado" loading="lazy" width="257" height="467"><figcaption>Laminado</figcaption></figure>
+   <figure><img src="img/ceja3.webp" alt="Cejas después" loading="lazy" width="257" height="467"><figcaption>Resultado</figcaption></figure>
+  </div>
+  <div class="laminado"><img src="img/laminado.webp" alt="Clienta con el resultado del laminado de cejas" loading="lazy" width="594" height="730"><p><b>Así luce el resultado.</b>El laminado de cejas en una de nuestras clientas.</p></div>
+ </div>
+</div></section>
+
+<section id="laser" class="cream"><div class="wrap zg">
+ <div>
+  <div class="sh"><h2>Láser indoloro, por zonas.</h2><p>Elige una zona y mira qué partes del cuerpo incluye.</p></div>
+  <div class="chips" id="chips">
+   <button type="button" aria-pressed="true" data-z="s">Zona S</button><button type="button" aria-pressed="false" data-z="m">Zona M</button><button type="button" aria-pressed="false" data-z="l">Zona L</button><button type="button" aria-pressed="false" data-z="xl">Zona XL</button><button type="button" aria-pressed="false" data-z="c">Cuerpo completo</button>
+  </div>
+  <div class="zbox" aria-live="polite"><h3 id="zt">Zona S</h3><ul id="zl"></ul><p>Pregúntanos el precio de tu zona y te damos cita.</p><a class="btn btn-p" style="margin-top:14px" href="https://ig.me/m/mimartevalencia" target="_blank" rel="noopener">Preguntar por Instagram</a></div>
+ </div>
+ <svg class="zart" viewBox="0 0 300 420" role="img" aria-label="Silueta con la zona seleccionada">
+  <defs><linearGradient id="sk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6d9d3"/><stop offset="1" stop-color="#eac0b8"/></linearGradient></defs>
+  <circle cx="150" cy="210" r="150" fill="#fbe4e7"/>
+  <g fill="url(#sk)" stroke="#d9a9a2" stroke-width="1.5" stroke-linejoin="round">
+   <ellipse cx="150" cy="50" rx="23" ry="28"/>
+   <path id="body" d="M140 74 L140 88 C140 96 132 100 118 104 C104 108 98 116 96 130 L90 200 C88 214 86 228 84 238 C83 244 90 246 92 240 L104 180 C106 170 110 158 112 150 C114 170 116 186 112 204 C106 226 104 246 106 262 C110 300 116 340 120 400 L140 400 C142 360 144 320 148 280 L152 280 C156 320 158 360 160 400 L180 400 C184 340 190 300 194 262 C196 246 194 226 188 204 C184 186 186 170 188 150 C190 158 194 170 196 180 L208 240 C210 246 217 244 216 238 C214 228 212 214 210 200 L204 130 C202 116 196 108 182 104 C168 100 160 96 160 88 L160 74 Z"/>
+  </g>
+  <clipPath id="bc"><ellipse cx="150" cy="50" rx="23" ry="28"/><use href="#body"/></clipPath>
+  <g id="zz" fill="#c9707e" opacity=".5" clip-path="url(#bc)"></g>
+ </svg>
+</div></section>
+
+<section><div class="wrap">
+ <div class="sh"><h2>Pedir cita es fácil.</h2></div>
+ <ol class="how">
+  <li><h3>Escríbenos</h3><p>Por Instagram, con el tratamiento que te interesa.</p></li>
+  <li><h3>Elige día</h3><p>Te proponemos día y hora que te vengan bien.</p></li>
+  <li><h3>Ven a mimarte</h3><p>Tú solo relájate: del resto nos encargamos.</p></li>
+ </ol>
+</div></section>
+
+<section id="contacto" class="cream"><div class="wrap ct">
+ <div>
+  <div class="sh"><h2>Te esperamos en Mimarte.</h2><p>Escríbenos y te damos cita.</p></div>
+  <a class="row" href="https://instagram.com/mimartevalencia" target="_blank" rel="noopener"><span class="ic"><svg><use href="#ig"/></svg></span><span><small>Instagram</small>@mimartevalencia</span></a>
+  <a class="row" href="https://ig.me/m/mimartevalencia" target="_blank" rel="noopener"><span class="ic"><svg><use href="#msg"/></svg></span><span><small>Mensaje directo</small>Pedir cita por Instagram</span></a>
+  <div class="row"><span class="ic"><svg><use href="#pin"/></svg></span><span><small>Dónde</small>Valencia</span></div>
+  <div class="row miss"><span class="ic"><svg><use href="#tel"/></svg></span><span><small>Teléfono, WhatsApp, dirección y horario</small>Aquí irán los vuestros</span></div>
+ </div>
+ <form id="f" novalidate>
+  <h3>Pide tu cita</h3>
+  <label for="n">Nombre</label><input id="n" autocomplete="name" required>
+  <label for="t">Teléfono</label><input id="t" type="tel" inputmode="tel" autocomplete="tel" required>
+  <label for="s">Tratamiento</label><select id="s"><option>Manicura</option><option>Lifting de pestañas</option><option>Laminado de cejas</option><option>HIFU facial</option><option>Depilación láser</option></select>
+  <label for="m">Mensaje</label><textarea id="m"></textarea>
+  <button class="btn btn-p" type="submit">Enviar</button>
+  <p class="ok" id="ok" role="status">Mensaje enviado (demo)</p>
+ </form>
+</div></section>
+</main>
+
+<footer><div class="wrap"><b>Mimarte Valencia</b>Uñas, cejas, pestañas y estética en Valencia · @mimartevalencia</div></footer>
+<a class="fab" href="https://ig.me/m/mimartevalencia" target="_blank" rel="noopener" aria-label="Pedir cita por Instagram"><svg><use href="#ig"/></svg>Cita</a>
+
+<script>
+document.documentElement.classList.add('js');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* video: solo cuando se ve */
+const v=document.getElementById('vid');
+if(v&&!RM){new IntersectionObserver(e=>{e[0].isIntersecting?v.play().catch(()=>{}):v.pause()}).observe(v)}
+/* carrusel */
+const svc=document.getElementById('svc');
+document.querySelectorAll('.svc-nav button').forEach(b=>b.onclick=()=>svc.scrollBy({left:svc.clientWidth*.8*b.dataset.d,behavior:RM?'auto':'smooth'}));
+/* antes/despues */
+const ba=document.getElementById('ba'),r=ba.querySelector('input');
+r.oninput=()=>ba.style.setProperty('--p',r.value+'%');
+if(!RM){let t=0,done=false;const io=new IntersectionObserver(e=>{if(e[0].isIntersecting&&!done){done=true;const s=performance.now();const f=n=>{const k=Math.min(1,(n-s)/1600),p=50+Math.sin(k*Math.PI*2)*22*(1-k);ba.style.setProperty('--p',p+'%');r.value=p;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}},{threshold:.6});io.observe(ba)}
+document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-selected',x===b));const c=b.dataset.c==='2'?'pest2':'pest';document.getElementById('bA').src='img/'+c+'-antes.webp';document.getElementById('bD').src='img/'+c+'-despues.webp'});
+/* cejas paso a paso */
+const fs=[...document.querySelectorAll('#st figure')];let i=0;
+fs.forEach((f,k)=>f.onclick=()=>{i=k;show()});
+function show(){fs.forEach((f,k)=>f.classList.toggle('on',k===i))}
+if(!RM)setInterval(()=>{i=(i+1)%3;show()},2200);
+/* zonas laser (datos de su Instagram) */
+const Z={s:['Areolas','Entrecejo','Pies','Nuca','Labio','Cuello','Mentón','Línea alba'],m:['Axilas','Ingles','Facial completo','Ingles brasileñas','Perianal','Pubis','Medios brazos','Hombros','Perfilado de barba'],l:['Abdomen','Brazos','Dorsales','Lumbares','Pecho','Glúteos','Medias piernas'],xl:['Piernas completas','Espalda completa','Pecho y abdomen'],c:['Todo el cuerpo en un solo bono']};
+const N={s:'Zona S',m:'Zona M',l:'Zona L',xl:'Zona XL',c:'Cuerpo completo'};
+const SH={s:'<rect x="120" y="44" width="60" height="50"/>',m:'<circle cx="112" cy="116" r="14"/><circle cx="188" cy="116" r="14"/><rect x="126" y="228" width="48" height="30" rx="8"/>',l:'<rect x="100" y="100" width="100" height="112"/><rect x="100" y="230" width="100" height="70"/>',xl:'<rect x="96" y="100" width="108" height="130"/><rect x="96" y="250" width="108" height="160"/>',c:'<rect x="0" y="0" width="300" height="420"/>'};
+const zl=document.getElementById('zl'),zt=document.getElementById('zt'),zz=document.getElementById('zz');
+function zone(k){zt.textContent=N[k];zl.innerHTML=Z[k].map((x,j)=>`<li style="animation-delay:${j*40}ms">${x}</li>`).join('');zz.innerHTML=SH[k];document.querySelectorAll('#chips button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.z===k))}
+document.querySelectorAll('#chips button').forEach(b=>b.onclick=()=>zone(b.dataset.z));zone('s');
+/* aparicion */
+const ro=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');ro.unobserve(x.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>ro.observe(el));
+/* formulario */
+document.getElementById('f').onsubmit=e=>{e.preventDefault();document.getElementById('ok').style.display='block'};
+</script>
+</body>
+</html>
