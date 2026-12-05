@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Imprenta Soriano · Copistería e imprenta en Benimamet (Valencia)</title>
+<meta name="description" content="Imprenta Soriano, Benimamet (Valencia): copias, encuadernación, gran formato, tarjetas, flyers, invitaciones y más. Sin pedido mínimo y envío a toda España.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#fbfaf7">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:oklch(98.5% .004 90);--card:#fff;--line:oklch(89% .006 90);
+  --ink:oklch(18% .01 260);--ink-2:oklch(40% .01 260);--ink-3:oklch(55% .01 260);
+  --c:oklch(70% .14 225);--m:oklch(58% .23 350);--y:oklch(88% .17 98);--k:oklch(18% .01 260);
+  --ok:oklch(60% .15 150);
+  --font-display:'Archivo',system-ui,sans-serif;--font-body:'Archivo',system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);--max:1180px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:76px}
+body{font:17px/1.55 var(--font-body);font-variation-settings:'wdth' 100;color:var(--ink);background:var(--paper);-webkit-tap-highlight-color:transparent}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+svg{display:block}
+:focus-visible{outline:2px solid var(--m);outline-offset:3px;border-radius:8px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.demo-bar{background:var(--ink);color:var(--paper);font-size:13px;text-align:center;padding:7px 14px}
+h1,h2,h3{font-family:var(--font-display);font-weight:850;font-variation-settings:'wdth' 118;letter-spacing:-.03em;line-height:.98;overflow-wrap:break-word;min-width:0}
+h2{font-size:clamp(34px,5.4vw,62px)}
+.lead{font-size:19px;color:var(--ink-2);max-width:42ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:12px;font-weight:650;font-size:16px;transition:transform .12s var(--ease),background-color .2s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:19px;height:19px}
+.b-ink{background:var(--ink);color:var(--paper)}
+.b-m{background:var(--m);color:#fff}
+.b-line{box-shadow:inset 0 0 0 1.5px var(--ink)}
+@media (hover:hover){.b-ink:hover{background:oklch(28% .01 260)}.b-m:hover{background:oklch(52% .23 350)}.b-line:hover{background:oklch(18% .01 260/.05)}}
+.cmyk{display:flex;gap:4px}.cmyk i{width:10px;height:10px;border-radius:50%;display:block}
+.cmyk i:nth-child(1){background:var(--c)}.cmyk i:nth-child(2){background:var(--m)}.cmyk i:nth-child(3){background:var(--y)}.cmyk i:nth-child(4){background:var(--k)}
+header{position:sticky;top:0;z-index:40;background:oklch(98.5% .004 90/.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px;max-width:var(--max);margin:0 auto;padding:0 20px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--font-display);font-weight:850;font-variation-settings:'wdth' 120;font-size:20px;letter-spacing:-.03em;white-space:nowrap}
+.hd nav{display:none;gap:24px;font-size:15px;color:var(--ink-2)}
+@media (hover:hover){.hd nav a:hover{color:var(--ink)}}
+.hd .btn{min-height:42px;padding:0 14px;font-size:15px}
+@media (min-width:940px){.hd nav{display:flex}}
+@media (max-width:420px){.hd .btn span{display:none}}
+/* portada */
+.hero{padding:30px 0 40px}
+.hg{display:grid;gap:22px}
+@media (min-width:940px){.hg{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}.hero{padding:60px 0 64px}}
+.hero h1{font-size:clamp(50px,8.6vw,104px)}
+.hero h1 span{color:var(--m)}
+.hero .lead{margin-top:18px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.live{display:inline-flex;align-items:center;gap:8px;margin-top:20px;font-size:15px;color:var(--ink-2);font-weight:500}
+.live::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--ink-3)}
+.live.on::before{background:var(--ok)}
+.sheet{position:relative;padding:22px}
+.sheet .crop{position:absolute;width:22px;height:22px;border-color:var(--ink);border-style:solid;border-width:0}
+.sheet .tl{left:0;top:0;border-left-width:1.5px;border-top-width:1.5px}.sheet .tr{right:0;top:0;border-right-width:1.5px;border-top-width:1.5px}
+.sheet .bl{left:0;bottom:0;border-left-width:1.5px;border-bottom-width:1.5px}.sheet .br{right:0;bottom:0;border-right-width:1.5px;border-bottom-width:1.5px}
+.stage{position:relative;border-radius:22px;overflow:hidden;background:radial-gradient(100% 80% at 50% 20%,#fff,oklch(94% .008 90));aspect-ratio:1/.92;box-shadow:inset 0 0 0 1px var(--line)}
+#gl{position:absolute;inset:0;width:100%;height:100%}
+.stage .note{position:absolute;left:14px;bottom:12px;font-size:13px;color:var(--ink-3);display:flex;align-items:center;gap:8px}
+/* franja */
+.facts{border-block:1px solid var(--line);background:var(--card)}
+.facts .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+@media (min-width:940px){.facts .wrap{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.fct{padding:22px 16px;border-left:1px solid var(--line);display:grid;gap:2px}
+.fct:nth-child(odd){border-left:0}
+@media (min-width:940px){.fct:nth-child(odd){border-left:1px solid var(--line)}.fct:first-child{border-left:0}}
+.fct b{font-family:var(--font-display);font-variation-settings:'wdth' 118;font-size:clamp(22px,2.6vw,30px);font-weight:850;letter-spacing:-.03em;line-height:1.05}
+.fct span{font-size:14px;color:var(--ink-2)}
+/* qué imprimimos */
+.sec{padding:84px 0}
+.sh{display:grid;gap:12px;margin-bottom:28px}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;min-height:46px;padding:0 18px;border-radius:12px;font-weight:650;box-shadow:inset 0 0 0 1px var(--line);background:var(--card);transition:background-color .2s var(--ease),color .2s var(--ease)}
+.tab.on{background:var(--ink);color:var(--paper);box-shadow:none}
+.pane{margin-top:14px;display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:760px){.pane{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1060px){.pane{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.pc{border-radius:18px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);padding:18px;display:flex;flex-direction:column;gap:10px;min-height:150px;transition:transform .25s var(--ease)}
+.pc svg{width:40px;height:40px}
+.pc b{font-size:17px;line-height:1.2;margin-top:auto}
+.pc small{font-size:14px;color:var(--ink-2)}
+@media (hover:hover){.pc:hover{transform:translateY(-3px)}}
+/* comprobador */
+.chk{border-radius:28px;background:var(--ink);color:var(--paper);padding:28px 20px;display:grid;gap:26px}
+@media (min-width:940px){.chk{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:48px;gap:44px;align-items:center}}
+.chk .lead{color:oklch(82% .01 260)}
+.drop{position:relative;overflow:hidden;border:2px dashed oklch(60% .01 260);border-radius:20px;padding:22px;display:grid;gap:14px;text-align:center;cursor:pointer;transition:border-color .2s var(--ease)}
+.drop:hover{border-color:var(--y)}
+.drop input{position:absolute;opacity:0;pointer-events:none}
+.sizes{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.sz{min-height:40px;padding:0 14px;border-radius:10px;background:oklch(100% 0 0/.08);font-size:14px;font-weight:600}
+.sz.on{background:var(--y);color:var(--ink)}
+.res{border-radius:16px;background:oklch(100% 0 0/.06);padding:16px;text-align:left;display:grid;gap:6px;min-height:92px}
+.res b{font-size:20px;font-family:var(--font-display);font-variation-settings:'wdth' 115}
+.res.ok b{color:oklch(80% .15 150)}.res.ko b{color:var(--y)}
+.res span{font-size:15px;color:oklch(82% .01 260)}
+.rules{display:grid;gap:8px;margin-top:20px}
+.rules div{display:flex;gap:12px;align-items:center;font-size:16px}
+.rules i{flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-style:normal;font-weight:800;background:oklch(100% 0 0/.1)}
+/* encuadernación */
+.bind{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:940px){.bind{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.bd{border-radius:18px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);padding:18px;display:grid;gap:10px;justify-items:start}
+.bd svg{width:64px;height:64px}
+.bd b{font-size:17px}
+/* envíos y visita */
+.two{display:grid;gap:12px}
+@media (min-width:940px){.two{grid-template-columns:1fr 1fr}}
+.box{border-radius:24px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);padding:26px;display:flex;flex-direction:column;gap:12px}
+.box .k{font-size:14px;color:var(--ink-3)}
+.box h3{font-size:clamp(26px,3vw,34px)}
+.box ul{list-style:none;display:grid;gap:10px}
+.box li{display:flex;gap:12px;align-items:flex-start}
+.box li i{flex:none;width:10px;height:10px;border-radius:50%;margin-top:8px}
+.hrs{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;font-size:16px}
+.hrs .today{font-weight:700}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+footer{padding:30px 0 110px;font-size:13px;color:var(--ink-3);border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+.dock{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:6px;padding:6px;border-radius:16px;background:oklch(18% .01 260/.92);box-shadow:0 18px 36px -16px oklch(0% 0 0/.5);transition:transform .4s var(--ease),opacity .3s var(--ease);opacity:0;transform:translate(-50%,140%)}
+.dock.show{opacity:1;transform:translateX(-50%)}
+.dock a{display:flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border-radius:12px;color:#fff;font-weight:650;font-size:15px;white-space:nowrap}
+.dock a:first-child{background:oklch(100% 0 0/.12)}.dock a:last-child{background:var(--m)}
+.dock svg{width:18px;height:18px}
+@media (min-width:940px){.dock{display:none}footer{padding-bottom:30px}}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}.js .rv{opacity:1;transform:none}.dock{opacity:1;transform:translateX(-50%)}}
+</style>
+<script src="/ph.js" defer></script>
+</head>
+<body>
+<div class="demo-bar">Propuesta de rediseño preparada por MejoraPaginas · Demo no oficial</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+ <symbol id="logo" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="oklch(18% .01 260)"/><circle cx="12" cy="12" r="5" fill="oklch(70% .14 225)"/><circle cx="20" cy="12" r="5" fill="oklch(58% .23 350)" style="mix-blend-mode:multiply"/><circle cx="16" cy="19" r="5" fill="oklch(88% .17 98)" style="mix-blend-mode:multiply"/></symbol>
+</svg>
+
+<header><div class="hd">
+ <a class="brand" href="#inicio"><svg width="30" height="30"><use href="#logo"/></svg>Imprenta Soriano</a>
+ <nav aria-label="Principal"><a href="#imprimimos">Qué imprimimos</a><a href="#archivo">Comprueba tu archivo</a><a href="#envios">Envíos</a><a href="#visita">Visítanos</a></nav>
+ <a class="btn b-ink" href="tel:+34960914894"><svg><use href="#tel"/></svg><span>960 914 894</span></a>
+</div></header>
+
+<main id="inicio">
+<section class="hero"><div class="wrap hg">
+ <div>
+  <h1>Desde una <span>sola copia.</span></h1>
+  <p class="lead">Copistería e imprenta en Benimamet desde hace más de 30 años. Y online, a toda España.</p>
+  <div class="cta"><a class="btn b-m" href="#imprimimos">Qué imprimimos</a><a class="btn b-line" href="tel:+34960914894"><svg><use href="#tel"/></svg>Llamar</a></div>
+  <span class="live" id="live">Comprobando horario…</span>
+ </div>
+ <div class="sheet"><i class="crop tl"></i><i class="crop tr"></i><i class="crop bl"></i><i class="crop br"></i>
+  <div class="stage"><canvas id="gl" aria-hidden="true"></canvas><span class="note"><span class="cmyk"><i></i><i></i><i></i><i></i></span>Imprimiendo en Benimamet</span></div>
+ </div>
+</div></section>
+
+<section class="facts"><div class="wrap">
+ <div class="fct"><b>Sin mínimo</b><span>Desde una unidad. Cuantas más, más barato.</span></div>
+ <div class="fct"><b>24–48 h</b><span>Plazo habitual. Urgente en 24 h.</span></div>
+ <div class="fct"><b>Envío gratis</b><span>Desde 25 € en Valencia y 50 € en península.</span></div>
+ <div class="fct"><b>Con factura</b><span>Para empresas y autónomos.</span></div>
+</div></section>
+
+<section class="sec" id="imprimimos"><div class="wrap">
+ <div class="sh"><h2>¿Para qué lo necesitas?</h2><p class="lead">Elige y te enseñamos lo que hacemos para eso.</p></div>
+ <div class="tabs" role="tablist" id="tabs"><button class="tab on" type="button" role="tab" aria-selected="true" data-t="0">Tu negocio</button><button class="tab" type="button" role="tab" aria-selected="false" data-t="1">Un evento</button><button class="tab" type="button" role="tab" aria-selected="false" data-t="2">Estudiantes</button><button class="tab" type="button" role="tab" aria-selected="false" data-t="3">Juegos y regalos</button><button class="tab" type="button" role="tab" aria-selected="false" data-t="4">Gran formato</button></div>
+ <div class="pane" id="pane" role="tabpanel"></div>
+</div></section>
+
+<section class="sec" id="archivo" style="padding-top:0"><div class="wrap">
+ <div class="chk rv">
+  <div><h2>¿Saldrá bien impreso?</h2><p class="lead" style="margin-top:14px">Elige tu imagen y el tamaño: te decimos al momento si tiene resolución suficiente. Tu archivo no sale de tu móvil.</p>
+   <div class="rules"><div><i>PDF</i>Mejor en PDF.</div><div><i>3</i>Con 3 mm de sangrado.</div><div><i>300</i>A 300 ppp de resolución.</div></div></div>
+  <div>
+   <label class="drop" id="drop"><input type="file" id="file" accept="image/*"><b style="font-size:18px">Toca para elegir una imagen</b><span style="font-size:14px;color:oklch(78% .01 260)">JPG o PNG. Para PDF, mándanoslo y lo revisamos.</span></label>
+   <div class="sizes" id="sizes" style="margin-top:14px"></div>
+   <div class="res" id="res" style="margin-top:14px" aria-live="polite"><b>Elige una imagen</b><span>Comprobamos los píxeles frente al tamaño de impresión.</span></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+ <div class="sh"><h2>Encuadernamos lo que traigas.</h2><p class="lead">Apuntes, trabajos, manuales y catálogos.</p></div>
+ <div class="bind" id="bind"></div>
+</div></section>
+
+<section class="sec" id="envios" style="padding-top:0"><div class="wrap two">
+ <div class="box rv"><span class="k">Envíos</span><h3>Te lo llevamos.</h3>
+  <ul><li><i style="background:var(--c)"></i><span><b>Gratis en la provincia de Valencia</b> desde 25 €.</span></li><li><i style="background:var(--m)"></i><span><b>Gratis en península</b> desde 50 €.</span></li><li><i style="background:var(--y)"></i><span><b>24–48 horas laborables</b> el plazo habitual.</span></li><li><i style="background:var(--k)"></i><span><b>Urgente en 24 horas</b> a península, si lo necesitas para ya.</span></li></ul></div>
+ <div class="box rv"><span class="k">Antes de imprimir</span><h3>Tu archivo, a punto.</h3>
+  <ul><li><i style="background:var(--c)"></i><span>Mándanoslo en PDF, con 3 mm de sangrado y a 300 ppp.</span></li><li><i style="background:var(--m)"></i><span>¿Dudas con el diseño? Pregúntanos antes de pedir.</span></li><li><i style="background:var(--y)"></i><span>Pide una sola unidad para probar, sin pedido mínimo.</span></li></ul>
+  <div class="row"><a class="btn b-ink" href="mailto:info@imprentasoriano.com"><svg><use href="#mail"/></svg>Enviar archivo por correo</a></div></div>
+</div></section>
+
+<section class="sec" id="visita" style="padding-top:0"><div class="wrap">
+ <div class="sh"><h2>Visítanos en Benimamet.</h2></div>
+ <div class="two">
+  <div class="box rv"><span class="k">Tienda</span><h3>C/ Pintor Garnelo, 7</h3><span style="color:var(--ink-2)">Benimamet · 46035 Valencia</span>
+   <div class="hrs" id="hrs"></div>
+   <div class="row"><a class="btn b-ink" href="https://www.google.com/maps/search/?api=1&query=Imprenta%20Soriano%20Calle%20Pintor%20Garnelo%207%2046035%20Valencia" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Cómo llegar</a></div></div>
+  <div class="box rv"><span class="k">Contacto</span><h3>960 914 894</h3><span style="color:var(--ink-2);overflow-wrap:anywhere">info@imprentasoriano.com</span>
+   <div class="row"><a class="btn b-m" href="tel:+34960914894"><svg><use href="#tel"/></svg>Llamar</a><a class="btn b-line" href="mailto:info@imprentasoriano.com"><svg><use href="#mail"/></svg>Escribir</a></div></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Imprenta Soriano · C/ Pintor Garnelo, 7 · Benimamet (Valencia)</span><span>Copistería, imprenta digital y gran formato</span></div></footer>
+<nav class="dock" id="dock" aria-label="Contacto rápido"><a href="#visita"><svg><use href="#pin"/></svg>Visítanos</a><a href="tel:+34960914894"><svg><use href="#tel"/></svg>Llamar</a></nav>
+
+<script>
+document.documentElement.classList.add('js');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,$=id=>document.getElementById(id);
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const dock=$('dock');addEventListener('scroll',()=>dock.classList.toggle('show',scrollY>innerHeight*.55),{passive:true});
+/* iconos de producto: un papel con su forma */
+const IC={card:'<rect x="5" y="12" width="30" height="18" rx="2"/><path d="M10 18h12M10 23h8"/>',flyer:'<rect x="10" y="4" width="20" height="32" rx="2"/><path d="M14 10h12M14 15h8"/><circle cx="20" cy="26" r="4"/>',roll:'<rect x="13" y="3" width="14" height="30" rx="1"/><path d="M10 33h20v4H10zM20 8v6"/>',stamp:'<rect x="14" y="4" width="12" height="14" rx="3"/><path d="M10 22h20v6H10zM8 34h24"/>',env:'<rect x="5" y="10" width="30" height="20" rx="2"/><path d="m6 11 14 10 14-10"/>',inv:'<rect x="8" y="6" width="24" height="28" rx="2"/><path d="M20 14c-2-3-6-1-4 2l4 4 4-4c2-3-2-5-4-2z"/><path d="M14 27h12"/>',cal:'<rect x="7" y="8" width="26" height="26" rx="2"/><path d="M7 15h26M14 5v6M26 5v6M13 21h3M19 21h3M25 21h3M13 27h3M19 27h3"/>',book:'<path d="M8 6h20a3 3 0 0 1 3 3v25H11a3 3 0 0 1-3-3z"/><path d="M8 31a3 3 0 0 1 3-3h20"/>',note:'<rect x="9" y="6" width="22" height="30" rx="2"/><path d="M9 6h22M13 3v6M18 3v6M23 3v6M28 3v6M14 16h12M14 21h12M14 26h8"/>',deck:'<rect x="6" y="10" width="18" height="26" rx="2" transform="rotate(-10 15 23)"/><rect x="15" y="6" width="18" height="26" rx="2"/><path d="M24 15l2 4 4 .5-3 3 .8 4-3.8-2-3.8 2 .8-4-3-3 4-.5z"/>',ticket:'<path d="M5 12h30v5a3 3 0 0 0 0 6v5H5v-5a3 3 0 0 0 0-6z"/><path d="M26 12v16" stroke-dasharray="2 2"/>',photo:'<rect x="5" y="8" width="30" height="24" rx="2"/><circle cx="14" cy="16" r="3"/><path d="m5 28 10-8 7 6 5-4 8 6"/>',label:'<circle cx="20" cy="20" r="14"/><circle cx="20" cy="20" r="8"/>',canvas:'<rect x="6" y="6" width="28" height="22"/><path d="M6 28l-2 8M34 28l2 8M10 22l7-7 5 5 4-3 4 5"/>',tee:'<path d="M13 6l-8 5 3 6 4-2v19h16V15l4 2 3-6-8-5c-1 3-3 4-7 4s-6-1-7-4z"/>',copy:'<rect x="8" y="10" width="20" height="26" rx="2"/><path d="M12 6h20v24"/><path d="M12 18h12M12 23h12M12 28h8"/>'};
+const SVG=(k,col)=>'<svg viewBox="0 0 40 40" fill="none" stroke="'+col+'" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">'+IC[k]+'</svg>';
+const TABS=[
+ [['card','Tarjetas de visita','Y tarjetas de PVC'],['flyer','Flyers y folletos','Para dar a mano o buzonear'],['env','Sobres y papelería','Papelería corporativa'],['stamp','Sellos','Para firmar y marcar'],['note','Talonarios y autocopiativos','Albaranes y facturas'],['label','Etiquetas y adhesivos','Redondas o con tu forma'],['book','Revistas y catálogos','Y manuales para empresa'],['copy','Carpetas','Para presentar tus propuestas']],
+ [['inv','Invitaciones','Bodas, bautizos y comuniones'],['cal','Calendarios','De pared y de mesa'],['ticket','Papeletas y lotería','Para rifas y sorteos'],['photo','Fotografía','Impresa y en lienzo'],['flyer','Marcapáginas','Un detalle para invitados'],['tee','Textil','Personalizado']],
+ [['copy','Fotocopias','En blanco y negro y en color'],['book','Encuadernación','Espiral, canutillo, tapa dura…'],['note','Cuadernos y agendas','Con tu diseño'],['book','Libros','Desde un ejemplar']],
+ [['deck','Barajas de cartas','Estándar y montadas'],['photo','Fotografía','Para regalar'],['canvas','Lienzos','Tu foto, en grande'],['tee','Textil','Personalizado'],['cal','Calendarios','El regalo de cada año']],
+ [['roll','Roll-ups','Para ferias y escaparates'],['canvas','Lonas','Para fachadas y eventos'],['photo','Soportes rígidos','Carteles que se sostienen solos'],['label','Adhesivos','Con la forma que quieras'],['copy','Planos en plóter','En gran formato'],['tee','DTF UV','Transfers para cualquier superficie']]];
+const COLS=['oklch(70% .14 225)','oklch(58% .23 350)','oklch(75% .16 85)','oklch(18% .01 260)'];
+function showT(i){document.querySelectorAll('.tab').forEach(t=>{const on=+t.dataset.t===i;t.classList.toggle('on',on);t.setAttribute('aria-selected',on)});
+ $('pane').innerHTML=TABS[i].map((p,j)=>'<a class="pc" href="mailto:info@imprentasoriano.com?subject='+encodeURIComponent('Presupuesto: '+p[1])+'">'+SVG(p[0],COLS[j%4])+'<b>'+p[1]+'</b><small>'+p[2]+'</small></a>').join('')}
+$('tabs').addEventListener('click',e=>{const t=e.target.closest('.tab');if(t)showT(+t.dataset.t)});showT(0);
+/* encuadernación */
+const BD=[['Espiral','<path d="M14 8h40v48H14z"/><path d="M10 14h8M10 22h8M10 30h8M10 38h8M10 46h8" stroke-width="3"/>'],['Canutillo','<path d="M16 8h38v48H16z"/><path d="M12 12v40" stroke-width="5"/>'],['Tapa dura','<path d="M12 8h40a3 3 0 0 1 3 3v45H15a3 3 0 0 1-3-3z" stroke-width="3"/><path d="M18 8v48"/>'],['Fastener','<path d="M14 8h40v48H14z"/><path d="M20 16h6M20 48h6M23 16v32"/>'],['Grapa','<path d="M14 8h40v48H14z"/><path d="M14 18h8M14 46h8" stroke-width="3"/>']];
+$('bind').innerHTML=BD.map((b,i)=>'<div class="bd rv"><svg viewBox="0 0 64 64" fill="none" stroke="'+COLS[i%4]+'" stroke-width="2" stroke-linejoin="round">'+b[1]+'</svg><b>'+b[0]+'</b></div>').join('');
+document.querySelectorAll('#bind .rv').forEach(el=>io.observe(el));
+/* comprobador de resolución */
+const SZ=[['Tarjeta 85×55 mm',85,55],['A5',148,210],['A4',210,297],['A3',297,420],['Cartel 50×70 cm',500,700]];let si=2,img=null,iname='';
+$('sizes').innerHTML=SZ.map((s,i)=>'<button class="sz'+(i===si?' on':'')+'" type="button" data-i="'+i+'">'+s[0]+'</button>').join('');
+$('sizes').addEventListener('click',e=>{const b=e.target.closest('.sz');if(!b)return;si=+b.dataset.i;[...$('sizes').children].forEach(x=>x.classList.toggle('on',x===b));check()});
+$('file').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;iname=f.name;const u=URL.createObjectURL(f);const im=new Image();im.onload=()=>{img={w:im.naturalWidth,h:im.naturalHeight};URL.revokeObjectURL(u);check()};im.onerror=()=>{img=null;$('res').className='res ko';$('res').innerHTML='<b>No podemos leer este archivo</b><span>Mándanoslo por correo y lo revisamos.</span>'};im.src=u});
+function check(){if(!img)return;const s=SZ[si];const land=img.w>img.h;let a=s[1]+6,b=s[2]+6;if(land!==(a>b))[a,b]=[b,a];
+ const dpi=Math.floor(Math.min(img.w/(a/25.4),img.h/(b/25.4)));const big=s[1]>=500;const need=big?150:300;const ok=dpi>=need,meh=dpi>=need*.6;
+ const r=$('res');r.className='res '+(ok?'ok':'ko');
+ r.innerHTML='<b>'+(ok?'Saldrá nítido':meh?'Saldrá algo blando':'Saldrá pixelado')+' · '+dpi+' ppp</b><span>'+img.w+' × '+img.h+' píxeles en '+s[0]+' con 3 mm de sangrado. '+(ok?'¡Listo para imprimir!':'Lo ideal son '+need+' ppp'+(big?' en gran formato':'')+': prueba un tamaño menor o una imagen más grande.')+'</span>'}
+/* horario y abierto ahora (hora de Madrid) */
+const H={1:[[9,14],[16,19]],2:[[9,14],[16,19]],3:[[9,14],[16,19]],4:[[9,14],[16,19]],5:[[7,14]],6:[]},DN=['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'];
+(function(){const f=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Madrid',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());const g=t=>f.find(x=>x.type===t).value;
+ const wd=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),h=+g('hour')+(+g('minute'))/60;const on=(H[wd]||[]).some(r=>h>=r[0]&&h<r[1]);
+ const el=$('live');el.classList.toggle('on',on);el.textContent=on?'Abierto ahora en Benimamet':'Ahora cerrado · puedes llamar o escribir';
+ const fm=r=>r.map(x=>String(x[0]).padStart(2,'0')+':00–'+x[1]+':00').join(' y ');
+ $('hrs').innerHTML=[['Lunes a jueves',fm(H[1]),wd>=1&&wd<=4],['Viernes',fm(H[5]),wd===5],['Sábado','Cerrado',wd===6]].map(r=>'<span class="'+(r[2]?'today':'')+'">'+r[0]+'</span><span class="'+(r[2]?'today':'')+'">'+r[1]+'</span>').join('')})();
+/* 3D: una impresora que saca hojas impresas en CMYK, que caen a la bandeja; WebGL en vivo */
+(function(){const cv=$('gl'),gl=cv.getContext('webgl',{alpha:true,premultipliedAlpha:false,antialias:false});if(!gl){cv.remove();return}
+ const VS='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+ const FS=`precision highp float;uniform vec2 R;uniform float T;uniform vec2 M;uniform float W;
+ mat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
+ float rbox(vec3 p,vec3 b,float r){vec3 q=abs(p)-b+r;return length(max(q,0.))+min(max(q.x,max(q.y,q.z)),0.)-r;}
+ float cyc(){return fract(T/2.8);}
+ vec3 sp(){float c=cyc();float z=mix(.1,1.55,smoothstep(.05,.7,c));float y=.12-.42*smoothstep(.62,.95,c)+.03*sin(c*9.);return vec3(0.,y,z);}
+ vec3 pose(vec3 p){p.xz*=rot(-.55+M.x*.8+.12*sin(T*.3));p.y+=.1;return p;}
+ vec2 map(vec3 p){vec3 q=pose(p);
+  float body=rbox(q-vec3(0.,.25,-.2),vec3(1.05,.5,.85),.12);
+  body=max(body,-rbox(q-vec3(0.,.1,.66),vec3(.8,.05,.2),.02));
+  vec2 r=vec2(body,0.);
+  float top=rbox(q-vec3(0.,.8,-.35),vec3(.95,.06,.6),.05);if(top<r.x)r=vec2(top,0.);
+  float pan=rbox(q-vec3(.65,.82,.25),vec3(.25,.04,.14),.03);if(pan<r.x)r=vec2(pan,1.);
+  float tray=rbox(q-vec3(0.,-.35,.95),vec3(.82,.02,.5),.02);if(tray<r.x)r=vec2(tray,2.);
+  float base=rbox(q-vec3(0.,-.3,-.2),vec3(1.,.05,.8),.04);if(base<r.x)r=vec2(base,2.);
+  float stack=rbox(q-vec3(0.,-.3,1.),vec3(.62,.035,.44),.004);if(stack<r.x)r=vec2(stack,4.);
+  vec3 s=q-sp();float sh=rbox(s,vec3(.62,.006,.44),.004);if(sh<r.x)r=vec2(sh,3.);
+  return r;}
+ vec3 nor(vec3 p){vec2 e=vec2(.0012,0.);return normalize(vec3(map(p+e.xyy).x-map(p-e.xyy).x,map(p+e.yxy).x-map(p-e.yxy).x,map(p+e.yyx).x-map(p-e.yyx).x));}
+ vec3 prt(vec2 u){vec3 c=vec3(.98);
+  if(u.y>.26&&u.y<.36){float b=floor((u.x+.6)/.3);c=b<1.?vec3(0.,.68,.93):b<2.?vec3(.92,.1,.55):b<3.?vec3(1.,.9,.1):vec3(.1);}
+  float d=length(u-vec2(-.2,-.08));if(d<.2)c=mix(vec3(0.,.68,.93),vec3(.92,.1,.55),smoothstep(-.2,.2,u.x+.2));
+  if(u.x>.08&&u.x<.5&&abs(u.y+.02)<.025)c=vec3(.15);if(u.x>.08&&u.x<.4&&abs(u.y+.12)<.02)c=vec3(.45);if(u.x>.08&&u.x<.44&&abs(u.y+.2)<.02)c=vec3(.45);
+  return c;}
+ void main(){vec2 uv=(gl_FragCoord.xy-.5*R)/min(R.x,R.y);
+  vec3 ta=vec3(0.,.1,.35),ro=vec3(0.,2.6,6.+(1.-W)*.6);ro.yz=ro.yz;vec3 f=normalize(ta-ro),ri=normalize(cross(vec3(0.,1.,0.),f)),up=cross(f,ri);
+  vec3 rd=normalize(f*2.+ri*uv.x+up*uv.y);
+  float t=0.;vec2 h;bool hit=false;for(int i=0;i<100;i++){h=map(ro+rd*t);if(h.x<.0008){hit=true;break;}t+=h.x*.9;if(t>14.)break;}
+  vec3 col=vec3(0.);float al=0.;
+  if(hit){vec3 p=ro+rd*t,n=nor(p),q=pose(p);vec3 L=normalize(vec3(-.4,.9,.5));float dif=max(dot(n,L),0.);float amb=.55+.45*n.y;
+   float sha=1.;float st=.03;for(int i=0;i<20;i++){float d=map(p+n*.002+L*st).x;sha=min(sha,10.*d/st);st+=clamp(d,.02,.2);if(sha<.02)break;}sha=clamp(sha,0.,1.);
+   vec3 alb;
+   if(h.y<.5)alb=vec3(.93,.93,.94);else if(h.y<1.5){alb=vec3(.12);vec2 g=q.xz-vec2(.65,.25);if(abs(g.x+.05)<.12&&abs(g.y)<.08)alb=vec3(.1,.55,.75)*(.8+.2*sin(T*3.));}
+   else if(h.y<2.5)alb=vec3(.3,.31,.34);else if(h.y<3.5){vec3 s=q-sp();alb=n.y>.5?prt(vec2(s.x,-s.z)):vec3(.95);}
+   else{vec3 s=q-vec3(0.,-.3,1.);alb=n.y>.5?prt(vec2(s.x,-s.z)):mix(vec3(.96),vec3(.85),step(.5,fract(s.y*140.)));}
+   float spec=pow(max(dot(reflect(-L,n),-rd),0.),24.)*(h.y<.5?.25:.1);
+   col=alb*(.42*amb+.7*dif*sha)+spec;al=1.;}
+  float sh=0.;if(!hit){float k=-(ro.y+.38)/rd.y;if(k>0.){vec3 g=ro+rd*k;vec3 gq=pose(g);float d=rbox(vec3(gq.x,0.,gq.z-.3),vec3(1.1,0.,1.35),.2);sh=(1.-smoothstep(0.,.9,d))*.18;}}
+  col=hit?col:vec3(0.);al=hit?1.:sh;
+  gl_FragColor=vec4(col,al);}`;
+ function mk(t,s){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o}
+ const pr=gl.createProgram();gl.attachShader(pr,mk(gl.VERTEX_SHADER,VS));gl.attachShader(pr,mk(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);
+ if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){console.log(gl.getProgramInfoLog(pr));cv.remove();return}
+ gl.useProgram(pr);gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+ const lp=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);
+ const U=x=>gl.getUniformLocation(pr,x),uR=U('R'),uT=U('T'),uM=U('M'),uW=U('W');
+ let mx=0,my=0,tx=0,ty=0,vis=true,run=false;const t0=performance.now();
+ function size(){const d=Math.min(devicePixelRatio||1,innerWidth<700?1.6:1.3);cv.width=cv.clientWidth*d;cv.height=cv.clientHeight*d;gl.viewport(0,0,cv.width,cv.height)}
+ size();addEventListener('resize',()=>{size();if(RM)draw(1.3)});
+ addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5},{passive:true});
+ function draw(t){mx+=(tx-mx)*.05;my+=(ty-my)*.05;gl.uniform2f(uR,cv.width,cv.height);gl.uniform1f(uT,t);gl.uniform2f(uM,mx,my);gl.uniform1f(uW,innerWidth>=940?1:0);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.drawArrays(gl.TRIANGLES,0,3)}
+ function f(x){if(!vis){run=false;return}draw((x-t0)/1000);requestAnimationFrame(f)}
+ new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis&&!RM&&!run){run=true;requestAnimationFrame(f)}}).observe(cv);
+ if(RM)draw(1.3)})();
+</script>
+</body>
+</html>
