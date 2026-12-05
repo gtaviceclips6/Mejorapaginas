@@ -32,3 +32,14 @@ Usa una sola skill de diseño por tarea (hallmark, scroll-craft o impeccable, nu
 - No subas encima archivos antiguos del proyecto.
 - Las páginas en pruebas llevan `<meta name="robots" content="noindex,nofollow">` y no se enlazan ni van al sitemap hasta que Nacho las apruebe.
 - Comprueba cada página a 390 px (móvil) y 1440 px antes de subirla.
+
+## Playwright (navegador para comprobar páginas)
+
+Ya viene instalado en el entorno de Claude: Playwright para Python y para Node, el servidor Playwright MCP y Chromium (en /opt/pw-browsers). No hace falta npm install.
+
+- Capturas y pruebas: usa Playwright directamente (Python o Node) a 390 y 1440 px.
+- scroll-craft busca `playwright-core` en el proyecto y un Chrome. En cada sesión nueva, antes de usarla:
+  `mkdir -p node_modules && ln -sfn "$(npm root -g)/@playwright/mcp/node_modules/playwright-core" node_modules/playwright-core`
+  `export SCROLLCRAFT_CHROME="$(ls -d /opt/pw-browsers/chromium-*/chrome-linux64/chrome | tail -1)"`
+  (node_modules no se sube al repositorio).
+- El modo con capturas del revisor de hallmark (`--render`) pide puppeteer, que no está: lanza el revisor sin `--render` y haz las capturas con Playwright.
