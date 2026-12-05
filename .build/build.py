@@ -60,6 +60,10 @@ def example_tabs():
       </div>''')
     return tabs, '\n      '.join(panels)
 
+def bot_svgs(s):
+    import re as _re
+    return _re.sub(r'\{\{BOT:([^}]+)\}\}', lambda m: BOTS[m.group(1)].replace('<svg class="bot"', '<svg class="bot" focusable="false"', 1), s)
+
 def build_home():
     t = rd('home.html')
     h = head('Diseño de páginas web para negocios: 360 € · MejoraPaginas',
@@ -70,7 +74,7 @@ def build_home():
     t = (t.replace('{{HEAD}}', h).replace('{{HEADER}}', header()).replace('{{FOOTER}}', footer())
           .replace('{{BOTS}}', bot_cards()).replace('{{EX_TABS}}', example_tabs()[0]).replace('{{EX_PANELS}}', example_tabs()[1])
           .replace('{{SVC}}', rd('svc.js')).replace('{{WA}}', WA_SVG))
-    wr('index.html', t)
+    wr('index.html', bot_svgs(t))
 
 if __name__ == '__main__':
     which = sys.argv[1:] or ['home']
