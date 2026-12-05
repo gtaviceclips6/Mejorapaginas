@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#070a14}
+#bg{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,#1a2550 0%,#0c1226 45%,#070a14 100%)}
+#floor{position:absolute;left:50%;top:50%;width:140vmax;height:140vmax;margin:-70vmax 0 0 -70vmax;background:radial-gradient(circle,rgba(66,98,240,.16) 0%,rgba(66,98,240,0) 55%)}
+#cam{position:absolute;inset:0;perspective:1700px;perspective-origin:50% 45%}
+#grp{position:absolute;inset:0;transform-style:preserve-3d}
+.el{position:absolute;transform-style:preserve-3d}
+.skin{position:absolute;left:0;top:0;transform-origin:0 0;overflow:hidden}
+.old{font-family:"FreeSerif","DejaVu Serif",serif;color:#2a2418}
+.new{font-family:"DM Sans","Fira Sans",sans-serif;color:#141a2e}
+</style></head><body>
+<div id="bg"></div><div id="floor"></div>
+<div id="cam"><div id="grp"></div></div>
+<script>
+const W=innerWidth,H=innerHeight,mobile=H>W;
+const so=mobile?0.6:1.0, sp=mobile?1.12:1.12;
+const SC=[[0,0],[-60,-150],[90,-230],[-320,-40],[260,-60],[-240,120],[300,160],[-160,250],[220,300]];
+const ox=W/2-520*so, oy=H/2-320*so - (mobile?210:0);
+const px=W/2-170*sp, py=H/2-350*sp - (mobile?190:0);
+const NAVY='#1d3a7a',BLUE='#2445d4',INK='#141a2e',SOFT='#5b6478',LINE='#e3e7f2';
+// [name, oldRect(x,y,w,h in old units), newRect(in phone units), oldHTML, newHTML, zAmp, rx, ry]
+const E=[
+ ['body',[0,0,1040,640],[-12,-12,364,724],
+  `<div style="width:100%;height:100%;background:#f6f1df;border:3px solid #7d7462;box-sizing:border-box;box-shadow:0 30px 80px rgba(0,0,0,.45)"></div>`,
+  `<div style="width:100%;height:100%;background:#0b0e18;border-radius:52px;box-shadow:0 40px 90px rgba(0,0,0,.55),inset 0 0 0 2px #2a3150"><div style="position:absolute;inset:12px;background:#fbfcff;border-radius:40px"></div><div style="position:absolute;left:50%;top:22px;width:90px;height:24px;margin-left:-45px;background:#0b0e18;border-radius:14px"></div></div>`,0,0,0],
+ ['head',[0,0,1040,80],[0,52,340,58],
+  `<div style="width:100%;height:100%;background:${NAVY};color:#f7f0d8;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:700">Bienvenidos a la pagina web de Taller López</div>`,
+  `<div style="width:100%;height:100%;display:flex;align-items:center;padding:0 20px;box-sizing:border-box;font-size:27px;font-weight:800;letter-spacing:-.02em">Taller López</div>`,420,18,-22],
+ ['stripe',[0,80,1040,34],[0,0,340,44],
+  `<div style="width:100%;height:100%;background:#e0b93d;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:700">*** OFERTAS *** Pagina en construccion *** Llamenos ***</div>`,
+  `<div style="width:100%;height:100%;background:${BLUE};color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 18px;box-sizing:border-box;font-size:14px;font-weight:700;border-radius:40px 40px 0 0"><span>Abierto ahora, cierra a las 20:00</span></div>`,520,-26,14],
+ ['menu',[16,130,200,300],[290,68,30,22],
+  `<div style="width:100%;height:100%;font-size:21px;line-height:2.1;color:#2440a8;text-decoration:underline;border-right:2px dotted #7d7462">Inicio<br>Quienes somos<br>Servicios<br>Galeria<br>Contacto<br>Enlaces</div>`,
+  `<div style="width:100%;height:100%;display:flex;flex-direction:column;justify-content:space-between"><i style="height:3px;background:${INK};border-radius:3px"></i><i style="height:3px;background:${INK};border-radius:3px"></i><i style="height:3px;background:${INK};border-radius:3px"></i></div>`,600,30,40],
+ ['image',[240,130,520,220],[16,118,308,170],
+  `<div style="width:100%;height:100%;background:#c9c6bd;border:3px inset #8c8575;box-sizing:border-box"></div>`,
+  `<div style="width:100%;height:100%;padding:4px 4px 0;box-sizing:border-box"><div style="font-size:19px;line-height:1.35;color:${SOFT}">Mecánica, chapa y pintura con cita el mismo día.</div><div style="display:flex;gap:10px;margin-top:18px"><div style="flex:1;background:${BLUE};color:#fff;font-weight:700;font-size:17px;text-align:center;padding:14px 0;border-radius:14px">Llamar</div><div style="flex:1;box-shadow:inset 0 0 0 2px ${INK};font-weight:700;font-size:17px;text-align:center;padding:14px 0;border-radius:14px">Pedir cita</div></div></div>`,340,-18,-30],
+ ['para',[240,368,520,90],[16,300,308,150],
+  `<div style="width:100%;height:100%;font-size:19px;line-height:1.3">Somos una empresa con experiencia en el sector. Para cualquier consulta no dude en contactar con nosotros en horario de oficina.</div>`,
+  `<div style="width:100%;height:100%;font-size:16px">${[['Revisión y mantenimiento','Cita online'],['Chapa y pintura','Presupuesto'],['Diagnosis','En el día']].map(r=>`<div style="display:flex;justify-content:space-between;padding:14px 2px;border-top:1px solid ${LINE}"><span>${r[0]}</span><span style="color:${SOFT};font-size:14px">${r[1]}</span></div>`).join('')}</div>`,460,24,26],
+ ['hours',[240,470,520,30],[16,462,308,86],
+  `<div style="width:100%;height:100%;font-size:19px"><b>Horario:</b> consultar.</div>`,
+  `<div style="width:100%;height:100%;background:#eef1fa;border-radius:18px;padding:16px 18px;box-sizing:border-box"><div style="font-weight:800;font-size:19px">Horario</div><div style="color:${SOFT};font-size:15px;margin-top:4px">Lunes a sábado, de 9:00 a 20:00</div></div>`,300,-30,18],
+ ['cita',[240,512,520,30],[16,568,236,58],
+  `<div style="width:100%;height:100%;font-size:17px">Para pedir cita envienos un email a info@ejemplo.com</div>`,
+  `<div style="width:100%;height:100%;background:#fff;border-radius:18px 18px 18px 6px;box-shadow:0 8px 24px rgba(20,26,46,.14);display:flex;align-items:center;padding:0 16px;box-sizing:border-box;font-size:15px;font-weight:600">¿Qué hora os va bien?</div>`,380,20,-16],
+ ['foot',[240,598,520,26],[268,592,56,56],
+  `<div style="width:100%;height:100%;font-size:13px;color:#6b6352">Copyright 2009 Taller López. Tel. 900 000 000. Visualizacion optima 1024x768.</div>`,
+  `<div style="width:100%;height:100%;background:#25d366;border-radius:50%;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.25)"><svg viewBox="0 0 24 24" width="30" height="30"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></div>`,560,-34,-38],
+];
+const grp=document.getElementById('grp');
+const nodes=E.map((e,i)=>{
+  const el=document.createElement('div');el.className='el';el.style.zIndex=i;
+  const o=document.createElement('div');o.className='skin old';o.innerHTML=e[3];
+  const n=document.createElement('div');n.className='skin new';n.innerHTML=e[4];
+  const [ow,oh]=[e[1][2]*so,e[1][3]*so],[nw,nh]=[e[2][2]*sp,e[2][3]*sp];
+  o.style.width=e[1][2]+'px';o.style.height=e[1][3]+'px';
+  n.style.width=e[2][2]+'px';n.style.height=e[2][3]+'px';
+  el.append(o,n);grp.append(el);return {el,o,n,e};
+});
+const cl=x=>Math.max(0,Math.min(1,x));
+const ease=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const eo=x=>1-Math.pow(1-x,3);
+function lerp(a,b,u){return a+(b-a)*u}
+window.setT=function(t){
+  const u=ease(cl((t-.2)/.5));            // layout morph
+  const ex=Math.sin(Math.PI*cl((t-.14)/.62)); // explode amount
+  const fadeO=1-cl((u-.32)/.3), fadeN=cl((u-.42)/.3);
+  nodes.forEach(({el,o,n,e},i)=>{
+    const a=[ox+e[1][0]*so,oy+e[1][1]*so,e[1][2]*so,e[1][3]*so];
+    const b=[px+e[2][0]*sp,py+e[2][1]*sp,e[2][2]*sp,e[2][3]*sp];
+    const x=lerp(a[0],b[0],u),y=lerp(a[1],b[1],u),w=lerp(a[2],b[2],u),h=lerp(a[3],b[3],u);
+    const z=e[5]*ex*(mobile?1.1:1.7), rx=e[6]*ex*1.3, ry=e[7]*ex*1.3, k=(mobile?.55:1)*ex;
+    el.style.left=(x+SC[i][0]*k)+'px';el.style.top=(y+SC[i][1]*k)+'px';el.style.width=w+'px';el.style.height=h+'px';
+    el.style.transform=`translateZ(${z}px) rotateX(${rx}deg) rotateY(${ry}deg)`;
+    o.style.transform=`scale(${w/e[1][2]},${h/e[1][3]})`;n.style.transform=`scale(${w/e[2][2]},${h/e[2][3]})`;
+    o.style.opacity=fadeO;n.style.opacity=fadeN;
+  });
+  // camera: tilted old page settles flat, then the finished phone turns to camera with a slight 3/4
+  const a0=1-eo(cl(t/.18)), a1=ease(cl((t-.78)/.22));
+  const rx=8*a0+5*a1, ry=-16*a0-18*a1, s=1+.05*cl(t/.2)-.05*cl((t-.2)/.3)+(mobile?0:.04)*a1;
+  grp.style.transformOrigin='50% 50%';
+  grp.style.transform=`rotateX(${rx}deg) rotateY(${ry}deg) scale(${s})`;
+};
+setT(0);
+</script></body></html>
