@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ART &amp; CLINIC · Podología, fisioterapia y nutrición en Tavernes Blanques</title>
+<meta name="description" content="ART &amp; CLINIC: podología avanzada, fisioterapia, osteopatía, rehabilitación y nutrición en Tavernes Blanques. Carrer 1 de Maig, 24 · 46016.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f3f6fa">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;500;600&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:oklch(97.2% .006 250);--bg-2:oklch(99.6% .002 250);--ink:oklch(24% .05 262);--ink-2:oklch(46% .03 258);--ink-3:oklch(61% .025 255);
+  --line:oklch(90% .012 250);--blue:oklch(45% .16 262);--blue-2:oklch(38% .15 264);--ice:oklch(84% .07 235);--ice-l:oklch(94% .025 240);--wa:oklch(63% .15 150);
+  --night:oklch(23% .07 264);--night-2:oklch(29% .08 262);--night-line:oklch(37% .07 262);
+  --font-display:'Sora',system-ui,sans-serif;--font-body:'Onest',system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);--max:1200px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{-webkit-text-size-adjust:100%}
+body{font:17px/1.6 var(--font-body);color:var(--ink);background:var(--bg);-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:10px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.demo-bar{position:relative;z-index:50;background:var(--ink);color:var(--bg);font-size:13px;text-align:center;padding:7px 14px}
+h1,h2,h3{font-family:var(--font-display);font-weight:300;letter-spacing:-.045em;line-height:1;overflow-wrap:break-word;min-width:0}
+h2{font-size:clamp(40px,7.5vw,86px)}
+.k{font-size:14px;color:var(--ink-3);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;font-weight:600;font-size:16px;border:0;cursor:pointer;transition:transform .12s var(--ease),background-color .2s var(--ease),box-shadow .2s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:19px;height:19px}
+.b-blue{background:var(--blue);color:#fff;box-shadow:0 12px 30px -12px var(--blue)}
+.b-glass{background:oklch(100% 0 0/.62);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.b-ink{background:var(--ink);color:#fff}
+@media (hover:hover){.b-blue:hover{background:var(--blue-2)}.b-glass:hover{background:#fff}.b-ink:hover{background:var(--blue)}}
+header{position:fixed;left:0;right:0;top:44px;z-index:40;transition:top .3s var(--ease)}
+header.up{top:10px}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:10px;height:60px;margin:0 12px;padding:0 8px 0 16px;border-radius:999px;background:oklch(100% 0 0/.62);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.8),0 10px 30px -20px oklch(25% .05 260/.5);max-width:var(--max);transition:background-color .3s var(--ease),color .3s var(--ease)}
+@media (min-width:1224px){.hd{margin:0 auto}}
+header.dark .hd{background:oklch(29% .08 262/.62);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.08);color:var(--bg)}
+.brand{display:flex;align-items:center;gap:10px}
+.brand svg{width:28px;height:28px;color:var(--blue)}
+header.dark .brand svg{color:var(--ice)}
+.brand b{font:600 18px/1 var(--font-display);letter-spacing:-.03em;display:block}
+.brand small{display:block;font-size:12px;opacity:.6;margin-top:3px}
+.hd nav{display:none;gap:4px}
+.hd nav a{padding:8px 14px;border-radius:999px;font-size:15px;opacity:.75;transition:opacity .2s var(--ease),background-color .2s var(--ease)}
+@media (hover:hover){.hd nav a:hover{opacity:1;background:oklch(50% .03 255/.1)}}
+.hd .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media (min-width:980px){.hd nav{display:flex}}
+@media (max-width:420px){.hd .btn span{display:none}.hd .btn{padding:0 14px}}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:130px 0 40px;overflow:hidden;background:radial-gradient(70% 55% at 72% 32%,var(--bg-2),transparent 70%),linear-gradient(var(--ice-l),var(--bg))}
+#gl{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:oklch(100% 0 0/.7);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.9);font-size:14px;font-weight:600}
+.chip i{width:8px;height:8px;border-radius:2px;transform:rotate(45deg);background:var(--blue)}
+.hero h1{font-size:clamp(56px,13vw,150px);max-width:10ch}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln span{display:block;animation:up 1.2s var(--ease) both}
+.hero h1 .ln:nth-child(2) span{animation-delay:.1s}
+.hero h1 em{font-style:normal;font-weight:600;color:var(--blue)}
+@keyframes up{from{transform:translateY(110%)}}
+.hb{display:grid;gap:22px;margin-top:22px;align-items:end}
+.hb p{font-size:19px;color:var(--ink-2);max-width:34ch;line-height:1.5}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+@media (min-width:980px){.hb{grid-template-columns:minmax(0,1fr) auto}}
+section.pad{padding:90px 0}
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px;margin-bottom:30px}
+.sh p{font-size:18px;color:var(--ink-2);max-width:38ch}
+/* mapa del cuerpo */
+.bm{display:grid;gap:18px}
+@media (min-width:980px){.bm{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:50px;align-items:center}}
+.body{border-radius:32px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);padding:22px;position:relative}
+.body svg{width:100%;max-width:300px;margin:0 auto;height:auto}
+.body .sil{fill:var(--ice-l);stroke:var(--ice);stroke-width:2}
+.spot{cursor:pointer}
+.spot circle.r{fill:var(--blue);opacity:.14;transform-box:fill-box;transform-origin:center;animation:pulse 2.4s var(--ease) infinite}
+.spot circle.d{fill:#fff;stroke:var(--blue);stroke-width:3;transition:fill .2s var(--ease)}
+.spot.on circle.d{fill:var(--blue)}
+.spot:focus-visible{outline:none}.spot:focus-visible circle.d{stroke-width:5}
+@keyframes pulse{50%{transform:scale(1.5);opacity:.05}}
+.zones{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.zones button{min-height:46px;padding:0 18px;border-radius:999px;border:0;cursor:pointer;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);font-weight:600;transition:background-color .2s var(--ease),color .2s var(--ease),transform .12s var(--ease)}
+.zones button:active{transform:scale(.96)}
+.zones button[aria-pressed=true]{background:var(--ink);color:#fff;box-shadow:none}
+.res{border-radius:26px;background:var(--night);color:#fff;padding:24px;display:grid;gap:10px}
+.res .who{font:300 clamp(34px,4.4vw,48px)/1 var(--font-display);letter-spacing:-.04em}
+.res .who b{font-weight:600;color:var(--ice)}
+.res p{color:oklch(84% .03 250);max-width:42ch}
+.res .btn{justify-self:start;margin-top:6px}
+.note{font-size:13px;color:var(--ink-3);margin-top:12px}
+/* especialidades */
+.sp{display:grid;gap:0}
+.sp article{display:grid;gap:12px;padding:28px 0;border-top:1px solid var(--line)}
+@media (min-width:980px){.sp article{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:start}}
+.sp h3{font-size:clamp(40px,5.6vw,72px)}
+.sp h3 small{display:block;font:500 15px/1.4 var(--font-body);letter-spacing:0;color:var(--ink-3);margin-top:8px}
+.sp ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.sp li{padding:9px 15px;border-radius:999px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);font-weight:600;font-size:15px}
+/* fotos */
+.ph{display:grid;gap:12px}
+@media (min-width:980px){.ph{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}}
+.ph figure{border-radius:28px;overflow:hidden;position:relative}
+.ph img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.ph figcaption{position:absolute;left:12px;bottom:12px;padding:6px 12px;border-radius:999px;background:oklch(100% 0 0/.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-size:14px;font-weight:600}
+/* noche */
+.fuse{height:200px;background:linear-gradient(var(--bg),var(--night))}
+.night{background:var(--night);color:var(--bg);padding:20px 0 110px}
+.night h2{color:var(--bg)}
+.night .k{color:oklch(80% .06 235)}
+.sea{display:grid;gap:30px;align-items:end}
+@media (min-width:980px){.sea{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:60px}}
+.sea .lead{color:oklch(84% .03 250);font-size:19px;max-width:40ch;margin-top:18px}
+.stat{border-radius:28px;background:var(--night-2);padding:26px;display:grid;gap:8px}
+.stat big{font:300 clamp(80px,10vw,120px)/.9 var(--font-display);letter-spacing:-.06em;color:var(--ice)}
+.stat p{color:oklch(84% .03 250)}
+.stat a{font-weight:600;color:var(--ice);min-height:44px;display:flex;align-items:center}
+/* contacto */
+.addr{display:block;font:300 clamp(44px,9.5vw,120px)/.95 var(--font-display);letter-spacing:-.05em;margin:14px 0 30px;transition:color .3s var(--ease)}
+@media (hover:hover){.addr:hover{color:var(--blue)}}
+.cg{display:grid;gap:12px}
+@media (min-width:980px){.cg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cc{border-radius:24px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);padding:22px;display:flex;flex-direction:column;gap:14px}
+.cc b{font-size:18px}
+.gap{padding:10px 14px;border-radius:14px;background:var(--bg);box-shadow:inset 0 0 0 1px var(--line);font-size:15px;color:var(--ink-2)}
+form{display:grid;gap:10px}
+input,select{width:100%;font:16px var(--font-body);padding:14px 16px;border-radius:14px;border:0;box-shadow:inset 0 0 0 1px var(--line);background:var(--bg);color:var(--ink)}
+input:focus-visible,select:focus-visible{outline:none;box-shadow:inset 0 0 0 2px var(--blue)}
+.ok{display:none;color:var(--wa);font-weight:700}
+footer{padding:30px 0 120px;font-size:14px;color:var(--ink-3)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.dock{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:6px;padding:6px;border-radius:999px;background:oklch(24% .06 264/.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 20px 40px -16px oklch(10% .05 264/.6);transition:transform .4s var(--ease),opacity .3s var(--ease);opacity:0;transform:translate(-50%,140%)}
+.dock.show{opacity:1;transform:translateX(-50%)}
+.dock a{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;color:#fff;font-weight:600;font-size:15px;white-space:nowrap;transition:transform .12s var(--ease)}
+.dock a:active{transform:scale(.95)}
+.dock a:first-child{background:oklch(100% 0 0/.12)}.dock a:last-child{background:var(--blue)}
+.dock svg{width:18px;height:18px}
+@media (min-width:980px){.dock{display:none}footer{padding-bottom:30px}}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.dock{opacity:1;transform:translateX(-50%)}}
+</style>
+</head>
+<body>
+<div class="demo-bar">Propuesta de rediseño preparada por MejoraPaginas · Demo no oficial</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+ <symbol id="mark" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="10" y="2" width="8" height="8" rx="1.5" transform="rotate(45 14 6)"/><rect x="10" y="18" width="8" height="8" rx="1.5" transform="rotate(45 14 22)"/><rect x="2" y="10" width="8" height="8" rx="1.5" transform="rotate(45 6 14)"/><rect x="18" y="10" width="8" height="8" rx="1.5" transform="rotate(45 22 14)"/></symbol>
+</svg>
+
+<header id="hdr"><div class="hd">
+ <a class="brand" href="#inicio"><svg aria-hidden="true"><use href="#mark"/></svg><span><b>ART &amp; CLINIC</b><small>Podología · Fisioterapia · Nutrición</small></span></a>
+ <nav aria-label="Principal"><a href="#duele">¿Dónde te duele?</a><a href="#especialidades">Especialidades</a><a href="#clinica">La clínica</a><a href="#contacto">Contacto</a></nav>
+ <a class="btn b-blue" href="https://www.doctoralia.es/clinicas/art-clinic" target="_blank" rel="noopener"><svg><use href="#cal"/></svg><span>Pedir cita</span></a>
+</div></header>
+
+<main id="inicio">
+<section class="hero" aria-label="Portada">
+ <canvas id="gl" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <div class="chips"><span class="chip"><i></i>Podología</span><span class="chip"><i></i>Fisioterapia</span><span class="chip"><i></i>Nutrición</span></div>
+  <h1><span class="ln"><span>Del pie</span></span><span class="ln"><span><em>a la espalda.</em></span></span></h1>
+  <div class="hb">
+   <p>Podología avanzada, fisioterapia, osteopatía y nutrición en Tavernes Blanques.</p>
+   <div class="cta"><a class="btn b-blue" href="https://www.doctoralia.es/clinicas/art-clinic" target="_blank" rel="noopener"><svg><use href="#cal"/></svg>Pedir cita</a><a class="btn b-glass" href="#duele">¿Dónde te duele?</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="pad" id="duele" style="padding-top:30px"><div class="wrap bm">
+ <div class="body rv">
+  <svg viewBox="0 0 220 420" aria-label="Mapa del cuerpo: toca una zona" role="group">
+   <path class="sil" d="M110 20a24 24 0 1 1 0 48 24 24 0 0 1 0-48zM82 78h56c14 0 24 10 26 24l10 92c1 8-11 10-13 2l-13-74v100l6 170c0 10-16 11-17 1l-12-150h-10l-12 150c-1 10-17 9-17-1l6-170V122l-13 74c-2 8-14 6-13-2l10-92c2-14 12-24 26-24z"/>
+   <g class="spot" data-z="cuello" tabindex="0" role="button" aria-label="Cuello"><circle class="r" cx="110" cy="76" r="11"/><circle class="d" cx="110" cy="76" r="7"/></g>
+   <g class="spot" data-z="hombro" tabindex="0" role="button" aria-label="Hombro"><circle class="r" cx="150" cy="96" r="11"/><circle class="d" cx="150" cy="96" r="7"/></g>
+   <g class="spot" data-z="espalda" tabindex="0" role="button" aria-label="Espalda"><circle class="r" cx="110" cy="160" r="11"/><circle class="d" cx="110" cy="160" r="7"/></g>
+   <g class="spot" data-z="rodilla" tabindex="0" role="button" aria-label="Rodilla"><circle class="r" cx="88" cy="300" r="11"/><circle class="d" cx="88" cy="300" r="7"/></g>
+   <g class="spot on" data-z="pie" tabindex="0" role="button" aria-label="Pie"><circle class="r" cx="132" cy="398" r="11"/><circle class="d" cx="132" cy="398" r="7"/></g>
+  </svg>
+ </div>
+ <div class="rv">
+  <span class="k">Orientación rápida</span><h2>¿Dónde te duele?</h2>
+  <div class="zones" role="group" aria-label="Zona">
+   <button type="button" aria-pressed="false" data-z="cuello">Cuello</button><button type="button" aria-pressed="false" data-z="hombro">Hombro</button><button type="button" aria-pressed="false" data-z="espalda">Espalda</button><button type="button" aria-pressed="false" data-z="rodilla">Rodilla</button><button type="button" aria-pressed="true" data-z="pie">Pie y uñas</button><button type="button" aria-pressed="false" data-z="peso">Alimentación</button>
+  </div>
+  <div class="res" aria-live="polite"><p class="who" id="who"></p><p id="wtx"></p><a class="btn b-glass" href="https://www.doctoralia.es/clinicas/art-clinic" target="_blank" rel="noopener"><svg><use href="#cal"/></svg>Pedir cita</a></div>
+  <p class="note">Solo es una orientación. En la primera visita te valoramos y te decimos qué tratamiento necesitas.</p>
+ </div>
+</div></section>
+
+<section class="pad" id="especialidades" style="padding-top:20px"><div class="wrap">
+ <div class="sh"><h2>Especialidades.</h2><p>Tratamientos de patologías con un equipo de podología, fisioterapia y nutrición bajo el mismo techo.</p></div>
+ <div class="sp">
+  <article class="rv"><h3>Podología avanzada<small>Para adultos y para niños</small></h3><ul><li>Plantillas personalizadas</li><li>Cirugía del pie</li><li>Tratamiento de micosis</li><li>Podología infantil</li><li>Cirugía y estética de uña</li><li>Infiltraciones</li></ul></article>
+  <article class="rv"><h3>Fisioterapia<small>Osteopatía y rehabilitación</small></h3><ul><li>Fisioterapia</li><li>Osteopatía</li><li>Rehabilitación</li></ul></article>
+  <article class="rv"><h3>Nutrición<small>Tus hábitos, revisados</small></h3><ul><li>Consulta de nutrición</li><li>Revisión de hábitos</li></ul></article>
+ </div>
+</div></section>
+
+<section class="pad" id="clinica" style="padding-top:20px"><div class="wrap">
+ <div class="sh"><h2>La clínica.</h2><p>Un espacio luminoso y tranquilo en Tavernes Blanques.</p></div>
+ <div class="ph">
+  <figure class="rv"><img src="img/podologia.webp" alt="Gabinete de podología con sillón clínico azul y material de trabajo" width="1116" height="834" loading="lazy"><figcaption>Gabinete de podología</figcaption></figure>
+  <figure class="rv"><img src="img/espera.webp" alt="Sala de espera con dos sillas blancas y un cuadro de un muelle" width="1116" height="834" loading="lazy"><figcaption>Sala de espera</figcaption></figure>
+ </div>
+</div></section>
+
+<div class="fuse" aria-hidden="true"></div>
+<section class="night" id="pisada"><div class="wrap sea">
+ <div class="rv"><span class="k">Este otoño</span><h2>Revisa tu pisada.</h2><p class="lead">El otoño es buen momento para revisar cómo pisas y cómo comes. Ven a una primera visita de podología o de nutrición.</p><div class="cta" style="margin-top:24px"><a class="btn b-blue" href="https://www.doctoralia.es/clinicas/art-clinic" target="_blank" rel="noopener"><svg><use href="#cal"/></svg>Reservar primera visita</a></div></div>
+ <div class="stat rv"><big>89</big><p>opiniones de pacientes sobre los especialistas de la clínica en Doctoralia.</p><a href="https://www.doctoralia.es/clinicas/art-clinic" target="_blank" rel="noopener">Leerlas en Doctoralia</a></div>
+</div></section>
+
+<section class="pad" id="contacto"><div class="wrap">
+ <span class="k">Dónde estamos</span>
+ <a class="addr" href="https://maps.google.com/?q=ART+%26+CLINIC+Carrer+1+de+Maig+24+Tavernes+Blanques" target="_blank" rel="noopener">Carrer 1 de Maig, 24</a>
+ <div class="cg">
+  <div class="cc"><span class="k">Dirección</span><b>Carrer 1 de Maig, 24 · 46016 Tavernes Blanques (Valencia)</b><a class="btn b-glass" href="https://maps.google.com/?q=ART+%26+CLINIC+Carrer+1+de+Maig+24+Tavernes+Blanques" target="_blank" rel="noopener">Cómo llegar</a></div>
+  <div class="cc"><span class="k">Citas</span><a class="btn b-blue" href="https://www.doctoralia.es/clinicas/art-clinic" target="_blank" rel="noopener"><svg><use href="#cal"/></svg>Reservar online</a><a class="btn b-glass" data-call href="https://maps.google.com/?q=ART+%26+CLINIC+Carrer+1+de+Maig+24+Tavernes+Blanques" target="_blank" rel="noopener"><svg><use href="#tel"/></svg><span data-teltxt>Llamar a la clínica</span></a><p class="gap">Aquí irá vuestro horario.</p></div>
+  <div class="cc"><span class="k">Te llamamos</span><form id="f" novalidate><input placeholder="Tu nombre" aria-label="Nombre" autocomplete="name"><input type="tel" inputmode="tel" placeholder="Tu teléfono" aria-label="Teléfono" autocomplete="tel"><select aria-label="Especialidad"><option>Podología</option><option>Fisioterapia</option><option>Nutrición</option></select><button class="btn b-ink" type="submit">Enviar</button><p class="ok" id="ok" role="status">Mensaje enviado (demo)</p></form></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>ART &amp; CLINIC · Fisioterapia, Podología y Nutrición · Tavernes Blanques</span><span>Carrer 1 de Maig, 24 · 46016</span></div></footer>
+<nav class="dock" aria-label="Contacto rápido"><a data-call href="https://maps.google.com/?q=ART+%26+CLINIC+Carrer+1+de+Maig+24+Tavernes+Blanques" target="_blank" rel="noopener"><svg><use href="#tel"/></svg>Llamar</a><a href="https://www.doctoralia.es/clinicas/art-clinic" target="_blank" rel="noopener"><svg><use href="#cal"/></svg>Pedir cita</a></nav>
+
+<script>
+document.documentElement.classList.add('js');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=id=>document.getElementById(id);
+/* teléfono de la clínica: rellenar y los botones de llamar pasan a tel: */
+const TEL='';
+if(TEL){document.querySelectorAll('[data-call]').forEach(a=>{a.href='tel:+34'+TEL.replace(/\s/g,'');a.removeAttribute('target')});document.querySelectorAll('[data-teltxt]').forEach(s=>s.textContent=TEL)}
+/* mapa del cuerpo */
+const Z={cuello:['Fisioterapia','y osteopatía','Tensión, rigidez o dolor al girar la cabeza. Lo valoramos y te proponemos un tratamiento.'],
+ hombro:['Fisioterapia','y rehabilitación','Molestias al levantar el brazo o después de una lesión: tratamiento y ejercicios para recuperarlo.'],
+ espalda:['Fisioterapia','y osteopatía','Dolor lumbar, contracturas o sobrecargas del día a día.'],
+ rodilla:['Fisioterapia','y podología','A veces la rodilla se queja por cómo pisas: revisamos la pisada y tratamos la zona.'],
+ pie:['Podología','avanzada','Durezas, uñas, hongos, dolor al pisar o plantillas personalizadas. También para niños.'],
+ peso:['Nutrición','','Revisamos tus hábitos y te ayudamos a comer mejor, a tu ritmo.']};
+function pick(z){const d=Z[z];$('who').innerHTML='<b>'+d[0]+'</b> '+d[1];$('wtx').textContent=d[2];
+ document.querySelectorAll('.zones button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.z===z));document.querySelectorAll('.spot').forEach(s=>s.classList.toggle('on',s.dataset.z===z))}
+document.querySelectorAll('.zones button').forEach(b=>b.onclick=()=>pick(b.dataset.z));
+document.querySelectorAll('.spot').forEach(s=>{s.onclick=()=>pick(s.dataset.z);s.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(s.dataset.z)}}});
+pick('pie');
+/* cabecera y barra */
+const hdr=$('hdr'),dock=document.querySelector('.dock'),night=$('pisada');
+function onS(){hdr.classList.toggle('up',scrollY>30);dock.classList.toggle('show',scrollY>innerHeight*.55);const r=night.getBoundingClientRect();hdr.classList.toggle('dark',r.top<60&&r.bottom>60)}
+addEventListener('scroll',onS,{passive:true});onS();
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+$('f').onsubmit=e=>{e.preventDefault();$('ok').style.display='block'};
+/* portada 3D: cuatro piezas de cristal en rombo, como el símbolo de la clínica, que se mueven como una articulación; dibujadas en vivo con WebGL */
+(function(){const cv=$('gl'),gl=cv.getContext('webgl',{antialias:false,alpha:true,premultipliedAlpha:false});
+ if(!gl){cv.remove();return}
+ const VS='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+ const FS=`precision highp float;uniform vec2 R;uniform float T;uniform vec2 M;uniform float W;
+ mat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
+ float rbox(vec3 p,vec3 b,float r){vec3 q=abs(p)-b+r;return length(max(q,0.))+min(max(q.x,max(q.y,q.z)),0.)-r;}
+ vec2 map(vec3 p){p.xz*=rot(.4*sin(T*.3)+M.x*.9);p.yz*=rot(.25+M.y*.4);
+  float br=.15*sin(T*.9);vec2 r=vec2(1e3,0.);
+  for(int i=0;i<4;i++){float a=float(i)*1.5708;vec2 o=vec2(cos(a),sin(a))*(1.05+br*.5);
+   vec3 q=p-vec3(o,0.);q.xy*=rot(.7854+sin(T*.7+float(i))*.25);q.xz*=rot(T*.4+float(i));
+   float d=rbox(q,vec3(.42,.42,.42),.12);if(d<r.x)r=vec2(d,float(i));}
+  return r;}
+ vec3 nor(vec3 p){vec2 e=vec2(.0015,0.);return normalize(vec3(map(p+e.xyy).x-map(p-e.xyy).x,map(p+e.yxy).x-map(p-e.yxy).x,map(p+e.yyx).x-map(p-e.yyx).x));}
+ void main(){vec2 uv=(gl_FragCoord.xy-.5*R)/min(R.x,R.y);uv.x-=W*.33;uv.y-=(1.-W)*.48+W*.06;
+  vec3 ro=vec3(0.,0.,7.+(1.-W)*1.6+W*3.5),rd=normalize(vec3(uv,-1.8));float t=0.;vec2 h;bool hit=false;
+  for(int i=0;i<90;i++){h=map(ro+rd*t);if(h.x<.001){hit=true;break;}t+=h.x;if(t>16.)break;}
+  if(!hit){gl_FragColor=vec4(0.);return;}
+  vec3 p=ro+rd*t,n=nor(p),L=normalize(vec3(-.5,.7,.6));
+  float d=max(dot(n,L),0.),fr=pow(1.-max(dot(n,-rd),0.),2.5),sp=pow(max(dot(reflect(-L,n),-rd),0.),40.);
+  vec3 base=mod(h.y,2.)<.5?vec3(.13,.22,.62):vec3(.45,.68,.9);
+  vec3 col=base*(.35+.7*d)+vec3(.8,.9,1.)*fr*.6+vec3(1.)*sp*.8;
+  col=mix(col,vec3(.95,.97,1.),.08);
+  gl_FragColor=vec4(col,1.);}`;
+ function mk(t,s){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o}
+ const pr=gl.createProgram();gl.attachShader(pr,mk(gl.VERTEX_SHADER,VS));gl.attachShader(pr,mk(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);
+ if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){cv.remove();return}
+ gl.useProgram(pr);const bf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+ const lp=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);
+ const U=x=>gl.getUniformLocation(pr,x),uR=U('R'),uT=U('T'),uM=U('M'),uW=U('W');
+ let mx=0,my=0,tx=0,ty=0,vis=true,run=false;const t0=performance.now();
+ function size(){const dpr=Math.min(devicePixelRatio||1,innerWidth<700?1.5:1.25);cv.width=cv.clientWidth*dpr;cv.height=cv.clientHeight*dpr;gl.viewport(0,0,cv.width,cv.height)}
+ size();addEventListener('resize',()=>{size();if(RM)draw(2)});
+ addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5},{passive:true});
+ function draw(t){mx+=(tx-mx)*.05;my+=(ty-my)*.05;gl.uniform2f(uR,cv.width,cv.height);gl.uniform1f(uT,t);gl.uniform2f(uM,mx,my);gl.uniform1f(uW,innerWidth>=980?1:0);gl.drawArrays(gl.TRIANGLES,0,3)}
+ function f(x){if(!vis){run=false;return}draw((x-t0)/1000);requestAnimationFrame(f)}
+ new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis&&!RM&&!run){run=true;requestAnimationFrame(f)}}).observe(cv);
+ if(RM)draw(2)})();
+</script>
+</body>
+</html>
