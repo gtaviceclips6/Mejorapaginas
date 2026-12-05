@@ -1,6 +1,6 @@
 ---
 name: combo-mejorapaginas
-description: "El combo de diseño de MejoraPaginas: la única puerta de entrada para diseñar, rehacer, animar, revisar o pulir cualquier página del proyecto (demos de negocios, páginas de mejorapaginas.com, webs de clientes y webs premium con scroll). Reparte cada fase a la skill que mejor la hace (hallmark, Emil, impeccable, scroll-craft y los datos por sector de ui-ux-pro-max) sin que se pisen."
+description: "El combo de diseño de MejoraPaginas: la única puerta de entrada para diseñar, rehacer, animar, revisar o pulir cualquier página del proyecto (demos de negocios, páginas de mejorapaginas.com, webs de clientes y webs premium con scroll). Reparte cada fase a la skill que mejor la hace (hallmark, Emil, impeccable, scroll-craft, scroll-world y los datos por sector de ui-ux-pro-max) sin que se pisen."
 ---
 
 # Combo MejoraPaginas
@@ -14,7 +14,7 @@ Una sola forma de trabajar el diseño en este proyecto. Cada fase tiene **una** 
 | **Demo** | la web de muestra de un negocio para enviarle | skill de la cuenta `demo-mejorapaginas` (o el prompt de la tarea «preparar demos»): un archivo, sin imágenes externas, ilustraciones SVG animadas, franja «Demo no oficial», sin datos inventados |
 | **Página del sitio** | mejorapaginas.com/red/, /planes/, /nueva/ | identidad de mejorapaginas.com (`CLAUDE.md`): Inter, azul #2445d4; salvo que Nacho pida algo nuevo |
 | **Web de cliente** | la web definitiva que se cobra (360 €) | los datos y el material reales del cliente; su logo y sus colores mandan |
-| **Web premium** | una web que se anima al bajar, para vender como extra | solo si Nacho lo pide: entonces la fase 3 la hace scroll-craft |
+| **Web premium** | una web que se anima al bajar o un «mundo 3D» por el que se vuela, para vender como extra | solo si Nacho lo pide: la fase 3 la hace scroll-craft o scroll-world |
 
 Si dudas entre dos tipos, pregunta una vez. Orden cuando algo choca: lo que diga Nacho → reglas del tipo → este combo → lo que diga cualquier skill.
 
@@ -34,7 +34,10 @@ Pásalo todo a tokens en `:root` (colores en OKLCH, `--font-display`, `--font-bo
 
 - **Página del sitio o web de cliente:** sigue `$S/hallmark/SKILL.md` pasos 2 a 6 (forma de la página, tema, «picks», portada primero). Usa `node $S/hallmark/scripts/theme.mjs draw ...` para que cada página tenga una estructura distinta, y apunta cada página en `.hallmark/log.json`.
 - **Demo:** las secciones las fija la regla de demos (cabecera, portada, servicios, por qué elegirnos, contacto, pie). De hallmark solo tomas **cómo** se compone cada una: elige una forma de portada y de servicios de `$S/hallmark/references/layout.md` § 5 y § 6 distinta de las últimas demos (mira `.hallmark/log.json` si existe), para que un taller y una clínica no parezcan la misma plantilla.
-- **Web premium:** `$S/scroll-craft/SKILL.md` hace esta fase y la de animación. Sin kie.ai (fotos y vídeos de pago) salvo permiso de Nacho.
+- **Web premium:** hay dos, y solo si Nacho lo pide:
+  - **Con scroll y capas** (fotos del cliente que se mueven al bajar): `$S/scroll-craft/SKILL.md` hace esta fase y la de animación.
+  - **Mundo 3D** (al bajar, una cámara vuela por un mundo en miniatura del negocio, sin cortes): `$S/scroll-world/SKILL.md`. Necesita generar vídeos con IA de pago (Higgsfield o Monid), así que antes de generar nada di a Nacho cuántos clips harán falta y cuánto costarán, y espera su sí.
+  - En ninguna de las dos se genera nada de pago (kie.ai, Higgsfield, Monid) sin permiso de Nacho. Las fases 1, 4, 6, 7 y 9 del combo siguen valiendo.
 
 ## 4. Suelo de calidad (no negociable)
 

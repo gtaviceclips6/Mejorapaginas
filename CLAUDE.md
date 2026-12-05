@@ -22,9 +22,12 @@ Todo el diseño del proyecto (demos, páginas del sitio, webs de clientes, webs 
 | Móvil | mobile-native (Emil) |
 | Comprobar | sloplint de hallmark + Playwright + break-ui + fix-layout-shift |
 | Pulido final | impeccable |
-| Web premium con scroll | scroll-craft, solo si Nacho lo pide (sin kie.ai sin su permiso) |
+| Web premium con scroll y capas | scroll-craft, solo si Nacho lo pide |
+| Web premium «mundo 3D» (vuelo de cámara al bajar) | scroll-world, solo si Nacho lo pide |
 
-Las demás skills de diseño están en modo «a petición»: no saltan solas. Nacho puede llamarlas por su nombre (`/hallmark`, `/impeccable polish`, `/scroll-craft`…) y entonces mandan para esa tarea.
+Nada que cueste dinero (kie.ai, Higgsfield, Monid) se usa sin decir antes a Nacho cuánto cuesta y esperar su sí.
+
+Las demás skills de diseño están en modo «a petición»: no saltan solas. Nacho puede llamarlas por su nombre (`/hallmark`, `/impeccable polish`, `/scroll-craft`, `/scroll-world`…) y entonces mandan para esa tarea.
 
 ## Al publicar
 
