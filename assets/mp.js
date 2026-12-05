@@ -6,7 +6,7 @@
   if (bar && !d.body.classList.contains('scan')) {
     var bt = 0;
     var tone = function () { bt = 0; bar.style.pointerEvents = 'none'; var el = d.elementFromPoint(12, bar.offsetHeight + 6); bar.style.pointerEvents = '';
-      bar.classList.toggle('dark', !!(el && el.closest && el.closest('.night, .h3, .t-dark, .lab-hero'))); };
+      bar.classList.toggle('dark', !!(el && el.closest && el.closest('.night, .t-dark, .lab-hero'))); };
     addEventListener('scroll', function () { if (!bt) bt = requestAnimationFrame(tone); }, { passive: true });
     addEventListener('load', tone); tone();
   }

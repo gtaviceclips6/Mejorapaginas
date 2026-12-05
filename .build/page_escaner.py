@@ -256,7 +256,7 @@ def build(wr, head, header, footer, WA, bot_cards):
   var KEY = 'AIzaSyDA4jgUn4WwfmbdszsNSvMPacfJS0zxKmk'; /* clave de Google PageSpeed opcional (restringida a mejorapaginas.com); sin ella también funciona */
   var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var lab = $('#lab'), rep = $('#rep'), log = $('#log'), scr = $('#dev-scr'), slices = $('#slices');
-  var WA = '34634045679', busy = false, timers = [], lastErr = '';
+  var api = '', WA = '34634045679', busy = false, timers = [], lastErr = '';
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function later(fn, ms) { var t = setTimeout(fn, still ? Math.min(ms, 60) : ms); timers.push(t); return t; }
   function track(ev, p) { try { if (window.posthog) posthog.capture(ev, p); } catch (x) {} if (window.gtag) gtag('event', ev, p); }
@@ -351,7 +351,7 @@ def build(wr, head, header, footer, WA, bot_cards):
       show(url, data);
     };
     if (!url) { later(function () { finish(null); }, 6000); return; }
-    var api = 'https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=' + encodeURIComponent(url) + '&strategy=mobile&locale=es&category=performance&category=seo&category=accessibility&category=best-practices' + (KEY ? '&key=' + KEY : '');
+    api = 'https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=' + encodeURIComponent(url) + '&strategy=mobile&locale=es&category=performance&category=seo&category=accessibility&category=best-practices' + (KEY ? '&key=' + KEY : '');
     var ctl = window.AbortController ? new AbortController() : null;
     var to = setTimeout(function () { if (ctl) ctl.abort(); }, 100000);
     var t0 = Date.now(), tries = 0;
@@ -362,6 +362,7 @@ def build(wr, head, header, footer, WA, bot_cards):
         .then(function (o) {
           if (o.j && o.j.lighthouseResult) return end(o.j.lighthouseResult);
           var why = (o.j && o.j.error && (o.j.error.status || o.j.error.code)) || o.s;
+          if (KEY && (o.s === 403 || o.s === 400)) { KEY = ''; api = api.replace(/&key=[^&]*/, ''); return later(go, 300); }
           if (tries < 2 && (o.s === 429 || o.s >= 500)) return later(go, 2500);
           end(null, String(why));
         })
