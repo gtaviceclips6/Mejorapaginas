@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Asesoría Cristina Peris · Asesoría laboral, fiscal y contable en Valencia</title>
+<meta name="description" content="Asesoría laboral, fiscal y contable en Valencia para pymes, autónomos y particulares. 18 años de experiencia. Llámanos al 692 141 791.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0f1b33">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:oklch(22% .045 262);--ink-2:oklch(45% .03 262);--paper:oklch(97.6% .008 85);--card:oklch(99.5% .003 85);
+  --line:oklch(90% .012 262);--blue:oklch(50% .14 245);--blue-l:oklch(93% .035 245);--sun:oklch(80% .13 80);--ok:oklch(62% .14 155);--wa:oklch(63% .15 150);
+  --font-display:'Lexend',system-ui,sans-serif;--font-body:'Source Sans 3',system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);--r:20px;--max:1180px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:17px/1.6 var(--font-body);color:var(--ink);background:var(--paper);-webkit-tap-highlight-color:transparent}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:8px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.demo-bar{background:var(--ink);color:var(--paper);font-size:13px;text-align:center;padding:7px 14px}
+h1,h2,h3{font-family:var(--font-display);font-weight:600;line-height:1.08;letter-spacing:-.025em;overflow-wrap:break-word;min-width:0}
+h1{font-size:clamp(42px,10vw,84px)}
+h2{font-size:clamp(32px,6vw,52px)}
+h3{font-size:21px;letter-spacing:-.01em}
+.muted{color:var(--ink-2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:14px;font:600 16px var(--font-body);text-decoration:none;border:0;cursor:pointer;transition:transform .12s var(--ease),background-color .2s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:19px;height:19px}
+.b-ink{background:var(--ink);color:var(--paper)}
+.b-wa{background:var(--wa);color:#fff}
+.b-line{background:var(--card);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+@media (hover:hover){.b-ink:hover{background:var(--blue)}.b-line:hover{box-shadow:inset 0 0 0 1px var(--ink)}}
+/* header */
+header{position:sticky;top:0;z-index:20;background:color-mix(in oklch,var(--paper) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:68px;gap:12px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none}
+.mono{width:42px;height:42px;border-radius:12px;background:var(--ink);color:var(--paper);display:grid;place-items:center;font:600 16px var(--font-display);letter-spacing:-.04em}
+.brand b{font:600 17px/1.1 var(--font-display);letter-spacing:-.02em}
+.brand small{display:block;font-size:13px;color:var(--ink-2)}
+.hd nav{display:none;gap:28px;font-size:16px}
+.hd nav a{text-decoration:none;color:var(--ink-2)}
+@media (hover:hover){.hd nav a:hover{color:var(--ink)}}
+.call{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:12px;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:600;font-size:15px}
+.call svg{width:17px;height:17px}
+@media (min-width:960px){.hd nav{display:flex}}
+@media (max-width:420px){.call span{display:none}.call{padding:0 13px}}
+/* hero */
+.hero{padding:38px 0 64px}
+.hg{display:grid;gap:36px;align-items:center}
+@media (min-width:960px){.hero{padding:72px 0 96px}.hg{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px}}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:600;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 10px;margin-bottom:22px}
+.status i{width:9px;height:9px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px color-mix(in oklch,var(--ok) 22%,transparent)}
+.status.closed i{background:var(--ink-2);box-shadow:none}
+.hero p.lead{font-size:19px;color:var(--ink-2);margin:20px 0 28px;max-width:32ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta .btn{flex:1 1 160px}
+@media (min-width:960px){.cta .btn{flex:0 0 auto}}
+.stage{position:relative;border-radius:28px;background:var(--ink);aspect-ratio:1/0.92;overflow:hidden}
+.stage svg{width:100%;height:100%}
+.chip-f{position:absolute;background:var(--card);border-radius:14px;padding:10px 14px;font-size:14px;font-weight:600;display:flex;gap:10px;align-items:center;box-shadow:0 16px 30px -18px oklch(10% .05 262/.7)}
+.chip-f small{display:block;font-weight:400;color:var(--ink-2);font-size:13px}
+.chip-f .dot{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:var(--blue-l);color:var(--blue)}
+.chip-f .dot svg{width:16px;height:16px}
+.cf1{left:14px;bottom:16px}.cf2{right:14px;top:16px}
+/* paper anim */
+.pp{animation:pp 6s var(--ease) infinite}
+.st{animation:st 6s var(--ease) infinite;transform-box:fill-box;transform-origin:50% 100%}
+.mk{animation:mk 6s ease infinite;opacity:0}
+.stk{animation:stk 6s var(--ease) infinite}
+@keyframes pp{0%{transform:translate(0,40px);opacity:0}12%{transform:none;opacity:1}78%{transform:none;opacity:1}92%,100%{transform:translate(120px,0);opacity:0}}
+@keyframes st{0%,22%{transform:translateY(-70px)}32%{transform:translateY(0)}40%{transform:translateY(-6px)}50%,100%{transform:translateY(-70px)}}
+@keyframes mk{0%,31%{opacity:0;transform:scale(1.15)}36%,84%{opacity:1;transform:none}94%,100%{opacity:0}}
+@keyframes stk{0%,85%{transform:none}95%,100%{transform:translateY(-8px)}}
+.mk{transform-box:fill-box;transform-origin:center}
+/* figures strip */
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.facts div{background:var(--card);padding:18px 18px}
+.facts b{display:block;font:600 24px/1.1 var(--font-display);letter-spacing:-.02em}
+.facts span{font-size:15px;color:var(--ink-2)}
+@media (min-width:960px){.facts{grid-template-columns:repeat(4,minmax(0,1fr))}.facts div{padding:24px}}
+section{padding:76px 0}
+.sh{display:grid;gap:12px;margin-bottom:34px;max-width:640px}
+.sh p{font-size:18px;color:var(--ink-2)}
+/* perfil */
+.who{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.who button{min-height:48px;padding:0 20px;border-radius:14px;border:1px solid var(--line);background:var(--card);font:600 16px var(--font-body);color:var(--ink);cursor:pointer;transition:background-color .2s var(--ease),color .2s var(--ease),transform .12s var(--ease)}
+.who button:active{transform:scale(.97)}
+.who button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.plan{display:grid;gap:20px}
+@media (min-width:960px){.plan{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px}}
+.plist{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:8px}
+.plist li{list-style:none;display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px;border-radius:14px;animation:in .4s var(--ease) both}
+.plist li+li{border-top:1px solid var(--line);border-radius:0}
+.plist .ic{width:44px;height:44px;border-radius:12px;background:var(--blue-l);color:var(--blue);display:grid;place-items:center;font:600 13px var(--font-display)}
+.plist strong{display:block;font-weight:600}
+.plist small{color:var(--ink-2);font-size:15px}
+.plist em{font-style:normal;font-size:13px;font-weight:600;color:var(--ink-2);background:var(--paper);border-radius:999px;padding:4px 10px;white-space:nowrap}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.pside{background:var(--ink);color:var(--paper);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;gap:14px;justify-content:space-between}
+.pside h3{color:var(--paper);font-size:26px}
+.pside p{color:oklch(85% .02 262)}
+/* servicios */
+.tabs{display:flex;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:5px;width:fit-content;max-width:100%;margin-bottom:22px}
+.tabs button{border:0;background:none;min-height:46px;padding:0 20px;border-radius:12px;font:600 16px var(--font-body);color:var(--ink-2);cursor:pointer;transition:background-color .2s var(--ease),color .2s var(--ease)}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--paper)}
+.svc{display:grid;gap:20px}
+@media (min-width:960px){.svc{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:32px;align-items:start}}
+.sart{background:var(--blue-l);border-radius:var(--r);aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden}
+.sart svg{width:78%}
+.acc details{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:10px}
+.acc summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 18px;font-weight:600;min-height:56px}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary span{width:28px;height:28px;border-radius:50%;background:var(--paper);display:grid;place-items:center;flex:none;transition:transform .25s var(--ease)}
+.acc details[open] summary span{transform:rotate(45deg)}
+.acc ul{padding:0 18px 16px 36px;color:var(--ink-2)}
+.acc li{margin:4px 0}
+[hidden]{display:none!important}
+/* por que */
+.why{display:grid;gap:14px}
+@media (min-width:760px){.why{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1080px){.why{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.why article{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.why svg{width:40px;height:40px;color:var(--blue);margin-bottom:16px}
+.why p{color:var(--ink-2);font-size:16px;margin-top:6px}
+.band{background:var(--ink);color:var(--paper)}
+.band h2,.band h3{color:var(--paper)}
+.band .sh p{color:oklch(82% .02 262)}
+.rep{display:grid;gap:14px}
+@media (min-width:960px){.rep{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.rep div{border:1px solid oklch(35% .04 262);border-radius:var(--r);padding:24px}
+.rep p{color:oklch(82% .02 262);margin-top:6px;font-size:16px}
+/* contacto */
+.ct{display:grid;gap:24px}
+@media (min-width:960px){.ct{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}}
+.row{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;text-decoration:none;margin-bottom:10px}
+.row .ic{width:44px;height:44px;border-radius:12px;background:var(--blue-l);color:var(--blue);display:grid;place-items:center;flex:none}
+.row .ic svg{width:20px;height:20px}
+.row small{display:block;font-size:14px;color:var(--ink-2)}
+.row span{font-weight:600;overflow-wrap:anywhere}
+.hours{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.hours div{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed var(--line)}
+.hours div:last-child{border:0}
+.hours .today{font-weight:600}
+form{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;display:grid;gap:12px}
+label{font-size:15px;font-weight:600}
+input,textarea,select{width:100%;font:16px var(--font-body);padding:13px 14px;border-radius:12px;border:1px solid var(--line);background:var(--paper);color:var(--ink)}
+textarea{min-height:100px;resize:vertical}
+.ok{display:none;color:var(--ok);font-weight:600}
+footer{border-top:1px solid var(--line);padding:30px 0 110px;font-size:15px;color:var(--ink-2)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
+.bar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;border-radius:18px;background:color-mix(in oklch,var(--card) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 18px 40px -16px oklch(15% .05 262/.45);border:1px solid var(--line)}
+.bar .btn{min-height:48px}
+@media (min-width:960px){.bar{display:none}footer{padding-bottom:30px}}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.mk{opacity:1}.js .rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="demo-bar">Propuesta de rediseño preparada por MejoraPaginas · Demo no oficial</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></symbol>
+ <symbol id="mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+ <symbol id="chk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+</svg>
+
+<header><div class="wrap hd">
+ <a class="brand" href="#inicio"><span class="mono" aria-hidden="true">CP</span><span><b>Asesoría Cristina Peris</b><small>Valencia</small></span></a>
+ <nav aria-label="Principal"><a href="#para-ti">Para ti</a><a href="#servicios">Servicios</a><a href="#por-que">Por qué nosotros</a><a href="#contacto">Contacto</a></nav>
+ <a class="call" href="tel:+34692141791"><svg><use href="#tel"/></svg><span>692 141 791</span></a>
+</div></header>
+
+<main id="inicio">
+<section class="hero"><div class="wrap hg">
+ <div>
+  <p class="status" id="status"><i></i><span>Horario de oficina</span></p>
+  <h1>Mucho más que una asesoría.</h1>
+  <p class="lead">Laboral, fiscal y contable para pymes, autónomos y particulares en Valencia.</p>
+  <div class="cta">
+   <a class="btn b-ink" href="tel:+34692141791"><svg><use href="#tel"/></svg>Llamar ahora</a>
+   <a class="btn b-wa" href="https://wa.me/34692141791?text=Hola%20Cristina%2C%20quer%C3%ADa%20informaci%C3%B3n%20sobre%20la%20asesor%C3%ADa" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a>
+  </div>
+ </div>
+ <div class="stage" role="img" aria-label="Ilustración: un modelo de impuestos se sella como presentado">
+  <svg viewBox="0 0 500 460" aria-hidden="true">
+   <defs>
+    <linearGradient id="gp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef1f7"/></linearGradient>
+    <linearGradient id="gs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f6fc0"/><stop offset="1" stop-color="#1d4f95"/></linearGradient>
+    <radialGradient id="gl" cx=".5" cy=".4" r=".6"><stop offset="0" stop-color="#3b6bb0" stop-opacity=".45"/><stop offset="1" stop-color="#3b6bb0" stop-opacity="0"/></radialGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".35"/></filter>
+   </defs>
+   <rect width="500" height="460" fill="url(#gl)"/>
+   <g opacity=".14" stroke="#9fb6dc"><path d="M0 115h500M0 230h500M0 345h500M125 0v460M250 0v460M375 0v460"/></g>
+   <g class="stk"><rect x="118" y="128" width="236" height="290" rx="14" fill="#cfd8e8" transform="rotate(-6 236 273)"/><rect x="128" y="122" width="236" height="290" rx="14" fill="#e4e9f3" transform="rotate(-3 246 267)"/></g>
+   <g class="pp" filter="url(#sh)">
+    <rect x="132" y="112" width="236" height="300" rx="14" fill="url(#gp)"/>
+    <rect x="156" y="138" width="70" height="24" rx="6" fill="#dbe6f7"/><text x="191" y="155" text-anchor="middle" font-family="Lexend,sans-serif" font-size="13" font-weight="600" fill="#1d4f95">303</text>
+    <rect x="236" y="144" width="108" height="10" rx="5" fill="#e3e8f1"/>
+    <g fill="#e3e8f1"><rect x="156" y="186" width="188" height="9" rx="4.5"/><rect x="156" y="206" width="160" height="9" rx="4.5"/><rect x="156" y="226" width="176" height="9" rx="4.5"/></g>
+    <g stroke="#e3e8f1" stroke-width="2"><path d="M156 262h188M156 290h188M156 318h188"/></g>
+    <g fill="#c8d3e6"><rect x="156" y="270" width="80" height="9" rx="4.5"/><rect x="290" y="270" width="54" height="9" rx="4.5"/><rect x="156" y="298" width="96" height="9" rx="4.5"/><rect x="300" y="298" width="44" height="9" rx="4.5"/></g>
+    <rect x="156" y="342" width="94" height="40" rx="10" fill="#f4f6fa"/><path d="M168 368c10-14 18 6 28-6s12 4 20-2" stroke="#7f93b8" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <g class="mk"><g transform="rotate(-8 300 352)"><rect x="252" y="328" width="98" height="46" rx="8" fill="none" stroke="#1f9d63" stroke-width="3"/><text x="301" y="350" text-anchor="middle" font-family="Lexend,sans-serif" font-size="11" font-weight="600" fill="#1f9d63">PRESENTADO</text><path d="M286 359l7 6 13-12" stroke="#1f9d63" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+   </g>
+   <g class="st">
+    <rect x="268" y="232" width="66" height="70" rx="12" fill="url(#gs)"/>
+    <rect x="287" y="196" width="28" height="40" rx="8" fill="#16396d"/>
+    <ellipse cx="301" cy="190" rx="26" ry="14" fill="#2a5fa6"/><ellipse cx="301" cy="186" rx="20" ry="8" fill="#4a82cc" opacity=".7"/>
+    <rect x="262" y="298" width="78" height="12" rx="5" fill="#0f2b55"/>
+   </g>
+  </svg>
+  <div class="chip-f cf2"><span class="dot"><svg><use href="#chk"/></svg></span><span>Modelo 303<small>Al día, sin sustos</small></span></div>
+  <div class="chip-f cf1"><span class="dot"><svg><use href="#chk"/></svg></span><span>Nóminas del mes<small>Hechas por convenio</small></span></div>
+ </div>
+</div>
+<div class="wrap" style="margin-top:40px"><div class="facts rv">
+ <div><b>18 años</b><span>con pymes de Valencia</span></div>
+ <div><b>3 áreas</b><span>laboral, fiscal y contable</span></div>
+ <div><b>Pymes y autónomos</b><span>y también particulares</span></div>
+ <div><b>Valencia</b><span>C/ Prudencio Alcón y Mateu</span></div>
+</div></div>
+</section>
+
+<section id="para-ti" style="padding-top:20px"><div class="wrap">
+ <div class="sh"><h2>¿Qué necesitas tú?</h2><p>Elige tu caso y mira de qué nos encargamos.</p></div>
+ <div class="who" id="who"><button type="button" aria-pressed="true" data-k="auto">Soy autónomo</button><button type="button" aria-pressed="false" data-k="pyme">Tengo una pyme</button><button type="button" aria-pressed="false" data-k="part">Soy particular</button></div>
+ <div class="plan">
+  <ul class="plist" id="plist" aria-live="polite"></ul>
+  <aside class="pside"><div><h3 id="pt">Tú a lo tuyo.</h3><p id="pp" style="margin-top:10px">Nosotros llevamos los papeles, los plazos y las dudas con Hacienda.</p></div><a class="btn b-wa" href="https://wa.me/34692141791" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Cuéntanos tu caso</a></aside>
+ </div>
+</div></section>
+
+<section id="servicios" style="background:var(--card);border-block:1px solid var(--line)"><div class="wrap">
+ <div class="sh"><h2>Todo lo que hacemos.</h2><p>Tres áreas, una sola asesoría de confianza.</p></div>
+ <div class="tabs" role="tablist" aria-label="Áreas"><button role="tab" aria-selected="true" data-t="lab">Laboral</button><button role="tab" aria-selected="false" data-t="fis">Fiscal</button><button role="tab" aria-selected="false" data-t="con">Contable</button></div>
+ <div class="svc">
+  <div class="sart" aria-hidden="true"><svg id="art" viewBox="0 0 320 240"></svg></div>
+  <div>
+   <div class="acc" data-p="lab">
+    <details open><summary>Nóminas y Seguridad Social<span>+</span></summary><ul><li>Nóminas mensuales según vuestro convenio</li><li>Seguros sociales mensuales (TC1 y TC2)</li><li>Bajas, accidentes de trabajo y cobro directo de prestaciones</li><li>Certificados de empresa y calendario laboral</li></ul></details>
+    <details><summary>Contratos y personal<span>+</span></summary><ul><li>Altas, contratos y su comunicación</li><li>Asesoramiento en contratos, despidos y conflictos</li><li>Recursos humanos: selección, desempeño y desarrollo</li></ul></details>
+    <details><summary>Representación<span>+</span></summary><ul><li>Inspecciones de Trabajo</li><li>Conciliaciones, arbitrajes y Juzgados de lo Social</li><li>Conflictos colectivos y ERE</li></ul></details>
+    <details><summary>Retenciones y renta<span>+</span></summary><ul><li>Modelo 111 trimestral y 190 anual</li><li>Declaración de la renta de particulares</li></ul></details>
+   </div>
+   <div class="acc" data-p="fis" hidden>
+    <details open><summary>IVA<span>+</span></summary><ul><li>Modelo 303 trimestral y 390 anual</li></ul></details>
+    <details><summary>Alquileres y operaciones<span>+</span></summary><ul><li>Retenciones de alquiler: modelos 115 y 180</li><li>Operaciones con terceros: modelo 347</li></ul></details>
+    <details><summary>Impuesto de Sociedades<span>+</span></summary><ul><li>Pagos fraccionados (modelo 202)</li><li>Declaración anual (modelo 200)</li></ul></details>
+    <details><summary>Hacienda<span>+</span></summary><ul><li>Presentación de documentos en la Agencia Tributaria</li><li>Respuesta a sus requerimientos</li><li>Consultas e informes fiscales</li></ul></details>
+   </div>
+   <div class="acc" data-p="con" hidden>
+    <details open><summary>Contabilidad<span>+</span></summary><ul><li>Llevamos la contabilidad con la documentación que nos dais</li><li>Revisión y conciliación de cuentas</li></ul></details>
+    <details><summary>Informes<span>+</span></summary><ul><li>Balances de sumas y saldos, pérdidas y ganancias y situación</li><li>Extractos contables cuando los necesitéis</li></ul></details>
+    <details><summary>Libros y cuentas anuales<span>+</span></summary><ul><li>Libros contables: confección, encuadernación y sellado</li><li>Cuentas anuales: elaboración y depósito</li></ul></details>
+    <details><summary>Altas y otros organismos<span>+</span></summary><ul><li>Alta censal y fiscal</li><li>Gestiones con la Generalitat y el ayuntamiento</li></ul></details>
+   </div>
+  </div>
+ </div>
+</div></section>
+
+<section id="por-que"><div class="wrap">
+ <div class="sh"><h2>Por qué con Cristina.</h2><p>Lo que nos pedís y lo que os damos cada mes.</p></div>
+ <div class="why">
+  <article class="rv"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="10" width="28" height="22" rx="4"/><path d="M15 10V7h10v3M6 19h28"/></svg><h3>Profesionalidad</h3><p>18 años llevando la gestión de pymes de Valencia.</p></article>
+  <article class="rv"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2"><circle cx="20" cy="20" r="13"/><circle cx="20" cy="20" r="5"/><path d="M20 3v4M20 33v4M3 20h4M33 20h4"/></svg><h3>Transparencia</h3><p>Sabes qué presentamos, cuándo y por qué.</p></article>
+  <article class="rv"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 33s-12-7-12-16a6.5 6.5 0 0 1 12-3.5A6.5 6.5 0 0 1 32 17c0 9-12 16-12 16z"/></svg><h3>Implicación</h3><p>Tu empresa nos importa como si fuera nuestra.</p></article>
+  <article class="rv"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 5l4.5 9.5 10 1.3-7.4 7 1.9 10L20 28l-9 4.8 1.9-10-7.4-7 10-1.3z"/></svg><h3>Calidad</h3><p>Cada trámite, cuidado al detalle.</p></article>
+ </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <div class="sh"><h2>Y si hay problemas, estamos contigo.</h2><p>No te dejamos solo delante de una inspección o un juicio.</p></div>
+ <div class="rep">
+  <div class="rv"><h3>Inspección de Trabajo</h3><p>Te acompañamos y te representamos.</p></div>
+  <div class="rv"><h3>Conciliación y juzgado</h3><p>En arbitrajes y en los Juzgados de lo Social.</p></div>
+  <div class="rv"><h3>Requerimientos de Hacienda</h3><p>Los contestamos por ti, en plazo.</p></div>
+ </div>
+</div></section>
+
+<section id="contacto"><div class="wrap ct">
+ <div>
+  <div class="sh"><h2>Hablemos.</h2><p>Llámanos, escríbenos o ven a vernos a la oficina.</p></div>
+  <a class="row" href="tel:+34692141791"><span class="ic"><svg><use href="#tel"/></svg></span><span><small>Móvil y WhatsApp</small>692 141 791</span></a>
+  <a class="row" href="tel:+34960446872"><span class="ic"><svg><use href="#tel"/></svg></span><span><small>Oficina</small>96 044 68 72</span></a>
+  <a class="row" href="mailto:asesoriacristinaperiscantos@gmail.com"><span class="ic"><svg><use href="#mail"/></svg></span><span><small>Correo</small>asesoriacristinaperiscantos@gmail.com</span></a>
+  <a class="row" href="https://maps.google.com/?q=Calle+Prudencio+Alc%C3%B3n+y+Mateu+46020+Valencia" target="_blank" rel="noopener"><span class="ic"><svg><use href="#pin"/></svg></span><span><small>Oficina</small>C/ Prudencio Alcón y Mateu s/n, 46020 Valencia</span></a>
+  <div class="hours" id="hours"><div data-d="1"><span>Lunes a jueves</span><span>9:00 a 17:30</span></div><div data-d="5"><span>Viernes</span><span>9:00 a 15:00</span></div><div data-d="0"><span>Sábado y domingo</span><span>Cerrado</span></div></div>
+ </div>
+ <form id="f" novalidate>
+  <h3>Te llamamos nosotros</h3>
+  <label for="n">Nombre</label><input id="n" autocomplete="name">
+  <label for="t">Teléfono</label><input id="t" type="tel" inputmode="tel" autocomplete="tel">
+  <label for="a">¿Sobre qué?</label><select id="a"><option>Laboral y nóminas</option><option>Fiscal e impuestos</option><option>Contabilidad</option><option>Declaración de la renta</option><option>Otra cosa</option></select>
+  <label for="m">Mensaje</label><textarea id="m"></textarea>
+  <button class="btn b-ink" type="submit">Enviar</button>
+  <p class="ok" id="ok" role="status">Mensaje enviado (demo)</p>
+ </form>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span><b style="color:var(--ink)">Asesoría Cristina Peris</b> · Asesoría laboral, fiscal y contable en Valencia</span><a href="tel:+34692141791">692 141 791</a></div></footer>
+<div class="bar"><a class="btn b-ink" href="tel:+34692141791"><svg><use href="#tel"/></svg>Llamar</a><a class="btn b-wa" href="https://wa.me/34692141791" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a></div>
+
+<script>
+document.documentElement.classList.add('js');
+/* abierto o cerrado, hora de Valencia */
+(function(){const now=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Madrid'})),d=now.getDay(),m=now.getHours()*60+now.getMinutes();
+ const open=(d>=1&&d<=4&&m>=540&&m<1050)||(d===5&&m>=540&&m<900);
+ const s=document.getElementById('status');s.classList.toggle('closed',!open);
+ s.querySelector('span').textContent=open?'Abierto ahora · hasta las '+(d===5?'15:00':'17:30'):'Cerrado ahora · abrimos '+((d>=1&&d<=4&&m<540)||(d===5&&m<540)?'hoy':(d>=1&&d<=4?'mañana':'el lunes'))+' a las 9:00';
+ const row=document.querySelector('#hours [data-d="'+(d>=1&&d<=4?1:d===5?5:0)+'"]');row&&row.classList.add('today')})();
+/* que necesitas */
+const P={auto:{t:'Tú a lo tuyo.',p:'Llevamos tus impuestos trimestrales y anuales para que no se te pase ningún plazo.',l:[['303','IVA trimestral','Modelo 303','Cada trimestre'],['390','Resumen anual de IVA','Modelo 390','Anual'],['115','Si alquilas el local','Modelos 115 y 180','Trimestral y anual'],['111','Si tienes trabajadores','Modelos 111 y 190','Trimestral y anual'],['347','Operaciones con terceros','Modelo 347','Anual'],['€','Tu declaración de la renta','IRPF','Anual']]},
+pyme:{t:'Tu empresa, en orden.',p:'Nóminas, impuestos y contabilidad en un solo sitio, con una persona que conoce tu empresa.',l:[['N','Nóminas y seguros sociales','Según vuestro convenio','Cada mes'],['C','Contabilidad y balances','Pérdidas y ganancias, situación','Cuando lo necesites'],['200','Impuesto de Sociedades','Modelos 202 y 200','Pagos y anual'],['303','IVA','Modelos 303 y 390','Trimestral y anual'],['L','Libros y cuentas anuales','Elaboración y depósito','Anual'],['RRHH','Contratos y personal','Altas, despidos, conflictos','Siempre']]},
+part:{t:'Sin líos con Hacienda.',p:'Te hacemos la renta y te explicamos cada paso, sin letra pequeña.',l:[['€','Declaración de la renta','IRPF de particulares','Anual'],['?','Consultas fiscales','Dudas e informes','Cuando lo necesites'],['!','Requerimientos de Hacienda','Los contestamos por ti','Si llegan']]}};
+const pl=document.getElementById('plist');
+function plan(k){const o=P[k];document.getElementById('pt').textContent=o.t;document.getElementById('pp').textContent=o.p;
+ pl.innerHTML=o.l.map((x,i)=>`<li style="animation-delay:${i*45}ms"><span class="ic">${x[0]}</span><span><strong>${x[1]}</strong><small>${x[2]}</small></span><em>${x[3]}</em></li>`).join('');
+ document.querySelectorAll('#who button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k))}
+document.querySelectorAll('#who button').forEach(b=>b.onclick=()=>plan(b.dataset.k));plan('auto');
+/* areas */
+const ART={lab:'<rect x="70" y="40" width="180" height="160" rx="16" fill="#fff"/><circle cx="160" cy="92" r="26" fill="#cfe0f7"/><circle cx="160" cy="84" r="11" fill="#2f6fc0"/><path d="M140 108c4-12 36-12 40 0" fill="#2f6fc0"/><rect x="104" y="136" width="112" height="10" rx="5" fill="#e3e8f1"/><rect x="118" y="156" width="84" height="10" rx="5" fill="#e3e8f1"/><rect x="226" y="24" width="64" height="40" rx="10" fill="#0f2b55"/><text x="258" y="49" text-anchor="middle" font-family="Lexend,sans-serif" font-size="13" font-weight="600" fill="#fff">Nómina</text>',
+fis:'<rect x="60" y="50" width="200" height="150" rx="16" fill="#fff"/><g font-family="Lexend,sans-serif" font-weight="600" font-size="15"><rect x="80" y="70" width="70" height="34" rx="8" fill="#dbe6f7"/><text x="115" y="92" text-anchor="middle" fill="#1d4f95">303</text><rect x="170" y="70" width="70" height="34" rx="8" fill="#dbe6f7"/><text x="205" y="92" text-anchor="middle" fill="#1d4f95">111</text><rect x="80" y="116" width="70" height="34" rx="8" fill="#dbe6f7"/><text x="115" y="138" text-anchor="middle" fill="#1d4f95">115</text><rect x="170" y="116" width="70" height="34" rx="8" fill="#1f9d63"/><text x="205" y="138" text-anchor="middle" fill="#fff">200</text></g><rect x="80" y="166" width="160" height="12" rx="6" fill="#e3e8f1"/>',
+con:'<rect x="60" y="40" width="200" height="160" rx="16" fill="#fff"/><g fill="#2f6fc0"><rect x="92" y="126" width="26" height="50" rx="5" opacity=".45"/><rect x="132" y="104" width="26" height="72" rx="5" opacity=".65"/><rect x="172" y="84" width="26" height="92" rx="5"/></g><path d="M86 176h150" stroke="#c8d3e6" stroke-width="2"/><rect x="84" y="60" width="96" height="10" rx="5" fill="#e3e8f1"/>'};
+const art=document.getElementById('art');
+function area(k){document.querySelectorAll('[role=tab]').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===k));document.querySelectorAll('.acc').forEach(a=>a.hidden=a.dataset.p!==k);art.innerHTML=ART[k]}
+document.querySelectorAll('[role=tab]').forEach(b=>b.onclick=()=>area(b.dataset.t));area('lab');
+/* aparicion */
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*60+'ms';io.observe(el)});
+document.getElementById('f').onsubmit=e=>{e.preventDefault();document.getElementById('ok').style.display='block'};
+</script>
+</body>
+</html>
