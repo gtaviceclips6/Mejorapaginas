@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lencería y Mercería Elvira Camacho · Mercería, lencería y arreglos en Tavernes Blanques</title>
+<meta name="description" content="Mercería, lencería, arreglos de ropa y servicio de tintorería en Tavernes Blanques (Valencia). Carrer Humanista Lluís Vives, 3.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f7f1e8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:oklch(96.5% .014 80);--bg-2:oklch(99% .006 80);--ink:oklch(23% .02 30);--ink-2:oklch(45% .02 30);--ink-3:oklch(60% .02 40);
+  --line:oklch(88% .02 70);--hilo:oklch(60% .19 28);--hilo-2:oklch(52% .18 28);--teal:oklch(45% .08 195);--tape:oklch(86% .15 95);
+  --night:oklch(21% .03 15);--night-2:oklch(28% .04 15);--night-line:oklch(36% .04 15);
+  --font-display:'Gloock',Georgia,serif;--font-body:'Figtree',system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);--max:1200px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{-webkit-text-size-adjust:100%}
+body{font:17px/1.6 var(--font-body);color:var(--ink);background:var(--bg);-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--hilo);outline-offset:3px;border-radius:10px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.demo-bar{position:relative;z-index:50;background:var(--ink);color:var(--bg);font-size:13px;text-align:center;padding:7px 14px}
+.tape{position:fixed;left:0;right:0;top:0;height:7px;z-index:60;transform-origin:0 50%;transform:scaleX(0);background:var(--tape) repeating-linear-gradient(90deg,oklch(30% .03 60/.55) 0 1px,transparent 1px 10px);background-size:10px 4px;background-repeat:repeat-x;background-position:0 0}
+h1,h2,h3{font-family:var(--font-display);font-weight:400;letter-spacing:-.015em;line-height:1;overflow-wrap:break-word;min-width:0}
+h2{font-size:clamp(42px,8vw,92px)}
+h3{font-size:28px;line-height:1.1}
+.k{font-size:14px;color:var(--ink-3);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;font-weight:600;font-size:16px;border:0;cursor:pointer;transition:transform .12s var(--ease),background-color .2s var(--ease),box-shadow .2s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:19px;height:19px}
+.b-hilo{background:var(--hilo-2);color:#fff;box-shadow:0 12px 30px -12px var(--hilo)}
+.b-ink{background:var(--ink);color:var(--bg)}
+.b-glass{background:oklch(100% 0 0/.62);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+@media (hover:hover){.b-hilo:hover{background:var(--hilo)}.b-ink:hover{background:var(--hilo-2)}.b-glass:hover{background:#fff}}
+header{position:fixed;left:0;right:0;top:44px;z-index:40;transition:top .3s var(--ease)}
+header.up{top:12px}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:10px;height:60px;margin:0 12px;padding:0 8px 0 16px;border-radius:999px;background:oklch(100% 0 0/.62);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.8),0 10px 30px -20px oklch(25% .03 30/.5);max-width:var(--max);transition:background-color .3s var(--ease),color .3s var(--ease)}
+@media (min-width:1224px){.hd{margin:0 auto}}
+header.dark .hd{background:oklch(28% .04 15/.62);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.08);color:var(--bg)}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.brand svg{width:30px;height:30px;flex:none;color:var(--hilo-2)}
+.brand b{font:400 19px/1 var(--font-display);display:block;white-space:nowrap}
+.brand small{display:block;font-size:12px;opacity:.6;margin-top:3px;white-space:nowrap}
+.hd nav{display:none;gap:4px}
+.hd nav a{padding:8px 14px;border-radius:999px;font-size:15px;opacity:.75;transition:opacity .2s var(--ease),background-color .2s var(--ease)}
+@media (hover:hover){.hd nav a:hover{opacity:1;background:oklch(50% .03 30/.1)}}
+.hd .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media (min-width:980px){.hd nav{display:flex}}
+@media (max-width:420px){.hd .btn span{display:none}.hd .btn{padding:0 14px}}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:130px 0 40px;overflow:hidden;background:radial-gradient(70% 55% at 70% 35%,oklch(99% .01 80),transparent 70%)}
+#gl{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:oklch(100% 0 0/.7);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.9);font-size:14px;font-weight:600}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--hilo)}
+.hero h1{font-size:clamp(56px,13.5vw,150px);max-width:11ch}
+.hero h1 .ln{display:block;overflow:hidden;padding:.12em 0 .06em;margin-top:-.12em}
+.hero h1 .ln span{display:block;animation:up 1.2s var(--ease) both}
+.hero h1 .ln:nth-child(2) span{animation-delay:.1s}.hero h1 .ln:nth-child(3) span{animation-delay:.2s}
+.hero h1 em{font-style:normal;color:var(--hilo-2);transition:color .4s var(--ease)}
+@keyframes up{from{transform:translateY(110%)}}
+.hb{display:grid;gap:22px;margin-top:22px;align-items:end}
+.hb p{font-size:19px;color:var(--ink-2);max-width:32ch;line-height:1.5}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+@media (min-width:980px){.hb{grid-template-columns:minmax(0,1fr) auto}}
+section.pad{padding:90px 0}
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px;margin-bottom:30px}
+.sh p{font-size:18px;color:var(--ink-2);max-width:38ch}
+/* tienda */
+.shop{display:grid;grid-auto-flow:column;grid-auto-columns:84%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 20px 6px;scrollbar-width:none}
+.shop::-webkit-scrollbar{display:none}
+.shop figure{scroll-snap-align:center;border-radius:26px;overflow:hidden;position:relative;background:var(--line)}
+.shop img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.shop figcaption{position:absolute;left:12px;bottom:12px;padding:6px 12px;border-radius:999px;background:oklch(100% 0 0/.8);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-size:14px;font-weight:600}
+@media (min-width:980px){.shop{grid-auto-flow:row;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);grid-template-rows:auto auto;max-width:var(--max);margin:0 auto;overflow:visible}
+ .shop figure:first-child{grid-row:span 2}.shop figure:first-child img{aspect-ratio:auto;height:100%}.shop figure img{aspect-ratio:16/10}}
+/* arreglos */
+.fx{display:grid;gap:18px}
+@media (min-width:980px){.fx{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px;align-items:center}}
+.garment{border-radius:30px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);padding:24px;position:relative}
+.garment svg{width:100%;max-width:360px;margin:0 auto;height:auto}
+.garment .zone{opacity:0;transition:opacity .35s var(--ease)}
+.garment .zone.on{opacity:1}
+.garment .st{stroke-dasharray:7 6;animation:sew 1.6s linear infinite}
+@keyframes sew{to{stroke-dashoffset:-26}}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:22px 0 18px}
+.opt{min-height:54px;padding:10px 14px;border-radius:18px;border:0;cursor:pointer;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);text-align:left;font-weight:600;font-size:15px;line-height:1.25;transition:background-color .2s var(--ease),color .2s var(--ease),transform .12s var(--ease)}
+.opt:active{transform:scale(.97)}
+.opt[aria-pressed=true]{background:var(--ink);color:var(--bg);box-shadow:none}
+.fxt{min-height:5.2em;font-size:18px;color:var(--ink-2);max-width:42ch}
+.fxt b{color:var(--ink);font-weight:600}
+.svc{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.svc span{padding:8px 14px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--line);font-size:14px;font-weight:600}
+.note{font-size:13px;color:var(--ink-3);margin-top:12px}
+/* merceria */
+.mc{display:grid;gap:16px}
+@media (min-width:980px){.mc{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:50px;align-items:center}}
+.ph{border-radius:30px;overflow:hidden;position:relative}
+.ph img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.ph .tint{position:absolute;inset:0;background:var(--hilo);mix-blend-mode:color;opacity:0;transition:opacity .4s var(--ease)}
+.ph.tinted .tint{opacity:.35}
+.spools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:24px 0 14px;max-width:420px}
+.spool{aspect-ratio:3/4;border:0;background:none;cursor:pointer;border-radius:16px;display:grid;place-items:center;transition:transform .2s var(--ease)}
+.spool:active{transform:scale(.94)}
+.spool svg{width:70%;height:auto;transition:transform .3s var(--ease)}
+.spool[aria-pressed=true] svg{transform:translateY(-6px) rotate(-8deg)}
+.spool[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--ink)}
+.cn{font:400 30px/1.1 var(--font-display);min-height:1.2em}
+.mc p.lead{font-size:18px;color:var(--ink-2);max-width:40ch;margin-top:14px}
+/* lenceria */
+.fuse{height:200px;background:linear-gradient(var(--bg),var(--night))}
+.night{background:var(--night);color:var(--bg);padding:20px 0 110px}
+.night h2{color:var(--bg)}
+.night .k{color:oklch(75% .06 20)}
+.trio{display:grid;gap:4px;margin-top:30px}
+.trio div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 0;border-top:1px solid var(--night-line);font:400 clamp(48px,11vw,130px)/1 var(--font-display);letter-spacing:-.02em}
+.trio small{font:500 15px/1.3 var(--font-body);color:oklch(78% .03 20);text-align:right;max-width:18ch;letter-spacing:0}
+.night .lead{color:oklch(82% .02 20);font-size:19px;max-width:44ch;margin-top:18px}
+/* tintoreria */
+.tin{display:grid;gap:18px;border-radius:30px;background:var(--teal);color:var(--bg);padding:34px 26px;align-items:center;overflow:hidden;position:relative}
+.tin h2{font-size:clamp(38px,6vw,68px)}
+.tin p{font-size:18px;opacity:.85;max-width:36ch}
+.tin svg{width:180px;height:auto;justify-self:end;opacity:.95}
+@media (min-width:980px){.tin{grid-template-columns:minmax(0,1fr) auto;padding:50px}}
+/* visitanos */
+.addr{display:block;font:400 clamp(46px,10vw,128px)/.95 var(--font-display);letter-spacing:-.025em;margin:14px 0 30px;transition:color .3s var(--ease)}
+@media (hover:hover){.addr:hover{color:var(--hilo-2)}}
+.cg{display:grid;gap:12px}
+@media (min-width:980px){.cg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cc{border-radius:24px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);padding:22px;display:flex;flex-direction:column;gap:14px}
+.cc b{font-size:18px}
+.gap{padding:10px 14px;border-radius:14px;background:var(--bg);box-shadow:inset 0 0 0 1px var(--line);font-size:15px;color:var(--ink-2)}
+form{display:grid;gap:10px}
+input,select{width:100%;font:16px var(--font-body);padding:14px 16px;border-radius:14px;border:0;box-shadow:inset 0 0 0 1px var(--line);background:var(--bg);color:var(--ink)}
+input:focus-visible,select:focus-visible{outline:none;box-shadow:inset 0 0 0 2px var(--hilo)}
+.ok{display:none;color:var(--teal);font-weight:600}
+footer{padding:30px 0 120px;font-size:14px;color:var(--ink-3)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.dock{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:6px;padding:6px;border-radius:999px;background:oklch(23% .03 20/.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 20px 40px -16px oklch(10% .03 20/.6);transition:transform .4s var(--ease),opacity .3s var(--ease);opacity:0;transform:translate(-50%,140%)}
+.dock.show{opacity:1;transform:translateX(-50%)}
+.dock a{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;color:#fff;font-weight:600;font-size:15px;white-space:nowrap;transition:transform .12s var(--ease)}
+.dock a:active{transform:scale(.95)}
+.dock a:first-child{background:oklch(100% 0 0/.12)}.dock a:last-child{background:var(--hilo-2)}
+.dock svg{width:18px;height:18px}
+@media (min-width:980px){.dock{display:none}footer{padding-bottom:30px}}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.dock{opacity:1;transform:translateX(-50%)}}
+</style>
+</head>
+<body>
+<div class="tape" id="tape" aria-hidden="true"></div>
+<div class="demo-bar">Propuesta de rediseño preparada por MejoraPaginas · Demo no oficial</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+ <symbol id="needle" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 26 24 8"/><ellipse cx="25.5" cy="6.5" rx="1.4" ry="3" transform="rotate(45 25.5 6.5)"/><path d="M24 8c-6 2-12 1-14 6s4 8 10 6"/></symbol>
+ <symbol id="sp" viewBox="0 0 40 54"><rect x="4" y="2" width="32" height="6" rx="2" fill="oklch(90% .03 70)"/><rect x="4" y="46" width="32" height="6" rx="2" fill="oklch(90% .03 70)"/><rect x="8" y="8" width="24" height="38" fill="currentColor"/><path d="M8 14h24M8 20h24M8 26h24M8 32h24M8 38h24" stroke="oklch(100% 0 0/.18)" stroke-width="1.4"/><rect x="8" y="8" width="7" height="38" fill="oklch(100% 0 0/.16)"/></symbol>
+</svg>
+
+<header id="hdr"><div class="hd">
+ <a class="brand" href="#inicio"><svg aria-hidden="true"><use href="#needle"/></svg><span><b>Elvira Camacho</b><small>Lencería y mercería</small></span></a>
+ <nav aria-label="Principal"><a href="#arreglos">Arreglos</a><a href="#merceria">Mercería</a><a href="#lenceria">Lencería</a><a href="#visitanos">Visítanos</a></nav>
+ <a class="btn b-ink" href="https://maps.app.goo.gl/4dQeBtimBREufoQm6" target="_blank" rel="noopener"><svg><use href="#pin"/></svg><span>Cómo llegar</span></a>
+</div></header>
+
+<main id="inicio">
+<section class="hero" aria-label="Portada">
+ <canvas id="gl" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <div class="chips"><span class="chip"><i></i>Mercería</span><span class="chip"><i></i>Lencería</span><span class="chip"><i></i>Arreglos de ropa</span></div>
+  <h1><span class="ln"><span>Hilo, aguja</span></span><span class="ln"><span>y lo que</span></span><span class="ln"><span><em>haga falta.</em></span></span></h1>
+  <div class="hb">
+   <p>Mercería, lencería y arreglos de ropa en Tavernes Blanques.</p>
+   <div class="cta"><a class="btn b-hilo" href="#arreglos">Encarga un arreglo</a><a class="btn b-glass" href="https://maps.app.goo.gl/4dQeBtimBREufoQm6" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Cómo llegar</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="pad" style="padding-top:30px" aria-label="La tienda">
+ <div class="wrap sh"><h2>Pasa y mira.</h2><p>Hilos, lanas, cremalleras, cintas y todo lo que necesitas para coser y tejer.</p></div>
+ <div class="shop">
+  <figure class="rv"><img src="img/tienda.webp" alt="Interior de la mercería con maniquíes, cintas, cremalleras y el rótulo de mercería" width="1100" height="751" loading="lazy"><figcaption>La tienda</figcaption></figure>
+  <figure class="rv"><img src="img/hilos.webp" alt="Expositor de hilos de coser de muchos colores" width="1030" height="740" loading="lazy"><figcaption>Hilos</figcaption></figure>
+  <figure class="rv"><img src="img/labores.webp" alt="Ovillos, agujas de punto, bastidor y un muñeco de ganchillo" width="1100" height="729" loading="lazy"><figcaption>Labores</figcaption></figure>
+ </div>
+</section>
+
+<section class="pad" id="arreglos" style="padding-top:20px"><div class="wrap fx">
+ <div class="garment rv" aria-hidden="true">
+  <svg viewBox="0 0 300 380" fill="none">
+   <path d="M70 20h160l12 340h-74l-18-230-18 230H58z" fill="oklch(52% .09 250)"/>
+   <path d="M70 20h160v26H70z" fill="oklch(45% .09 250)"/>
+   <path d="M150 46v84" stroke="oklch(38% .08 250)" stroke-width="2"/>
+   <path d="M95 46c0 30 20 40 40 40M205 46c0 30-20 40-40 40" stroke="oklch(62% .08 250)" stroke-width="2"/>
+   <path d="M66 70l-6 280M234 70l6 280" stroke="oklch(62% .08 250)" stroke-width="1.5" stroke-dasharray="4 4"/>
+   <g class="zone on" data-z="bajo"><path d="M54 340h82M164 340h82" stroke="var(--tape)" stroke-width="4" class="st"/><rect x="50" y="326" width="200" height="38" rx="8" stroke="var(--hilo)" stroke-width="2.5"/></g>
+   <g class="zone" data-z="crem"><path d="M150 50v76" stroke="var(--tape)" stroke-width="4" class="st"/><rect x="138" y="44" width="24" height="90" rx="8" stroke="var(--hilo)" stroke-width="2.5"/></g>
+   <g class="zone" data-z="cint"><path d="M72 33h156" stroke="var(--tape)" stroke-width="4" class="st"/><rect x="64" y="14" width="172" height="38" rx="10" stroke="var(--hilo)" stroke-width="2.5"/></g>
+   <g class="zone" data-z="roto"><path d="M188 210l12 10-10 8 12 10" stroke="oklch(96% .01 80)" stroke-width="3"/><circle cx="195" cy="224" r="30" stroke="var(--hilo)" stroke-width="2.5"/><path d="M178 212l34 24M178 236l34-24" stroke="var(--tape)" stroke-width="3" class="st"/></g>
+  </svg>
+ </div>
+ <div class="rv">
+  <span class="k">Modista</span><h2>¿Qué le pasa a tu prenda?</h2>
+  <div class="opts" role="group" aria-label="Elige un arreglo">
+   <button class="opt" type="button" aria-pressed="true" data-z="bajo">Me queda larga</button>
+   <button class="opt" type="button" aria-pressed="false" data-z="crem">Se ha roto la cremallera</button>
+   <button class="opt" type="button" aria-pressed="false" data-z="cint">Me queda ancha</button>
+   <button class="opt" type="button" aria-pressed="false" data-z="roto">Tiene un roto</button>
+  </div>
+  <p class="fxt" id="fxt" aria-live="polite"></p>
+  <div class="svc"><span>Adaptación y ajuste personalizado</span><span>Arreglos de ropa</span><span>Costura general</span><span>Reparaciones</span></div>
+  <p class="note">Ejemplos orientativos. Tráenos la prenda y te decimos qué se puede hacer.</p>
+ </div>
+</div></section>
+
+<section class="pad" id="merceria" style="padding-top:20px"><div class="wrap mc">
+ <div class="rv">
+  <span class="k">Mercería</span><h2>Elige tu color.</h2>
+  <p class="lead">Artículos de primeras marcas y todo el material para tus trabajos de costura, punto y ganchillo.</p>
+  <div class="spools" role="group" aria-label="Carta de colores" id="spools"></div>
+  <p class="cn" id="cn" aria-live="polite">Rojo amapola</p>
+ </div>
+ <div class="ph rv" id="ph"><img src="img/lanas.webp" alt="Estantería con ovillos de algodón en rosa, celeste, rojo y azul" width="900" height="1144" loading="lazy"><span class="tint"></span></div>
+</div></section>
+
+<div class="fuse" aria-hidden="true"></div>
+<section class="night" id="lenceria"><div class="wrap">
+ <span class="k">Lencería</span><h2 class="rv">Lencería y ropa interior.</h2>
+ <p class="lead rv">Primeras marcas en lencería y ropa interior, para toda la familia.</p>
+ <div class="trio">
+  <div class="rv">Mujer<small>Lencería y ropa interior</small></div>
+  <div class="rv">Hombre<small>Ropa interior</small></div>
+  <div class="rv">Infantil<small>Para los peques</small></div>
+ </div>
+</div></section>
+
+<section class="pad"><div class="wrap">
+ <div class="tin rv">
+  <div><span class="k" style="color:oklch(88% .04 190)">Tintorería</span><h2>Y también tintorería.</h2><p style="margin-top:12px">Te acercamos el servicio de tintorería: déjanos la prenda aquí mismo.</p></div>
+  <svg viewBox="0 0 180 150" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M90 20a10 10 0 1 1 10 10c-6 0-10 4-10 9v6"/><path d="M90 45 18 92c-8 5-5 14 4 14h136c9 0 12-9 4-14z"/><path d="M40 106l-8 30h116l-8-30" stroke-dasharray="6 7"/></svg>
+ </div>
+</div></section>
+
+<section class="pad" id="visitanos" style="padding-top:20px"><div class="wrap">
+ <span class="k">Visítanos</span>
+ <a class="addr" href="https://maps.app.goo.gl/4dQeBtimBREufoQm6" target="_blank" rel="noopener">Humanista Lluís Vives, 3</a>
+ <div class="cg">
+  <div class="cc"><span class="k">Dónde</span><b>Carrer Humanista Lluís Vives, 3 · 46016 Tavernes Blanques (Valencia)</b><a class="btn b-hilo" href="https://maps.app.goo.gl/4dQeBtimBREufoQm6" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Cómo llegar</a></div>
+  <div class="cc"><span class="k">Llámanos</span><a class="btn b-glass" data-call href="https://maps.app.goo.gl/4dQeBtimBREufoQm6" target="_blank" rel="noopener"><svg><use href="#tel"/></svg><span data-teltxt>Llamar a la tienda</span></a><span class="k">Horario</span><p class="gap">Aquí irá vuestro horario de apertura.</p></div>
+  <div class="cc"><span class="k">¿Te llamamos?</span><form id="f" novalidate><input placeholder="Tu nombre" aria-label="Nombre" autocomplete="name"><input type="tel" inputmode="tel" placeholder="Tu teléfono" aria-label="Teléfono" autocomplete="tel"><select aria-label="Me interesa"><option>Un arreglo de ropa</option><option>Mercería</option><option>Lencería</option><option>Tintorería</option></select><button class="btn b-ink" type="submit">Enviar</button><p class="ok" id="ok" role="status">Mensaje enviado (demo)</p></form></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Lencería y Mercería Elvira Camacho · Tavernes Blanques</span><span>Mercería, lencería, arreglos y tintorería</span></div></footer>
+<nav class="dock" aria-label="Contacto rápido"><a data-call href="https://maps.app.goo.gl/4dQeBtimBREufoQm6" target="_blank" rel="noopener"><svg><use href="#tel"/></svg>Llamar</a><a href="https://maps.app.goo.gl/4dQeBtimBREufoQm6" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Cómo llegar</a></nav>
+
+<script>
+document.documentElement.classList.add('js');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* teléfono de la tienda: rellenar y los botones de llamar pasan a tel: */
+const TEL='';
+if(TEL){document.querySelectorAll('[data-call]').forEach(a=>{a.href='tel:+34'+TEL.replace(/\s/g,'');a.removeAttribute('target')});document.querySelectorAll('[data-teltxt]').forEach(s=>s.textContent=TEL)}
+/* arreglos */
+const FX={bajo:'<b>Coger el bajo.</b> Pantalones, faldas o vestidos a tu medida, para que caigan justo donde quieres.',crem:'<b>Cambiar la cremallera.</b> Pantalones, chaquetas o bolsos: la cambiamos y la prenda vuelve a servir.',cint:'<b>Ajustar a tu talla.</b> Metemos cintura, costados o largo de manga para que te siente como hecha para ti.',roto:'<b>Coser un roto.</b> Descosidos, enganchones y desgarros que tienen arreglo.'};
+const fxt=document.getElementById('fxt');fxt.innerHTML=FX.bajo;
+document.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const z=b.dataset.z;document.querySelectorAll('.opt').forEach(o=>o.setAttribute('aria-pressed',o===b));document.querySelectorAll('.zone').forEach(g=>g.classList.toggle('on',g.dataset.z===z));fxt.innerHTML=FX[z]});
+/* carta de colores */
+const C=[['Rojo amapola','oklch(60% .19 28)','oklch(52% .18 28)',[.84,.22,.18]],['Rosa palo','oklch(76% .09 10)','oklch(58% .12 10)',[.9,.6,.62]],['Azul cobalto','oklch(52% .17 262)','oklch(45% .16 262)',[.18,.32,.78]],['Celeste','oklch(78% .07 225)','oklch(55% .1 230)',[.55,.78,.9]],['Verde lima','oklch(76% .13 125)','oklch(52% .12 128)',[.58,.74,.3]],['Turquesa','oklch(58% .1 195)','oklch(47% .09 195)',[.08,.55,.58]],['Mostaza','oklch(78% .14 85)','oklch(56% .12 80)',[.86,.66,.2]],['Berenjena','oklch(40% .12 345)','oklch(38% .12 345)',[.46,.14,.34]]];
+let GLC=[.84,.22,.18];
+const sp=document.getElementById('spools'),cn=document.getElementById('cn'),ph=document.getElementById('ph'),R=document.documentElement.style;
+C.forEach((c,i)=>{const b=document.createElement('button');b.type='button';b.className='spool';b.setAttribute('aria-pressed',i===0);b.setAttribute('aria-label',c[0]);b.style.color=c[1];b.innerHTML='<svg viewBox="0 0 40 54" aria-hidden="true"><use href="#sp"/></svg>';
+ b.onclick=()=>{sp.querySelectorAll('.spool').forEach(o=>o.setAttribute('aria-pressed',o===b));cn.textContent=c[0];R.setProperty('--hilo',c[1]);R.setProperty('--hilo-2',c[2]);GLC=c[3];ph.classList.toggle('tinted',i>0)};sp.appendChild(b)});
+/* cabecera, cinta métrica y barra */
+const hdr=document.getElementById('hdr'),dock=document.querySelector('.dock'),night=document.getElementById('lenceria'),tape=document.getElementById('tape');
+function onS(){hdr.classList.toggle('up',scrollY>30);dock.classList.toggle('show',scrollY>innerHeight*.55);const b=night.getBoundingClientRect();hdr.classList.toggle('dark',b.top<60&&b.bottom>60);tape.style.transform='scaleX('+(scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight))+')'}
+addEventListener('scroll',onS,{passive:true});onS();
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.getElementById('f').onsubmit=e=>{e.preventDefault();document.getElementById('ok').style.display='block'};
+/* portada 3D: una bobina de hilo que gira y una aguja, dibujadas en vivo con WebGL; el hilo toma el color elegido en la carta */
+(function(){const cv=document.getElementById('gl'),gl=cv.getContext('webgl',{antialias:false,alpha:true,premultipliedAlpha:false});
+ if(!gl){cv.remove();return}
+ const VS='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+ const FS=`precision highp float;uniform vec2 R;uniform float T;uniform vec2 M;uniform float W;uniform vec3 C;
+ mat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
+ float cyl(vec3 p,float h,float r){vec2 d=abs(vec2(length(p.xz),p.y))-vec2(r,h);return min(max(d.x,d.y),0.)+length(max(d,0.));}
+ vec3 sx(vec3 p){p.xy*=rot(.32+M.y*.2);p.xz*=rot(T*.45+M.x*1.2);return p;}
+ vec3 nd(vec3 p){p-=vec3(.15,0.,.9);p.xy*=rot(-.75);return p;}
+ vec2 map(vec3 p){vec3 q=sx(p);
+  float th=cyl(q,.8,.6+.006*abs(sin(q.y*120.)));
+  float fl=min(cyl(q-vec3(0.,.9,0.),.08,.86),cyl(q+vec3(0.,.9,0.),.08,.86));
+  fl=max(fl,-cyl(q,1.2,.17));
+  vec2 r=vec2(th,0.);if(fl<r.x)r=vec2(fl,1.);
+  vec3 n=nd(p);float h=clamp(n.y/2.6+.5,0.,1.);
+  float ne=length(vec2(n.x,n.z))-mix(.004,.05,smoothstep(0.,.18,h));ne=max(ne,abs(n.y)-1.3);
+  float ey=length(vec2((n.y-1.08)/.13,n.x/.022))-1.;ne=max(ne,-ey*.02);
+  if(ne<r.x)r=vec2(ne,2.);return r;}
+ vec3 nor(vec3 p){vec2 e=vec2(.0015,0.);return normalize(vec3(map(p+e.xyy).x-map(p-e.xyy).x,map(p+e.yxy).x-map(p-e.yxy).x,map(p+e.yyx).x-map(p-e.yyx).x));}
+ void main(){vec2 uv=(gl_FragCoord.xy-.5*R)/min(R.x,R.y);uv.x-=W*.5;uv.y-=(1.-W)*.5+W*.04;
+  vec3 ro=vec3(0.,0.,5.6+(1.-W)*2.2+W*1.6),rd=normalize(vec3(uv,-1.8));float t=0.;vec2 h;bool hit=false;
+  for(int i=0;i<90;i++){h=map(ro+rd*t);if(h.x<.001){hit=true;break;}t+=h.x*.8;if(t>14.)break;}
+  if(!hit){gl_FragColor=vec4(0.);return;}
+  vec3 p=ro+rd*t,n=nor(p),L=normalize(vec3(-.5,.8,.6));
+  float d=max(dot(n,L),0.),fr=pow(1.-max(dot(n,-rd),0.),3.),amb=.5+.5*n.y;
+  float sp=pow(max(dot(reflect(-L,n),-rd),0.),24.);vec3 col;
+  if(h.y==0.){vec3 q=sx(p);float f=.5+.5*sin(q.y*120.);col=C*(.35+.75*d)*(.85+.2*f)+C*fr*.3+vec3(1.)*sp*.25*f;}
+  else if(h.y==1.){col=vec3(.95,.9,.82)*(.45+.6*d)+vec3(1.)*sp*.15;}
+  else{vec3 e=vec3(.75,.78,.82);col=mix(vec3(.25,.27,.3),e,amb)*(.5+.6*d)+vec3(1.)*pow(max(dot(reflect(-L,n),-rd),0.),60.)*.9+fr*.3;}
+  gl_FragColor=vec4(col,1.);}`;
+ function mk(t,s){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o}
+ const pr=gl.createProgram();gl.attachShader(pr,mk(gl.VERTEX_SHADER,VS));gl.attachShader(pr,mk(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);
+ if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){cv.remove();return}
+ gl.useProgram(pr);const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+ const lp=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);
+ const U=n=>gl.getUniformLocation(pr,n),uR=U('R'),uT=U('T'),uM=U('M'),uW=U('W'),uC=U('C');
+ let mx=0,my=0,tx=0,ty=0,vis=true,run=false,cc=GLC.slice();const t0=performance.now();
+ function size(){const dpr=Math.min(devicePixelRatio||1,innerWidth<700?1.5:1.25);cv.width=cv.clientWidth*dpr;cv.height=cv.clientHeight*dpr;gl.viewport(0,0,cv.width,cv.height)}
+ size();addEventListener('resize',()=>{size();if(RM)draw(2)});
+ addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5},{passive:true});
+ function draw(t){mx+=(tx-mx)*.05;my+=(ty-my)*.05;for(let i=0;i<3;i++)cc[i]+=(GLC[i]-cc[i])*(RM?1:.08);gl.uniform2f(uR,cv.width,cv.height);gl.uniform1f(uT,t);gl.uniform2f(uM,mx,my);gl.uniform1f(uW,innerWidth>=980?1:0);gl.uniform3f(uC,cc[0],cc[1],cc[2]);gl.drawArrays(gl.TRIANGLES,0,3)}
+ function f(n){if(!vis){run=false;return}draw((n-t0)/1000);requestAnimationFrame(f)}
+ new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis&&!RM&&!run){run=true;requestAnimationFrame(f)}}).observe(cv);
+ if(RM){draw(2);sp.addEventListener('click',()=>setTimeout(()=>draw(2),0))}})();
+</script>
+</body>
+</html>
