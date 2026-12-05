@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Víctor Galindo · Compraventa de coches japoneses en Tavernes Blanques</title>
+<meta name="description" content="Víctor Galindo: compraventa de vehículos en Tavernes Blanques, especializada en marcas japonesas. Coches seleccionados, reacondicionados y revisados. Tel. 649 73 33 63.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f4f3f1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@700;900&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:oklch(96.2% .004 70);--bg-2:oklch(99.3% .002 70);--ink:oklch(17% .005 270);--ink-2:oklch(44% .008 270);--ink-3:oklch(62% .008 270);
+  --line:oklch(89% .006 70);--red:oklch(58% .21 30);--red-2:oklch(66% .19 35);--red-l:oklch(94% .03 30);--ok:oklch(64% .15 155);--wa:oklch(63% .15 150);
+  --night:oklch(16% .006 270);--night-2:oklch(23% .008 270);--night-line:oklch(31% .01 270);
+  --font-display:'Zen Kaku Gothic New',system-ui,sans-serif;--font-body:'Geist',system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);--max:1200px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{-webkit-text-size-adjust:100%}
+body{font:17px/1.55 var(--font-body);color:var(--ink);background:var(--bg);-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:10px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.demo-bar{position:relative;z-index:50;background:var(--ink);color:var(--bg);font-size:13px;text-align:center;padding:7px 14px}
+h1,h2,h3{font-family:var(--font-display);font-weight:900;letter-spacing:-.03em;line-height:1;overflow-wrap:break-word;min-width:0}
+h2{font-size:clamp(40px,8.4vw,92px)}
+h3{font-size:24px;font-weight:700;letter-spacing:-.02em;line-height:1.15}
+.k{font-size:14px;color:var(--ink-3);font-weight:500}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;font-weight:600;font-size:16px;border:0;cursor:pointer;transition:transform .12s var(--ease),background-color .2s var(--ease),box-shadow .2s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:19px;height:19px}
+.b-red{background:var(--red);color:#fff;box-shadow:0 12px 30px -12px var(--red)}
+.b-ink{background:var(--ink);color:var(--bg)}
+.b-wa{background:var(--wa);color:#fff}
+.b-glass{background:oklch(100% 0 0/.62);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+@media (hover:hover){.b-red:hover{background:var(--red-2)}.b-ink:hover{background:var(--red)}.b-glass:hover{background:#fff}}
+header{position:fixed;left:0;right:0;top:44px;z-index:40;transition:top .3s var(--ease)}
+header.up{top:10px}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:10px;height:60px;margin:0 12px;padding:0 8px 0 12px;border-radius:999px;background:oklch(100% 0 0/.64);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.8),0 10px 30px -20px oklch(25% .01 270/.5);max-width:var(--max);transition:background-color .3s var(--ease),color .3s var(--ease)}
+@media (min-width:1224px){.hd{margin:0 auto}}
+header.dark .hd{background:oklch(24% .01 270/.62);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.08);color:var(--bg)}
+.brand{display:flex;align-items:center;gap:10px}
+.sun{width:34px;height:34px;border-radius:50%;background:var(--red);display:grid;place-items:center;color:#fff;font:900 13px var(--font-display);letter-spacing:-.04em}
+.brand b{font:900 17px/1 var(--font-display);letter-spacing:-.02em;display:block}
+.brand small{display:block;font-size:12px;opacity:.6;margin-top:3px}
+.hd nav{display:none;gap:4px}
+.hd nav a{padding:8px 14px;border-radius:999px;font-size:15px;opacity:.75;transition:opacity .2s var(--ease),background-color .2s var(--ease)}
+@media (hover:hover){.hd nav a:hover{opacity:1;background:oklch(50% .01 270/.1)}}
+.hd .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media (min-width:980px){.hd nav{display:flex}}
+@media (max-width:420px){.hd .btn span{display:none}.hd .btn{padding:0 14px}}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:130px 0 40px;overflow:hidden}
+#gl{position:absolute;inset:0;width:100%;height:100%}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:26%;background:linear-gradient(transparent,var(--bg));pointer-events:none}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:oklch(100% 0 0/.68);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.9);font-size:14px;font-weight:600}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--red)}
+.hero h1{font-size:clamp(54px,13vw,148px);max-width:10ch}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln span{display:block;animation:up 1s var(--ease) both}
+.hero h1 .ln:nth-child(2) span{animation-delay:.09s}
+.hero h1 em{font-style:normal;color:var(--red)}
+@keyframes up{from{transform:translateY(110%)}}
+.hb{display:grid;gap:22px;margin-top:22px;align-items:end}
+.hb p{font-size:19px;color:var(--ink-2);max-width:32ch;line-height:1.45}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+@media (min-width:980px){.hb{grid-template-columns:minmax(0,1fr) auto}}
+section.pad{padding:90px 0}
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px;margin-bottom:30px}
+.sh p{font-size:18px;color:var(--ink-2);max-width:38ch}
+/* buscador */
+.fd{display:grid;gap:14px}
+@media (min-width:980px){.fd{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}}
+.fbox{border-radius:28px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);padding:24px;display:grid;gap:22px}
+.grp h3{font-size:18px;margin-bottom:10px}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.ops button{min-height:46px;padding:0 18px;border-radius:999px;border:0;box-shadow:inset 0 0 0 1px var(--line);background:var(--bg);font-weight:600;font-size:15px;cursor:pointer;transition:background-color .2s var(--ease),color .2s var(--ease),transform .12s var(--ease)}
+.ops button:active{transform:scale(.96)}
+.ops button[aria-pressed=true]{background:var(--ink);color:var(--bg);box-shadow:none}
+.rng{display:grid;gap:8px}
+.rng output{font:900 36px/1 var(--font-display);letter-spacing:-.03em}
+.rng input{width:100%;accent-color:var(--red)}
+.msg{border-radius:28px;background:var(--night);color:var(--bg);padding:24px;display:flex;flex-direction:column;gap:16px;justify-content:space-between}
+.msg .k{color:oklch(66% .01 270)}
+.bub{align-self:flex-end;max-width:92%;background:oklch(40% .08 150);color:#fff;border-radius:18px 18px 4px 18px;padding:14px 16px;font-size:16px;line-height:1.45;box-shadow:0 10px 30px -14px oklch(30% .1 150)}
+.msg .btn{align-self:stretch}
+/* proceso */
+.steps{display:grid;gap:10px}
+@media (min-width:980px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.st{border-radius:26px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);padding:24px;min-height:260px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;position:relative;overflow:hidden}
+.st .n{font:900 120px/.8 var(--font-display);color:var(--red-l);position:absolute;right:14px;top:10px;letter-spacing:-.05em}
+.st h3{font-size:clamp(28px,3.4vw,40px);font-weight:900;letter-spacing:-.03em;position:relative}
+.st p{color:var(--ink-2);position:relative}
+.st .ck{display:flex;gap:8px;flex-wrap:wrap;position:relative}
+.st .ck span{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:var(--bg);box-shadow:inset 0 0 0 1px var(--line);font-size:14px}
+.st .ck span::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--ok) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/10px no-repeat;transform:scale(0);transition:transform .4s cubic-bezier(.34,1.5,.64,1)}
+.st.in .ck span::before{transform:scale(1)}
+.st .ck span:nth-child(2)::before{transition-delay:.12s}.st .ck span:nth-child(3)::before{transition-delay:.24s}
+/* noche */
+.fuse{height:200px;background:linear-gradient(var(--bg),var(--night))}
+.night{background:var(--night);color:var(--bg);padding:20px 0 100px}
+.night h2{color:var(--bg)}
+.night .k{color:oklch(66% .01 270)}
+.night .lead{color:oklch(78% .01 270);font-size:19px;max-width:40ch;margin-top:18px}
+.sell{display:grid;gap:24px;align-items:center}
+@media (min-width:980px){.sell{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px}}
+.marks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--night-line);border-radius:24px;overflow:hidden;box-shadow:inset 0 0 0 1px var(--night-line)}
+@media (min-width:760px){.marks{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.marks span{background:var(--night);padding:20px 16px;font:700 18px var(--font-display);letter-spacing:-.01em;transition:background-color .25s var(--ease),color .25s var(--ease)}
+@media (hover:hover){.marks span:hover{background:var(--red);color:#fff}}
+.rate{display:flex;align-items:baseline;gap:14px;margin-top:70px;flex-wrap:wrap}
+.rate b{font:900 clamp(100px,22vw,220px)/.8 var(--font-display);letter-spacing:-.05em;background:linear-gradient(180deg,var(--bg) 40%,var(--red-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.rate span{color:oklch(78% .01 270);font-size:18px}
+/* contacto */
+.tel{display:block;font:900 clamp(52px,13vw,160px)/.92 var(--font-display);letter-spacing:-.05em;margin:14px 0 30px;transition:color .3s var(--ease)}
+@media (hover:hover){.tel:hover{color:var(--red)}}
+.cg{display:grid;gap:12px}
+@media (min-width:980px){.cg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cc{border-radius:24px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);padding:22px;display:flex;flex-direction:column;gap:14px}
+.cc b{font-size:18px}
+form{display:grid;gap:10px}
+input,select{width:100%;font:16px var(--font-body);padding:14px 16px;border-radius:14px;border:0;box-shadow:inset 0 0 0 1px var(--line);background:var(--bg);color:var(--ink)}
+input:focus-visible,select:focus-visible{outline:none;box-shadow:inset 0 0 0 2px var(--red)}
+.ok{display:none;color:var(--ok);font-weight:600}
+footer{padding:30px 0 120px;font-size:14px;color:var(--ink-3)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.dock{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:6px;padding:6px;border-radius:999px;background:oklch(18% .01 270/.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 20px 40px -16px oklch(10% .01 270/.6);transition:transform .4s var(--ease),opacity .3s var(--ease);opacity:0;transform:translate(-50%,140%)}
+.dock.show{opacity:1;transform:translateX(-50%)}
+.dock a{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;color:#fff;font-weight:600;font-size:15px;white-space:nowrap;transition:transform .12s var(--ease)}
+.dock a:active{transform:scale(.95)}
+.dock a:first-child{background:oklch(100% 0 0/.12)}.dock a:last-child{background:var(--wa)}
+.dock svg{width:18px;height:18px}
+@media (min-width:980px){.dock{display:none}footer{padding-bottom:30px}}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.dock{opacity:1;transform:translateX(-50%)}.st .ck span::before{transform:scale(1)}}
+</style>
+</head>
+<body>
+<div class="demo-bar">Propuesta de rediseño preparada por MejoraPaginas · Demo no oficial</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+</svg>
+
+<header id="hdr"><div class="hd">
+ <a class="brand" href="#inicio"><span class="sun" aria-hidden="true">VG</span><span><b>Víctor Galindo</b><small>Coches japoneses · Tavernes Blanques</small></span></a>
+ <nav aria-label="Principal"><a href="#busco">Busco coche</a><a href="#revision">Cómo los revisamos</a><a href="#vender">Vender el mío</a><a href="#contacto">Contacto</a></nav>
+ <a class="btn b-wa" href="https://wa.me/34649733363?text=Hola%20V%C3%ADctor%2C%20estoy%20buscando%20coche" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span>WhatsApp</span></a>
+</div></header>
+
+<main id="inicio">
+<section class="hero" aria-label="Portada">
+ <canvas id="gl" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <div class="chips"><span class="chip"><i></i>Compraventa</span><span class="chip"><i></i>Marcas japonesas</span></div>
+  <h1><span class="ln"><span>Coches japoneses,</span></span><span class="ln"><span><em>revisados.</em></span></span></h1>
+  <div class="hb">
+   <p>Vehículos seleccionados, reacondicionados y revisados, en Tavernes Blanques.</p>
+   <div class="cta"><a class="btn b-red" href="#busco">Busco coche</a><a class="btn b-glass" href="#vender">Quiero vender el mío</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="pad" id="busco" style="padding-top:30px"><div class="wrap">
+ <div class="sh"><h2>¿Qué coche buscas?</h2><p>Elige y mándaselo a Víctor por WhatsApp: él te dice qué tiene.</p></div>
+ <div class="fd">
+  <div class="fbox rv">
+   <div class="grp"><h3>Tipo de coche</h3><div class="ops" data-g="tipo"><button type="button" aria-pressed="true">Utilitario</button><button type="button" aria-pressed="false">Berlina</button><button type="button" aria-pressed="false">SUV</button><button type="button" aria-pressed="false">4x4</button><button type="button" aria-pressed="false">Deportivo</button><button type="button" aria-pressed="false">Monovolumen</button></div></div>
+   <div class="grp"><h3>Marca</h3><div class="ops" data-g="marca"><button type="button" aria-pressed="true">Me da igual</button><button type="button" aria-pressed="false">Toyota</button><button type="button" aria-pressed="false">Honda</button><button type="button" aria-pressed="false">Mazda</button><button type="button" aria-pressed="false">Nissan</button><button type="button" aria-pressed="false">Subaru</button><button type="button" aria-pressed="false">Mitsubishi</button><button type="button" aria-pressed="false">Suzuki</button><button type="button" aria-pressed="false">Lexus</button></div></div>
+   <div class="grp rng"><h3>Presupuesto máximo</h3><output id="out">15.000 €</output><input type="range" id="pre" min="3000" max="40000" step="1000" value="15000" aria-label="Presupuesto máximo"></div>
+  </div>
+  <div class="msg rv"><span class="k">Tu mensaje para Víctor</span><p class="bub" id="bub"></p><a class="btn b-wa" id="send" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Enviar por WhatsApp</a></div>
+ </div>
+</div></section>
+
+<section class="pad" id="revision" style="padding-top:20px"><div class="wrap">
+ <div class="sh"><h2>Cada coche, revisado.</h2><p>Antes de llegar a tus manos, pasa por tres pasos.</p></div>
+ <div class="steps">
+  <div class="st rv"><span class="n">1</span><h3>Seleccionado</h3><p>Solo entran coches que merecen la pena.</p><div class="ck"><span>Elegido</span><span>Comprobado</span></div></div>
+  <div class="st rv"><span class="n">2</span><h3>Reacondicionado</h3><p>Se pone a punto lo que haga falta.</p><div class="ck"><span>Puesto a punto</span><span>Limpio</span></div></div>
+  <div class="st rv"><span class="n">3</span><h3>Revisado</h3><p>Revisado con cuidado para que lo disfrutes sin sorpresas.</p><div class="ck"><span>Revisado</span><span>Listo</span><span>Tuyo</span></div></div>
+ </div>
+</div></section>
+
+<div class="fuse" aria-hidden="true"></div>
+<section class="night" id="vender"><div class="wrap">
+ <div class="sell">
+  <div class="rv"><span class="k">Compraventa</span><h2>¿Vendes tu coche?</h2><p class="lead">Si tienes un japonés que ya no usas, mándale a Víctor unas fotos y los datos por WhatsApp y te dice qué te ofrece.</p>
+   <a class="btn b-wa" style="margin-top:24px" href="https://wa.me/34649733363?text=Hola%20V%C3%ADctor%2C%20quiero%20vender%20mi%20coche.%20Te%20mando%20fotos%3A%20marca%2C%20modelo%2C%20a%C3%B1o%20y%20kil%C3%B3metros..." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Mandar fotos de mi coche</a></div>
+  <div class="marks rv" aria-label="Marcas japonesas"><span>Toyota</span><span>Honda</span><span>Mazda</span><span>Nissan</span><span>Subaru</span><span>Mitsubishi</span><span>Suzuki</span><span>Lexus</span></div>
+ </div>
+ <div class="rate rv"><b>5,0</b><span>en Google · lo que dicen sus clientes</span></div>
+</div></section>
+
+<section class="pad" id="contacto"><div class="wrap">
+ <span class="k">Llama o escribe a Víctor</span>
+ <a class="tel" href="https://wa.me/34649733363?text=Hola%20V%C3%ADctor%2C%20estoy%20buscando%20coche" target="_blank" rel="noopener">649 73 33 63</a>
+ <div class="cg">
+  <div class="cc"><span class="k">Dónde estamos</span><b>Carrer Cardenal Benlloch, 2, 46016 Tavernes Blanques (Valencia)</b><a class="btn b-glass" href="https://maps.google.com/?q=Carrer+Cardenal+Benlloch+2+Tavernes+Blanques" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Cómo llegar</a></div>
+  <div class="cc"><span class="k">Contacto</span><b>Teléfono y WhatsApp: 649 73 33 63</b><a class="btn b-wa" href="https://wa.me/34649733363?text=Hola%20V%C3%ADctor%2C%20estoy%20buscando%20coche" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a><a class="btn b-glass" href="tel:+34649733363"><svg><use href="#tel"/></svg>Llamar</a></div>
+  <div class="cc"><span class="k">Te llamamos</span><form id="f" novalidate><input placeholder="Tu nombre" aria-label="Nombre" autocomplete="name"><input type="tel" inputmode="tel" placeholder="Tu teléfono" aria-label="Teléfono" autocomplete="tel"><select aria-label="Motivo"><option>Busco coche</option><option>Quiero vender el mío</option><option>Otra consulta</option></select><button class="btn b-ink" type="submit">Enviar</button><p class="ok" id="ok" role="status">Mensaje enviado (demo)</p></form></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Víctor Galindo · Tavernes Blanques</span><span>Compraventa de vehículos japoneses</span></div></footer>
+<nav class="dock" aria-label="Contacto rápido"><a href="tel:+34649733363"><svg><use href="#tel"/></svg>Llamar</a><a href="https://wa.me/34649733363?text=Hola%20V%C3%ADctor%2C%20estoy%20buscando%20coche" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a></nav>
+
+<script>
+document.documentElement.classList.add('js');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* buscador: compone el mensaje de WhatsApp */
+const S={tipo:'Utilitario',marca:'Me da igual'},pre=document.getElementById('pre'),out=document.getElementById('out'),bub=document.getElementById('bub'),send=document.getElementById('send');
+const eur=n=>n.toLocaleString('es-ES')+' €';
+function compose(){const m=S.marca==='Me da igual'?'de cualquier marca japonesa':S.marca;const t=`Hola Víctor, busco un ${S.tipo.toLowerCase()} ${m} por hasta ${eur(+pre.value)}. ¿Qué tienes?`;
+ out.textContent=eur(+pre.value);bub.textContent=t;send.href='https://wa.me/34649733363?text='+encodeURIComponent(t)}
+document.querySelectorAll('.ops').forEach(g=>g.querySelectorAll('button').forEach(b=>b.onclick=()=>{S[g.dataset.g]=b.textContent;g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));compose()}));
+pre.oninput=compose;compose();
+/* cabecera y barra */
+const hdr=document.getElementById('hdr'),dock=document.querySelector('.dock'),night=document.getElementById('vender');
+function onS(){hdr.classList.toggle('up',scrollY>30);dock.classList.toggle('show',scrollY>innerHeight*.55);const b=night.getBoundingClientRect();hdr.classList.toggle('dark',b.top<60&&b.bottom>60)}
+addEventListener('scroll',onS,{passive:true});onS();
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.2});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.getElementById('f').onsubmit=e=>{e.preventDefault();document.getElementById('ok').style.display='block'};
+/* portada 3D: un sol rojo de cristal con un anillo cromado que lo rodea, girando en vivo con WebGL */
+(function(){const cv=document.getElementById('gl'),gl=cv.getContext('webgl',{antialias:false,alpha:true,premultipliedAlpha:false});
+ if(!gl){cv.remove();return}
+ const VS='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+ const FS=`precision highp float;uniform vec2 R;uniform float T;uniform vec2 M;uniform float W;
+ mat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
+ vec2 map(vec3 p){p.xz*=rot(M.x*.6);p.yz*=rot(M.y*.4);
+  vec3 q=p;q.xz*=rot(T*.25);float disc=max(length(q.xy)-1.15,abs(q.z)-.12)-.05;
+  vec3 r=p;r.yz*=rot(1.15+.12*sin(T*.4));r.xy*=rot(T*.5);float ring=length(vec2(length(r.xz)-1.75,r.y))-.06;
+  vec3 r2=p;r2.xy*=rot(.5);r2.yz*=rot(1.35);r2.xz*=rot(-T*.35);float ring2=length(vec2(length(r2.xz)-2.1,r2.y))-.025;
+  vec2 res=vec2(disc,0.);float rr=min(ring,ring2);if(rr<res.x)res=vec2(rr,1.);return res;}
+ vec3 nor(vec3 p){vec2 e=vec2(.0015,0.);return normalize(vec3(map(p+e.xyy).x-map(p-e.xyy).x,map(p+e.yxy).x-map(p-e.yxy).x,map(p+e.yyx).x-map(p-e.yyx).x));}
+ vec3 env(vec3 d){float y=d.y*.5+.5;vec3 c=mix(vec3(.9,.9,.9),vec3(.99,.99,.985),y);float a=atan(d.x,d.z);
+  c-=vec3(.5)*smoothstep(.9,.99,sin(a*3.+.6))*smoothstep(-.3,.4,d.y);
+  c=mix(c,vec3(.85,.15,.1),smoothstep(.9,1.,sin(a*2.-1.2))*.6);c+=vec3(.15)*smoothstep(.98,1.,d.y);return c;}
+ void main(){vec2 uv=(gl_FragCoord.xy-.5*R)/min(R.x,R.y);uv.x-=W*.36+(1.-W)*.04;uv.y-=(1.-W)*.48+W*.06;
+  vec3 ro=vec3(0.,0.,6.+(1.-W)*1.2+W*3.),rd=normalize(vec3(uv,-1.8));float t=0.;vec2 h;bool hit=false;
+  for(int i=0;i<90;i++){h=map(ro+rd*t);if(h.x<.001){hit=true;break;}t+=h.x*.9;if(t>13.)break;}
+  if(!hit){gl_FragColor=vec4(0.);return;}
+  vec3 p=ro+rd*t,n=nor(p);float fr=pow(1.-max(dot(n,-rd),0.),3.);vec3 rf=env(reflect(rd,n));vec3 col;
+  if(h.y<.5){vec3 rr=vec3(env(refract(rd,n,.64)).r,env(refract(rd,n,.66)).g,env(refract(rd,n,.68)).b);col=mix(rr*vec3(1.1,.35,.25),rf,.2+.8*fr);col=mix(col,vec3(.7,.08,.05),.35);}
+  else{col=rf*vec3(.92,.93,.95)*(.7+.3*fr);}
+  gl_FragColor=vec4(col,1.);}`;
+ function mk(t,s){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o}
+ const pr=gl.createProgram();gl.attachShader(pr,mk(gl.VERTEX_SHADER,VS));gl.attachShader(pr,mk(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);
+ if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){cv.remove();return}
+ gl.useProgram(pr);const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+ const lp=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);
+ const uR=gl.getUniformLocation(pr,'R'),uT=gl.getUniformLocation(pr,'T'),uM=gl.getUniformLocation(pr,'M'),uW=gl.getUniformLocation(pr,'W');
+ let mx=0,my=0,tx=0,ty=0,vis=true,run=false;const t0=performance.now();
+ function size(){const dpr=Math.min(devicePixelRatio||1,innerWidth<700?1.5:1.25);cv.width=cv.clientWidth*dpr;cv.height=cv.clientHeight*dpr;gl.viewport(0,0,cv.width,cv.height)}
+ size();addEventListener('resize',()=>{size();if(RM)draw(2)});
+ addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5},{passive:true});
+ function draw(t){mx+=(tx-mx)*.05;my+=(ty-my)*.05;gl.uniform2f(uR,cv.width,cv.height);gl.uniform1f(uT,t);gl.uniform2f(uM,mx,my);gl.uniform1f(uW,innerWidth>=980?1:0);gl.drawArrays(gl.TRIANGLES,0,3)}
+ function f(n){if(!vis){run=false;return}draw((n-t0)/1000);requestAnimationFrame(f)}
+ new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis&&!RM&&!run){run=true;requestAnimationFrame(f)}}).observe(cv);
+ if(RM)draw(2)})();
+</script>
+</body>
+</html>
