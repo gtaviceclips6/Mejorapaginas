@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Brionys Barber Studio · Barbería en Benicalap, Valencia: fades, diseños y trenzas</title>
+<meta name="description" content="Brionys Barber Studio, barbería en Benicalap (Valencia): cortes modernos, fades, diseños y trenzas. Plaça Nova de l'Església, 4. Tel. 656 34 13 09.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0f0f12">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --dark:oklch(14% .005 280);--dark-2:oklch(20% .008 280);--dark-line:oklch(30% .01 280);
+  --bg:oklch(96.5% .005 250);--bg-2:oklch(99.5% .002 250);--ink:oklch(20% .01 250);--ink-2:oklch(44% .015 250);--ink-3:oklch(60% .012 250);
+  --line:oklch(89% .008 250);--blue:oklch(60% .26 345);--water:oklch(88% .2 125);--wa:oklch(63% .15 150);--chrome:oklch(90% .005 250);
+  --font-display:'Barlow Condensed',Impact,sans-serif;--font-body:'Barlow',system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);--max:1200px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{-webkit-text-size-adjust:100%}
+body{font:17px/1.6 var(--font-body);color:var(--ink);background:var(--bg);-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--water);outline-offset:3px;border-radius:10px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.demo-bar{position:relative;z-index:50;background:var(--bg);color:var(--ink);font-size:13px;text-align:center;padding:7px 14px}
+h1,h2,h3{font-family:var(--font-display);font-weight:900;letter-spacing:-.01em;line-height:.9;text-transform:none;overflow-wrap:break-word;min-width:0}
+h2{font-size:clamp(52px,10vw,120px)}
+.k{font-size:14px;color:var(--ink-3);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;font-weight:700;font-size:16px;border:0;cursor:pointer;transition:transform .12s var(--ease),background-color .2s var(--ease),box-shadow .2s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:19px;height:19px}
+.b-wa{background:var(--wa);color:#fff}
+.b-white{background:#fff;color:var(--ink)}
+.b-ghost{background:oklch(100% 0 0/.08);color:#fff;box-shadow:inset 0 0 0 1px oklch(100% 0 0/.18);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.b-ink{background:var(--ink);color:#fff}
+@media (hover:hover){.b-white:hover{background:var(--chrome)}.b-ghost:hover{background:oklch(100% 0 0/.16)}.b-ink:hover{background:var(--blue)}}
+header{position:fixed;left:0;right:0;top:44px;z-index:40;transition:top .3s var(--ease)}
+header.up{top:10px}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:10px;height:60px;margin:0 12px;padding:0 8px 0 16px;border-radius:999px;background:oklch(22% .01 250/.6);color:#fff;backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.1);max-width:var(--max);transition:background-color .3s var(--ease),color .3s var(--ease)}
+@media (min-width:1224px){.hd{margin:0 auto}}
+header.light .hd{background:oklch(100% 0 0/.66);color:var(--ink);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.8),0 10px 30px -20px oklch(20% .01 250/.5)}
+.brand{display:flex;align-items:center;gap:10px}
+.brand svg{width:30px;height:30px}
+.brand b{font:900 24px/1 var(--font-display);display:block;letter-spacing:.01em}
+.brand small{display:block;font-size:12px;opacity:.65;margin-top:1px}
+.hd nav{display:none;gap:4px}
+.hd nav a{padding:8px 14px;border-radius:999px;font-size:15px;opacity:.75;transition:opacity .2s var(--ease),background-color .2s var(--ease)}
+@media (hover:hover){.hd nav a:hover{opacity:1;background:oklch(60% .01 250/.15)}}
+.hd .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media (min-width:980px){.hd nav{display:flex}}
+@media (max-width:420px){.hd .btn span{display:none}.hd .btn{padding:0 14px}}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:130px 0 40px;overflow:hidden;background:radial-gradient(60% 50% at 70% 35%,oklch(26% .02 250),var(--dark) 70%);color:#fff}
+#gl{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:oklch(100% 0 0/.08);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.16);font-size:14px;font-weight:600}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--water)}
+.hero h1{font-size:clamp(76px,19vw,210px);max-width:8ch}
+.hero h1 .ln{display:block;overflow:hidden;padding-top:.04em}
+.hero h1 .ln span{display:block;animation:up 1.1s var(--ease) both}
+.hero h1 .ln:nth-child(2) span{animation-delay:.1s}
+.hero h1 em{font-style:normal;color:var(--water)}
+@keyframes up{from{transform:translateY(110%)}}
+.hb{display:grid;gap:22px;margin-top:18px;align-items:end}
+.hb p{font-size:19px;color:oklch(82% .01 250);max-width:34ch;line-height:1.5}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+@media (min-width:980px){.hb{grid-template-columns:minmax(0,1fr) auto}}
+.fuse{height:160px;background:linear-gradient(var(--dark),var(--bg))}
+.hex{position:absolute;inset:0;opacity:.16;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='97' viewBox='0 0 84 97'%3E%3Cpath d='M42 2 80 24v48L42 95 4 72V24z' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E");background-size:84px 97px;mask-image:linear-gradient(#000,transparent 70%);-webkit-mask-image:linear-gradient(#000,transparent 70%)}
+.svc{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.svc span{padding:12px 20px;border-radius:999px;font:800 clamp(24px,3vw,34px)/1 var(--font-display);background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line)}
+.svc span:nth-child(4){background:var(--ink);color:var(--water)}
+.local{border-radius:30px;overflow:hidden;position:relative}
+.local img{width:100%;aspect-ratio:4/5;object-fit:cover}
+@media (min-width:980px){.local img{aspect-ratio:16/10}}
+section.pad{padding:90px 0}
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px;margin-bottom:30px}
+.sh p{font-size:18px;color:var(--ink-2);max-width:38ch}
+/* dos caminos */
+.two{display:grid;gap:12px}
+@media (min-width:980px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.way{border-radius:30px;padding:28px;min-height:340px;display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden}
+.way.u{background:var(--dark);color:#fff}
+.way.r{background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line)}
+.way h3{font-size:clamp(50px,6vw,76px)}
+.way p{max-width:34ch;flex:1}
+.way.u p{color:oklch(80% .01 250)}.way.r p{color:var(--ink-2)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{padding:7px 13px;border-radius:999px;font-size:14px;font-weight:600}
+.way.u .tags span{background:oklch(100% 0 0/.08)}.way.r .tags span{box-shadow:inset 0 0 0 1px var(--line)}
+/* lookbook */
+.look{display:grid;gap:18px}
+@media (min-width:980px){.look{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:50px;align-items:center}}
+.styles{display:grid;gap:6px;margin:24px 0}
+.sty{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:64px;padding:0 20px;border-radius:18px;border:0;cursor:pointer;background:none;box-shadow:inset 0 -1px 0 var(--line);text-align:left;font:800 clamp(30px,3.6vw,42px)/1 var(--font-display);color:var(--ink-3);transition:background-color .2s var(--ease),color .2s var(--ease)}
+.sty small{font:500 14px/1.2 var(--font-body);color:var(--ink-3)}
+.sty[aria-pressed=true]{background:var(--ink);color:#fff;box-shadow:none}
+.sty[aria-pressed=true] small{color:oklch(78% .01 250)}
+@media (hover:hover){.sty:hover{color:var(--ink)}.sty[aria-pressed=true]:hover{color:#fff}}
+.frame{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:4/5;background:var(--line);box-shadow:0 40px 80px -50px oklch(20% .02 250/.6)}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .5s var(--ease),transform .9s var(--ease)}
+.frame img.on{opacity:1;transform:none}
+.frame figcaption{position:absolute;left:14px;bottom:14px;padding:7px 14px;border-radius:999px;background:oklch(100% 0 0/.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-size:14px;font-weight:600;z-index:2}
+.note{font-size:13px;color:var(--ink-3)}
+/* tira */
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:70%;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 20px 6px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip img{scroll-snap-align:center;border-radius:24px;width:100%;aspect-ratio:3/4;object-fit:cover}
+@media (min-width:980px){.strip{grid-auto-flow:row;grid-template-columns:repeat(4,minmax(0,1fr));max-width:var(--max);margin:0 auto;overflow:visible}}
+/* noche contacto */
+.night{background:var(--dark);color:#fff;padding:100px 0 110px}
+.night .k{color:oklch(70% .01 250)}
+.tel{display:block;white-space:nowrap;font:900 clamp(60px,16vw,220px)/.85 var(--font-display);letter-spacing:-.01em;margin:14px 0 34px;transition:color .3s var(--ease)}
+@media (hover:hover){.tel:hover{color:var(--water)}}
+.cg{display:grid;gap:12px}
+@media (min-width:980px){.cg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cc{border-radius:24px;background:var(--dark-2);padding:22px;display:flex;flex-direction:column;gap:14px}
+.cc b{font-size:18px}
+.cc img{border-radius:16px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.gap{padding:10px 14px;border-radius:14px;background:oklch(100% 0 0/.05);box-shadow:inset 0 0 0 1px var(--dark-line);font-size:15px;color:oklch(78% .01 250)}
+form{display:grid;gap:10px}
+input,select{width:100%;font:16px var(--font-body);padding:14px 16px;border-radius:14px;border:0;box-shadow:inset 0 0 0 1px var(--dark-line);background:var(--dark);color:#fff}
+input::placeholder{color:oklch(65% .01 250)}
+input:focus-visible,select:focus-visible{outline:none;box-shadow:inset 0 0 0 2px var(--water)}
+.ok{display:none;color:var(--wa);font-weight:700}
+footer{background:var(--dark);color:oklch(62% .01 250);padding:24px 0 120px;font-size:14px;border-top:1px solid var(--dark-line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.dock{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:6px;padding:6px;border-radius:999px;background:oklch(20% .01 250/.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 20px 40px -16px oklch(5% .01 250/.6),inset 0 0 0 1px oklch(100% 0 0/.08);transition:transform .4s var(--ease),opacity .3s var(--ease);opacity:0;transform:translate(-50%,140%)}
+.dock.show{opacity:1;transform:translateX(-50%)}
+.dock a{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;color:#fff;font-weight:700;font-size:15px;white-space:nowrap;transition:transform .12s var(--ease)}
+.dock a:active{transform:scale(.95)}
+.dock a:first-child{background:oklch(100% 0 0/.12)}.dock a:last-child{background:var(--wa)}
+.dock svg{width:18px;height:18px}
+@media (min-width:980px){.dock{display:none}footer{padding-bottom:24px}}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.dock{opacity:1;transform:translateX(-50%)}.frame img{transform:none}}
+</style>
+<script src="/ph.js" defer></script>
+</head>
+<body>
+<div class="demo-bar">Propuesta de rediseño preparada por MejoraPaginas · Demo no oficial</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></symbol>
+ 
+ <symbol id="hexi" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M16 3 27 9.5v13L16 29 5 22.5v-13z"/><path d="M16 9v14M11 12l10 8M21 12l-10 8"/></symbol>
+</svg>
+
+<header id="hdr"><div class="hd">
+ <a class="brand" href="#inicio"><svg aria-hidden="true"><use href="#hexi"/></svg><span><b>BRIONYS</b><small>Barber Studio · Benicalap</small></span></a>
+ <nav aria-label="Principal"><a href="#trenzas">Trenzas</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a></nav>
+ <a class="btn b-wa" href="https://wa.me/34656341309?text=Hola%20Brionys%2C%20quiero%20pedir%20cita" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span>Pedir cita</span></a>
+</div></header>
+
+<main id="inicio">
+<section class="hero" aria-label="Portada">
+ <div class="hex" aria-hidden="true"></div>
+ <canvas id="gl" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <div class="chips"><span class="chip"><i></i>Fades</span><span class="chip"><i></i>Diseños</span><span class="chip"><i></i>Trenzas</span></div>
+  <h1><span class="ln"><span>Trenza a</span></span><span class="ln"><span><em>trenza.</em></span></span></h1>
+  <div class="hb">
+   <p>Barbería en Benicalap con técnica, precisión y estilo definido.</p>
+   <div class="cta"><a class="btn b-white" href="https://wa.me/34656341309?text=Hola%20Brionys%2C%20quiero%20pedir%20cita" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Pedir cita</a><a class="btn b-ghost" href="#trenzas">Ver trenzas</a></div>
+  </div>
+ </div>
+</section>
+<div class="fuse" aria-hidden="true"></div>
+
+<section class="pad" id="trenzas" style="padding-top:10px"><div class="wrap look">
+ <div class="rv">
+  <span class="k">Hechas en Brionys</span><h2>Elige tu diseño.</h2>
+  <div class="styles" role="group" aria-label="Diseños de trenzas">
+   <button class="sty" type="button" aria-pressed="true" data-i="0">Con dibujo<small>El símbolo del dólar</small></button>
+   <button class="sty" type="button" aria-pressed="false" data-i="1">Cruzadas<small>Diseño geométrico</small></button>
+   <button class="sty" type="button" aria-pressed="false" data-i="2">Laterales<small>En diagonal</small></button>
+  </div>
+  <a class="btn b-ink" id="ask" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Quiero este diseño</a>
+ </div>
+ <figure class="frame rv">
+  <img class="on" src="img/dolar.webp" alt="Trenzas pegadas formando el símbolo del dólar, vistas desde arriba" width="800" height="1045">
+  <img src="img/cruzado.webp" alt="Trenzas pegadas con un diseño geométrico cruzado" width="800" height="961" loading="lazy">
+  <img src="img/laterales.webp" alt="Trenzas pegadas en diagonal de lado a lado" width="800" height="903" loading="lazy">
+  <figcaption id="cap">Con dibujo</figcaption>
+ </figure>
+</div></section>
+
+<section class="pad" id="servicios" style="padding-top:10px"><div class="wrap">
+ <div class="sh"><h2>Lo nuestro.</h2><p>Cortes modernos, fades, diseños y trenzas, con el detalle de un estudio.</p></div>
+ <div class="svc"><span class="rv">Cortes modernos</span><span class="rv">Fades</span><span class="rv">Diseños</span><span class="rv">Trenzas</span></div>
+ <figure class="local rv" style="margin-top:30px"><img src="img/local.webp" alt="Interior de la barbería con techo de hexágonos de luz y sillones con capas de colores" width="800" height="1068" loading="lazy"></figure>
+</div></section>
+
+<section class="night" id="contacto"><div class="wrap">
+ <span class="k">Reserva tu silla</span>
+ <a class="tel" href="tel:+34656341309">656 34 13 09</a>
+ <div class="cg">
+  <div class="cc"><span class="k">Teléfono y WhatsApp</span><b>656 34 13 09</b><a class="btn b-wa" href="https://wa.me/34656341309?text=Hola%20Brionys%2C%20quiero%20pedir%20cita" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a><a class="btn b-ghost" href="tel:+34656341309"><svg><use href="#tel"/></svg>Llamar</a></div>
+  <div class="cc"><span class="k">El estudio</span><b>Plaça Nova de l'Església, 4 · Benicalap, 46025 València</b><a class="btn b-ghost" href="https://maps.google.com/?q=Brionys+Barber+Studio+Benicalap" target="_blank" rel="noopener">Cómo llegar</a><p class="gap">Aquí irá vuestro horario.</p></div>
+  <div class="cc"><span class="k">Te llamamos</span><form id="f" novalidate><input placeholder="Tu nombre" aria-label="Nombre" autocomplete="name"><input type="tel" inputmode="tel" placeholder="Tu teléfono" aria-label="Teléfono" autocomplete="tel"><select aria-label="Servicio"><option>Corte</option><option>Fade</option><option>Diseño</option><option>Trenzas</option></select><button class="btn b-white" type="submit">Enviar</button><p class="ok" id="ok" role="status">Mensaje enviado (demo)</p></form></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Brionys Barber Studio · Benicalap, València</span><span>Cortes modernos, fades, diseños y trenzas</span></div></footer>
+<nav class="dock" aria-label="Contacto rápido"><a href="tel:+34656341309"><svg><use href="#tel"/></svg>Llamar</a><a href="https://wa.me/34656341309?text=Hola%20Brionys%2C%20quiero%20pedir%20cita" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a></nav>
+
+<script>
+document.documentElement.classList.add('js');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=id=>document.getElementById(id);
+const imgs=document.querySelectorAll('.frame img'),cap=$('cap');
+function pick(b){const i=+b.dataset.i;document.querySelectorAll('.sty').forEach(o=>o.setAttribute('aria-pressed',o===b));imgs.forEach((im,j)=>im.classList.toggle('on',j===i));cap.textContent=b.firstChild.textContent;
+ $('ask').href='https://wa.me/34656341309?text='+encodeURIComponent('Hola Brionys, quiero cita para unas trenzas: '+b.firstChild.textContent.toLowerCase()+'.')}
+document.querySelectorAll('.sty').forEach(b=>b.onclick=()=>pick(b));pick(document.querySelector('.sty'));
+const hdr=$('hdr'),dock=document.querySelector('.dock'),hero=document.querySelector('.hero'),night=$('contacto');
+function onS(){hdr.classList.toggle('up',scrollY>30);dock.classList.toggle('show',scrollY>innerHeight*.55);const h=hero.getBoundingClientRect(),n=night.getBoundingClientRect();hdr.classList.toggle('light',h.bottom<60&&!(n.top<60&&n.bottom>60))}
+addEventListener('scroll',onS,{passive:true});onS();
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+$('f').onsubmit=e=>{e.preventDefault();$('ok').style.display='block'};
+/* portada 3D: una cabeza vista desde arriba a la que se le van haciendo las trenzas pegadas, fila a fila; dibujada en vivo con WebGL */
+(function(){const cv=$('gl'),gl=cv.getContext('webgl',{antialias:false,alpha:true,premultipliedAlpha:false});
+ if(!gl){cv.remove();return}
+ const VS='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+ const FS=`precision highp float;uniform vec2 R;uniform float T;uniform vec2 M;uniform float W;
+ mat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
+ float cyl(vec3 p,float h,float r){vec2 d=abs(vec2(length(p.xz),p.y))-vec2(r,h);return min(max(d.x,d.y),0.)+length(max(d,0.));}
+ float box(vec3 p,vec3 b){vec3 q=abs(p)-b;return length(max(q,0.))+min(max(q.x,max(q.y,q.z)),0.);}
+ float smin(float a,float b,float k){float h=clamp(.5+.5*(b-a)/k,0.,1.);return mix(b,a,h)-k*h*(1.-h);}
+ float PR(){float f=fract(T/8.);return smoothstep(.02,.75,f)*(1.-smoothstep(.9,1.,f));}
+ vec3 xf(vec3 p){p.xz*=rot(.35*sin(T*.25)+M.x*.9);p.yz*=rot(-1.2+M.y*.3);return p;}
+ float braid(vec3 q){float sp=.34;float wx=q.x+.09*sin(q.z*2.6);float id=floor(wx/sp+.5);float lx=wx-id*sp;
+  float tw=q.z*22.+id*1.7;float rr=.085+.025*sin(tw);
+  float prog=mix(1.35,-1.45,clamp(PR()*1.25-abs(id)*.06,0.,1.));
+  float on=step(prog,q.z)*step(abs(id),3.5)*step(-.15,q.y);
+  return mix(1.,abs(lx)-rr,on);}
+ vec2 map(vec3 p){vec3 q=xf(p);
+  float hd=(length(q/vec3(1.,1.08,1.25))-1.)*.95;
+  float cape=(length((q-vec3(0.,-1.15,-.35))/vec3(1.9,.55,1.5))-1.)*.5;
+  float br=braid(q);float d=hd-max(0.,-br)*1.6;
+  vec2 r=vec2(d,(br<0.&&hd<.2)?1.:0.);if(cape<r.x)r=vec2(cape,2.);return r;}
+ vec3 nor(vec3 p){vec2 e=vec2(.0015,0.);return normalize(vec3(map(p+e.xyy).x-map(p-e.xyy).x,map(p+e.yxy).x-map(p-e.yxy).x,map(p+e.yyx).x-map(p-e.yyx).x));}
+ vec3 env(vec3 r){float g=smoothstep(-.2,.8,r.y);vec3 c=mix(vec3(.03,.03,.04),vec3(.6,.62,.66),g);c+=vec3(1.)*smoothstep(.95,1.,dot(r,normalize(vec3(-.4,.7,.6))))*1.5;c+=vec3(.6,1.,.3)*smoothstep(.93,1.,dot(r,normalize(vec3(.9,.2,.3))))*.6;return c;}
+ void main(){vec2 uv=(gl_FragCoord.xy-.5*R)/min(R.x,R.y);uv.x-=W*.33;uv.y-=(1.-W)*.46+W*.08;
+  vec3 ro=vec3(0.,0.,6.2+(1.-W)*1.2+W*3.6),rd=normalize(vec3(uv,-1.8));float t=0.;vec2 h;bool hit=false;
+  for(int i=0;i<120;i++){h=map(ro+rd*t);if(h.x<.001){hit=true;break;}t+=h.x*.6;if(t>16.)break;}
+  if(!hit){gl_FragColor=vec4(0.);return;}
+  vec3 p=ro+rd*t,n=nor(p),q=xf(p),rf=env(reflect(rd,n));float fr=pow(1.-max(dot(n,-rd),0.),3.);vec3 col;float al=1.;
+  float dif=max(dot(n,normalize(vec3(-.4,.8,.5))),0.);
+  if(h.y>1.5){float sp=step(.985,fract(sin(dot(floor(q.xz*40.),vec2(12.9,78.2)))*43758.5));col=vec3(.04,.04,.05)*(.5+.5*dif)+vec3(.8)*sp*dif+rf*.05;}
+  else if(h.y>.5){float tw=.5+.5*sin(q.z*44.);col=vec3(.05,.04,.04)*(.4+.8*dif)+rf*.25*tw+vec3(.15)*fr;}
+  else{float hair=step(-.15,q.y);col=mix(vec3(.42,.27,.2),vec3(.16,.1,.07),hair*.5)*(.35+.7*dif)+rf*.08+fr*vec3(.6,1.,.3)*.15;}
+  gl_FragColor=vec4(col,al);}`;
+ function mk(t,s){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o}
+ const pr=gl.createProgram();gl.attachShader(pr,mk(gl.VERTEX_SHADER,VS));gl.attachShader(pr,mk(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);
+ if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){console.log(gl.getProgramInfoLog(pr));cv.remove();return}
+ gl.useProgram(pr);gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);const bf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+ const lp=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);
+ const U=x=>gl.getUniformLocation(pr,x),uR=U('R'),uT=U('T'),uM=U('M'),uW=U('W');
+ let mx=0,my=0,tx=0,ty=0,vis=true,run=false;const t0=performance.now();
+ function size(){const dpr=Math.min(devicePixelRatio||1,innerWidth<700?1.5:1.25);cv.width=cv.clientWidth*dpr;cv.height=cv.clientHeight*dpr;gl.viewport(0,0,cv.width,cv.height)}
+ size();addEventListener('resize',()=>{size();if(RM)draw(1.2)});
+ addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5},{passive:true});
+ function draw(t){mx+=(tx-mx)*.05;my+=(ty-my)*.05;gl.uniform2f(uR,cv.width,cv.height);gl.uniform1f(uT,t);gl.uniform2f(uM,mx,my);gl.uniform1f(uW,innerWidth>=980?1:0);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.drawArrays(gl.TRIANGLES,0,3)}
+ function f(x){if(!vis){run=false;return}draw((x-t0)/1000);requestAnimationFrame(f)}
+ new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis&&!RM&&!run){run=true;requestAnimationFrame(f)}}).observe(cv);
+ if(RM)draw(1.2)})();
+</script>
+</body>
+</html>
