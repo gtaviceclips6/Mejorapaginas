@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Red MejoraPaginas: negocios que se compran a precio coste · MejoraPaginas</title>
+<meta name="description" content="Red MejoraPaginas: entrad gratis, ofreced vuestro producto estrella a precio coste a otros socios y conseguid a precio coste los productos y servicios de toda la red.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--accent:#2445d4;--ink:#0f1b33;--muted:#55607a;--bg:#f5f7fc;--line:#e1e6f2;--ok:#1f8a5b;--warm:#e0662b}
+*{box-sizing:border-box;margin:0}body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:inherit}.wrap{max-width:1080px;margin:auto;padding:0 20px}
+header{background:#fff;border-bottom:1px solid var(--line)}.nav{display:flex;justify-content:space-between;align-items:center;height:62px}
+.logo{font-weight:800;text-decoration:none;font-size:19px}.logo span{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 20px;border-radius:12px;font-weight:700;text-decoration:none;font-size:15px;border:0;cursor:pointer;font-family:inherit}
+.b1{background:var(--accent);color:#fff}.b2{background:#fff;color:var(--accent);border:1.5px solid var(--accent)}.bok{background:var(--ok);color:#fff}
+.hero{padding:44px 20px 10px;display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center}
+.eyebrow{color:var(--accent);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+h1{font-size:clamp(30px,4.6vw,48px);line-height:1.1;margin:10px 0 14px}.lead{font-size:18px;color:var(--muted)}
+.ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.pill{display:inline-block;background:#1f8a5b1a;color:var(--ok);font-weight:700;font-size:13px;padding:5px 11px;border-radius:20px;margin-top:16px}
+section{padding:36px 0}h2{font-size:clamp(24px,3.4vw,32px);margin-bottom:18px}.sub{color:var(--muted);margin:-8px 0 20px;max-width:680px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px}
+.num{width:38px;height:38px;border-radius:12px;background:#2445d414;color:var(--accent);font-weight:800;display:grid;place-items:center;margin-bottom:12px}
+.card h3{font-size:18px;margin-bottom:6px}.card p{color:var(--muted);font-size:15px}
+.ex{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ex .card{padding:18px}.ex svg{width:38px;height:38px;stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:10px}
+.prices{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:820px}
+.pc{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:12px;position:relative}
+.pc.free{border:2px solid var(--ok)}.pc.top{border:2px solid var(--accent);box-shadow:0 18px 40px #2445d41f}
+.tag{position:absolute;top:-12px;left:20px;color:#fff;font-size:12px;font-weight:700;padding:4px 10px;border-radius:20px;background:var(--accent)}.free .tag{background:var(--ok)}
+.pc h3{font-size:19px}.big{font-size:38px;font-weight:800;line-height:1}.big small{font-size:15px;color:var(--muted);font-weight:600}
+.pc ul{list-style:none;padding:0;display:grid;gap:9px;font-size:15px}.pc li{display:flex;gap:8px}
+.pc li svg{flex:none;width:19px;height:19px;stroke:var(--ok);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;margin-top:2px}
+.pc li.no svg{stroke:#9aa6b8}.pc li.no{color:var(--muted)}
+.pc .btn{margin-top:auto}
+.note{background:#fff;border:1px dashed var(--accent);border-radius:16px;padding:16px 20px;color:var(--muted);max-width:820px}
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:900px}
+.rules div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:15px;color:var(--muted)}.rules b{color:var(--ink);display:block;margin-bottom:2px}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;max-width:820px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer}details p{color:var(--muted);margin-top:8px;font-size:15px}
+.fbox{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;display:grid;gap:14px;max-width:780px;position:relative}
+.fbox label{display:grid;gap:6px;font-weight:600;font-size:14px}.g2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fbox input,.fbox select,.fbox textarea{font:inherit;font-weight:400;padding:12px 13px;border:1.5px solid var(--line);border-radius:12px;background:#fff;width:100%}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:10px}.plans label{display:flex;flex-direction:row;gap:10px;align-items:center;font-weight:500;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px}
+.plans input{width:20px;height:20px;accent-color:var(--accent)}
+.ck{display:flex!important;flex-direction:row!important;gap:10px;align-items:flex-start;font-weight:500!important}.ck input{width:20px!important;height:20px;flex:none;accent-color:var(--accent);margin-top:2px}
+.st{font-weight:700;min-height:1.3em}.st.ok{color:var(--ok)}.st.err{color:#b4541b}
+footer{padding:30px 0;text-align:center;color:var(--muted);font-size:14px}
+/* ilustración de la red */
+.net{width:100%;max-width:420px;margin:auto;display:block}
+.net .link{stroke:#c9d3ec;stroke-width:2}.net .flow{stroke:var(--accent);stroke-width:2.5;stroke-dasharray:6 120;animation:flow 3s linear infinite}
+.net .node{animation:pulse 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes flow{to{stroke-dashoffset:-126}}@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@media (prefers-reduced-motion:reduce){.net .flow,.net .node{animation:none}}
+@media (max-width:820px){.hero,.steps,.prices,.rules,.g2{grid-template-columns:1fr}.ex{grid-template-columns:1fr 1fr}.plans{grid-template-columns:1fr}.hero{padding-top:28px}}
+</style>
+</head><body>
+<header><div class="wrap nav"><a class="logo" href="/">Mejora<span>Paginas</span></a><a class="btn b1" href="#unirse">Unirme gratis</a></div></header>
+
+<div class="wrap hero">
+  <div>
+    <p class="eyebrow">Red MejoraPaginas</p>
+    <h1>Negocios que se compran entre ellos a precio coste</h1>
+    <p class="lead">Ofreced vuestro producto o servicio estrella a precio coste a los socios de la red. A cambio, conseguís a precio coste lo que venden todos los demás: imprenta, reformas, gestoría, informática, hostelería y mucho más.</p>
+    <div class="ctas"><a class="btn b1" href="#unirse">Unirme gratis</a><a class="btn b2" href="#planes">Ver planes</a></div>
+    <span class="pill">Entrar en la red es gratis</span>
+  </div>
+  <svg class="net" viewBox="0 0 400 340" role="img" aria-label="Negocios conectados en una red">
+    <g>
+      <line class="link" x1="200" y1="170" x2="80" y2="70"/><line class="link" x1="200" y1="170" x2="320" y2="70"/><line class="link" x1="200" y1="170" x2="60" y2="230"/>
+      <line class="link" x1="200" y1="170" x2="340" y2="230"/><line class="link" x1="200" y1="170" x2="200" y2="300"/><line class="link" x1="80" y1="70" x2="320" y2="70"/>
+      <line class="link" x1="60" y1="230" x2="200" y2="300"/><line class="link" x1="340" y1="230" x2="200" y2="300"/><line class="link" x1="80" y1="70" x2="60" y2="230"/><line class="link" x1="320" y1="70" x2="340" y2="230"/>
+      <line class="flow" x1="80" y1="70" x2="200" y2="170"/><line class="flow" x1="320" y1="70" x2="200" y2="170" style="animation-delay:.6s"/>
+      <line class="flow" x1="200" y1="170" x2="60" y2="230" style="animation-delay:1.2s"/><line class="flow" x1="200" y1="170" x2="340" y2="230" style="animation-delay:1.8s"/>
+      <line class="flow" x1="200" y1="300" x2="200" y2="170" style="animation-delay:2.4s"/>
+    </g>
+    <g class="node"><circle cx="200" cy="170" r="42" fill="#2445d4"/><text x="200" y="166" text-anchor="middle" font-family="Inter,Arial" font-weight="800" font-size="13" fill="#fff">RED</text><text x="200" y="183" text-anchor="middle" font-family="Inter,Arial" font-weight="600" font-size="10" fill="#cfd8ff">a precio coste</text></g>
+    <g class="node" style="animation-delay:.3s"><circle cx="80" cy="70" r="30" fill="#fff" stroke="#2445d4" stroke-width="2.5"/><path d="M66 62h28v18H66zM70 62v-6h20v6M72 70h16" fill="none" stroke="#2445d4" stroke-width="2.2" stroke-linejoin="round"/></g>
+    <g class="node" style="animation-delay:.9s"><circle cx="320" cy="70" r="30" fill="#fff" stroke="#e0662b" stroke-width="2.5"/><path d="M306 82l14-24 14 24zM314 82v-8h12v8" fill="none" stroke="#e0662b" stroke-width="2.2" stroke-linejoin="round"/></g>
+    <g class="node" style="animation-delay:1.5s"><circle cx="60" cy="230" r="30" fill="#fff" stroke="#1f8a5b" stroke-width="2.5"/><rect x="46" y="218" width="28" height="20" rx="3" fill="none" stroke="#1f8a5b" stroke-width="2.2"/><path d="M42 242h36" stroke="#1f8a5b" stroke-width="2.2" stroke-linecap="round"/></g>
+    <g class="node" style="animation-delay:2.1s"><circle cx="340" cy="230" r="30" fill="#fff" stroke="#8a3fd1" stroke-width="2.5"/><path d="M328 222h24v18h-24zM334 222v-4h12v4M328 230h24" fill="none" stroke="#8a3fd1" stroke-width="2.2" stroke-linejoin="round"/></g>
+    <g class="node" style="animation-delay:2.7s"><circle cx="200" cy="300" r="30" fill="#fff" stroke="#c43b3b" stroke-width="2.5"/><path d="M188 296c0-8 24-8 24 0v10h-24zM186 306h28" fill="none" stroke="#c43b3b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </svg>
+</div>
+
+<section><div class="wrap">
+  <h2>Cómo funciona</h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><h3>Entráis en la red</h3><p>Os dais de alta gratis y elegís vuestro producto o servicio estrella.</p></div>
+    <div class="card"><div class="num">2</div><h3>Lo ofrecéis a precio coste</h3><p>Los demás socios os lo compran a precio coste. Ganáis clientes nuevos que, además, os recomiendan.</p></div>
+    <div class="card"><div class="num">3</div><h3>Compráis a precio coste</h3><p>Tenéis el catálogo de toda la red a precio coste. Ahorráis en lo que vuestro negocio necesita cada mes.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Qué podéis encontrar en la red</h2>
+  <p class="sub">El catálogo crece con cada negocio que entra. Estos son ejemplos del tipo de productos y servicios que buscamos.</p>
+  <div class="ex">
+    <div class="card"><svg viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 18H4v-7h16v7h-2M7 14h10v7H7z"/></svg><h3>Imprenta</h3><p>Tarjetas, cartelería y rotulación.</p></div>
+    <div class="card"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-6 7 6v11M10 21v-6h4v6"/></svg><h3>Reformas</h3><p>Pintura, obra y mantenimiento del local.</p></div>
+    <div class="card"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H4zM8 20h8M12 16v4"/></svg><h3>Informática</h3><p>Equipos, redes y soporte.</p></div>
+    <div class="card"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h7"/></svg><h3>Gestoría</h3><p>Asesoría fiscal, laboral y contable.</p></div>
+    <div class="card"><svg viewBox="0 0 24 24"><path d="M5 11h14l-1 9H6zM8 11V8a4 4 0 0 1 8 0v3"/></svg><h3>Comercio</h3><p>Material, uniformes y suministros.</p></div>
+    <div class="card"><svg viewBox="0 0 24 24"><path d="M3 13h3l2 5h8l2-5h3M6 13l2-6h8l2 6"/></svg><h3>Talleres</h3><p>Mantenimiento de vehículos de empresa.</p></div>
+    <div class="card"><svg viewBox="0 0 24 24"><path d="M7 3v8a3 3 0 0 0 6 0V3M10 3v18M17 3c-2 2-2 6 0 8v10"/></svg><h3>Hostelería</h3><p>Comidas de empresa y catering.</p></div>
+    <div class="card"><svg viewBox="0 0 24 24"><path d="M4 7h16v13H4zM9 7V4h6v3M4 12h16"/></svg><h3>Webs y robots</h3><p>Lo nuestro: webs y Pequerobots de MejoraPaginas.</p></div>
+  </div>
+</div></section>
+
+<section id="planes"><div class="wrap">
+  <h2>Planes</h2>
+  <div class="prices">
+    <div class="pc free"><span class="tag">Para empezar</span><h3>Socio gratis</h3><div class="big">0 €<small>/mes</small></div>
+      <ul>
+        <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Aparecéis en la red con vuestro producto estrella</li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Veis todo el catálogo de la red</li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Hasta 2 compras a precio coste al mes</li>
+        <li class="no"><svg viewBox="0 0 24 24"><path d="M7 12h10"/></svg>Sin mantenimiento ni Pequerobots</li>
+      </ul>
+      <a class="btn bok" href="#unirse" data-plan="gratis">Unirme gratis</a></div>
+    <div class="pc top"><span class="tag">El más completo</span><h3>Socio Potencia</h3><div class="big">29 €<small>/mes + IVA</small></div>
+      <ul>
+        <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Compras a precio coste sin límite</li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Mantenimiento de vuestra web: cambios de horarios, textos, fotos y precios</li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>3 Pequerobots a elegir (citas, reseñas, presupuestos…)</li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Vuestro producto, destacado en la red</li>
+      </ul>
+      <a class="btn b1" href="#unirse" data-plan="potencia">Quiero ser Socio Potencia</a></div>
+  </div>
+  <p class="note" style="margin-top:16px">¿Aún no tenéis web? Os la hacemos por 360 € + IVA, con 2 Pequerobots gratis, publicada al día siguiente del pago. Sin permanencia: podéis pasar de un plan a otro o daros de baja cuando queráis.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Normas de la red</h2>
+  <div class="rules">
+    <div><b>Todos aportan</b>Cada socio ofrece al menos un producto o servicio a precio coste. Sin eso no se puede comprar en la red.</div>
+    <div><b>Precio coste de verdad</b>Precio sin margen de beneficio. El IVA y el envío se pagan aparte, como en cualquier compra.</div>
+    <div><b>Para vuestro negocio</b>Lo que compráis en la red es para usarlo en vuestro negocio, no para revenderlo.</div>
+    <div><b>Cada uno pone sus límites</b>Cada socio puede fijar cuántas unidades ofrece al mes y en qué zona da servicio.</div>
+    <div><b>Empresas reales</b>Comprobamos que cada negocio existe antes de darlo de alta.</div>
+    <div><b>Opiniones entre socios</b>Tras cada compra, el socio puede valorar el trato recibido. Quien no cumple, sale de la red.</div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Preguntas frecuentes</h2>
+  <details><summary>¿Por qué iba a vender a precio coste?</summary><p>Porque ganáis clientes que no os habrían encontrado, y a cambio ahorráis en todo lo que compráis a los demás socios. Vosotros decidís qué producto ofrecéis y cuántas unidades.</p></details>
+  <details><summary>¿De verdad es gratis entrar?</summary><p>Sí. Con el plan gratis aparecéis en la red y podéis hacer hasta 2 compras a precio coste al mes. Si queréis compras sin límite, mantenimiento de la web y Pequerobots, está el plan Socio Potencia.</p></details>
+  <details><summary>¿En qué zonas funciona?</summary><p>En toda España. Los servicios presenciales dependen de la zona donde trabaje cada socio; los productos que se envían llegan a cualquier sitio.</p></details>
+  <details><summary>Acabamos de crear la empresa, ¿podemos entrar?</summary><p>Sí, y es cuando más os sirve: empezáis con proveedores a precio coste y con clientes desde el primer día.</p></details>
+</div></section>
+
+<section id="unirse"><div class="wrap">
+  <h2>Unirme a la Red MejoraPaginas</h2>
+  <form id="r-form" class="fbox">
+    <div class="g2">
+      <label>Vuestro nombre<input name="nombre" required autocomplete="name"></label>
+      <label>Nombre del negocio<input name="negocio" required></label>
+      <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      <label>Teléfono<input name="telefono" type="tel" autocomplete="tel"></label>
+      <label>Sector<input name="sector" placeholder="Ej.: imprenta, reformas, peluquería" required></label>
+      <label>Pueblo o ciudad<input name="pueblo" required></label>
+    </div>
+    <label>¿Qué producto o servicio ofreceríais a precio coste?<textarea name="producto" rows="3" required placeholder="Ej.: tarjetas de visita, revisión del coche, limpieza del local…"></textarea></label>
+    <label>Vuestra web (si tenéis)<input name="web" placeholder="www.vuestronegocio.es"></label>
+    <p style="font-weight:700">Plan</p>
+    <div class="plans"><label><input type="radio" name="plan" value="gratis" checked> Socio gratis · 0 €</label><label><input type="radio" name="plan" value="potencia"> Socio Potencia · 29 €/mes + IVA</label></div>
+    <label class="ck"><input type="checkbox" name="normas" required> Acepto las normas de la red y que me contactéis para darme de alta.</label>
+    <input name="empresa-web" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+    <button class="btn b1" type="submit">Enviar solicitud</button>
+    <p class="st" id="r-st" role="status"></p>
+  </form>
+</div></section>
+
+<footer><a href="/">MejoraPaginas</a> · Webs, Pequerobots y la Red MejoraPaginas para negocios de toda España</footer>
+<script>
+(function(){var f=document.getElementById('r-form');if(!f)return;
+[].forEach.call(document.querySelectorAll('[data-plan]'),function(a){a.addEventListener('click',function(){var r=f.querySelector('input[name=plan][value='+a.getAttribute('data-plan')+']');if(r)r.checked=true})});
+f.addEventListener('submit',function(e){e.preventDefault();var st=document.getElementById('r-st');
+  if(f.elements['empresa-web'].value){st.className='st ok';st.textContent='Recibido.';return}
+  function v(n,m){return (f.elements[n].value||'').trim().slice(0,m||200)}
+  var plan=(f.querySelector('input[name=plan]:checked')||{}).value||'gratis';
+  var d={nombre:v('nombre'),negocio:v('negocio'),email:v('email'),telefono:v('telefono',40),sector:v('sector'),pueblo:v('pueblo'),producto:v('producto',1000),web_actual:v('web'),plan:plan};
+  if(!window.posthog){st.className='st err';st.textContent='No se ha podido enviar. Escribidnos por WhatsApp al 634 045 679, por favor.';return}
+  posthog.capture('red_solicitud',d);if(window.gtag)gtag('event','generate_lead',{form_name:'red'});
+  st.className='st ok';st.textContent='¡Recibido! Os escribimos muy pronto para daros de alta en la red.';f.reset()});
+})();
+</script>
+<script src="/ph.js" defer></script>
+</body></html>
