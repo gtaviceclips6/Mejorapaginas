@@ -143,3 +143,4 @@ p { margin: 0; text-wrap: pretty; }
 .foot ul.foot-zones { columns: 2; }
 }
 .foot .lead { color: var(--night-soft); }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
