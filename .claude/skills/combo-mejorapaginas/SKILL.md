@@ -37,6 +37,7 @@ Pásalo todo a tokens en `:root` (colores en OKLCH, `--font-display`, `--font-bo
 - **Web premium:** hay dos, y solo si Nacho lo pide:
   - **Con scroll y capas** (fotos del cliente que se mueven al bajar): `$S/scroll-craft/SKILL.md` hace esta fase y la de animación.
   - **Mundo 3D** (al bajar, una cámara vuela por un mundo en miniatura del negocio, sin cortes): `$S/scroll-world/SKILL.md`. Necesita generar vídeos con IA de pago (Higgsfield o Monid), así que antes de generar nada di a Nacho cuántos clips harán falta y cuánto costarán, y espera su sí.
+  - **Orden por coste (decidido por Nacho):** 1) scroll-craft con las fotos del propio cliente, 0 € y la opción por defecto; 2) scroll-craft con imágenes generadas en kie.ai solo si el cliente no tiene fotos y ha pagado la web premium (menos de 2 € por web; avisa del coste antes); 3) scroll-world solo para clientes grandes que paguen lo suficiente para cubrir Higgsfield.
   - En ninguna de las dos se genera nada de pago (kie.ai, Higgsfield, Monid) sin permiso de Nacho. Las fases 1, 4, 6, 7 y 9 del combo siguen valiendo.
 
 ## 4. Suelo de calidad (no negociable)
