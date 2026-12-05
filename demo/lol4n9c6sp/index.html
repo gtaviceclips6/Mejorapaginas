@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Les Ungles de Lola · Centro médico estético, uñas y estética en Almàssera</title>
+<meta name="description" content="Les Ungles de Lola: manicura, pedicura, estética y medicina estética en Almàssera (Valencia). Av. Sta. Maria del Puig, 2. Tel. 639 404 793. Pide cita online.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f7eeec">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:oklch(96.5% .012 20);--bg-2:oklch(99.3% .004 20);--ink:oklch(24% .04 350);--ink-2:oklch(45% .035 350);--ink-3:oklch(60% .03 350);
+  --line:oklch(89% .02 20);--polish:oklch(42% .15 15);--polish-2:oklch(36% .13 15);--rose:oklch(86% .05 15);--gold:oklch(74% .09 75);
+  --night:oklch(22% .045 350);--night-2:oklch(28% .05 350);--night-line:oklch(36% .05 350);
+  --font-display:'Bodoni Moda',Didot,serif;--font-body:'Figtree',system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);--max:1200px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{-webkit-text-size-adjust:100%}
+body{font:17px/1.6 var(--font-body);color:var(--ink);background:var(--bg);-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--polish);outline-offset:3px;border-radius:10px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.demo-bar{position:relative;z-index:50;background:var(--ink);color:var(--bg);font-size:13px;text-align:center;padding:7px 14px}
+h1,h2,h3{font-family:var(--font-display);font-weight:400;letter-spacing:-.02em;line-height:.98;font-variation-settings:'opsz' 96;overflow-wrap:break-word;min-width:0}
+h2{font-size:clamp(44px,8vw,96px)}
+.k{font-size:14px;color:var(--ink-3);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;font-weight:600;font-size:16px;border:0;cursor:pointer;transition:transform .12s var(--ease),background-color .3s var(--ease),box-shadow .2s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:19px;height:19px}
+.b-polish{background:var(--polish);color:#fff;box-shadow:0 12px 30px -12px var(--polish)}
+.b-ink{background:var(--ink);color:#fff}
+.b-glass{background:oklch(100% 0 0/.66);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+@media (hover:hover){.b-polish:hover{background:var(--polish-2)}.b-glass:hover{background:#fff}.b-ink:hover{background:var(--polish)}}
+header{position:fixed;left:0;right:0;top:44px;z-index:40;transition:top .3s var(--ease)}
+header.up{top:10px}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:10px;height:60px;margin:0 12px;padding:0 8px 0 18px;border-radius:999px;background:oklch(100% 0 0/.62);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.8),0 10px 30px -20px oklch(25% .04 350/.5);max-width:var(--max);transition:background-color .3s var(--ease),color .3s var(--ease)}
+@media (min-width:1224px){.hd{margin:0 auto}}
+header.dark .hd{background:oklch(28% .05 350/.62);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.08);color:var(--bg)}
+.brand b{font:400 22px/1 var(--font-display);display:block;letter-spacing:-.01em}
+.brand small{display:block;font-size:12px;opacity:.6;margin-top:3px}
+.hd nav{display:none;gap:4px}
+.hd nav a{padding:8px 14px;border-radius:999px;font-size:15px;opacity:.75;transition:opacity .2s var(--ease),background-color .2s var(--ease)}
+@media (hover:hover){.hd nav a:hover{opacity:1;background:oklch(50% .04 350/.1)}}
+.hd .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media (min-width:980px){.hd nav{display:flex}}
+@media (max-width:420px){.hd .btn span{display:none}.hd .btn{padding:0 14px}}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:130px 0 36px;overflow:hidden;background:radial-gradient(65% 50% at 70% 30%,var(--bg-2),transparent 70%),linear-gradient(oklch(93% .025 15),var(--bg))}
+#gl{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:oklch(100% 0 0/.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.9);font-size:14px;font-weight:600}
+.chip i{width:8px;height:8px;border-radius:50%;background:oklch(64% .15 150)}
+.chip.off i{background:var(--ink-3)}
+.hero h1{font-size:clamp(56px,13vw,156px);max-width:11ch}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .ln span{display:block;animation:up 1.2s var(--ease) both}
+.hero h1 .ln:nth-child(2) span{animation-delay:.1s}
+.hero h1 em{color:var(--polish);transition:color .4s var(--ease)}
+@keyframes up{from{transform:translateY(110%)}}
+.hb{display:grid;gap:20px;margin-top:18px;align-items:end}
+.hb p{font-size:19px;color:var(--ink-2);max-width:34ch;line-height:1.5}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+@media (min-width:980px){.hb{grid-template-columns:minmax(0,1fr) auto}}
+.pal{display:flex;align-items:center;gap:8px;margin-top:4px}
+.pal span{font-size:14px;color:var(--ink-3);font-weight:600;margin-right:4px}
+.pal button{width:36px;height:36px;border-radius:50%;border:0;cursor:pointer;box-shadow:inset 0 0 0 3px oklch(100% 0 0/.9),0 0 0 1px var(--line);transition:transform .2s var(--ease),box-shadow .2s var(--ease)}
+.pal button:active{transform:scale(.9)}
+.pal button[aria-pressed=true]{box-shadow:inset 0 0 0 3px #fff,0 0 0 2px var(--ink);transform:translateY(-3px)}
+section.pad{padding:90px 0}
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px;margin-bottom:30px}
+.sh p{font-size:18px;color:var(--ink-2);max-width:38ch}
+/* explorador */
+.tabs{display:inline-grid;grid-template-columns:repeat(3,auto);padding:5px;border-radius:999px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);margin-bottom:24px;max-width:100%;overflow-x:auto}
+.tabs button{min-height:46px;padding:0 18px;border-radius:999px;border:0;background:none;cursor:pointer;font-weight:600;white-space:nowrap;transition:background-color .2s var(--ease),color .2s var(--ease)}
+.tabs button[aria-selected=true]{background:var(--ink);color:#fff}
+.ex{display:grid;gap:16px}
+@media (min-width:980px){.ex{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:start}}
+.list{display:grid}
+.list button{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:62px;padding:0 4px;border:0;border-bottom:1px solid var(--line);background:none;cursor:pointer;text-align:left;font:400 clamp(26px,3.2vw,36px)/1.1 var(--font-display);color:var(--ink-3);transition:color .2s var(--ease),padding .3s var(--ease)}
+.list button::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--line);flex:none;transition:background-color .2s var(--ease)}
+.list button[aria-pressed=true]{color:var(--ink);padding-left:12px}
+.list button[aria-pressed=true]::after{background:var(--polish)}
+@media (hover:hover){.list button:hover{color:var(--ink)}}
+.card{position:sticky;top:96px;border-radius:30px;background:var(--night);color:#fff;padding:28px;display:grid;gap:14px;min-height:320px;align-content:start;overflow:hidden}
+.card .k{color:oklch(80% .05 15)}
+.card h3{font-size:clamp(36px,4.4vw,54px)}
+.card p{color:oklch(86% .02 350);max-width:36ch;font-size:18px}
+.card .btn{justify-self:start;margin-top:6px}
+.card svg.deco{position:absolute;right:-30px;bottom:-30px;width:180px;height:180px;opacity:.12}
+.note{font-size:13px;color:var(--ink-3);margin-top:14px}
+/* marcas y noche */
+.fuse{height:200px;background:linear-gradient(var(--bg),var(--night))}
+.night{background:var(--night);color:var(--bg);padding:20px 0 110px}
+.night h2{color:var(--bg)}
+.night .k{color:oklch(80% .05 15)}
+.quote{display:grid;gap:30px;align-items:end}
+@media (min-width:980px){.quote{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:60px}}
+.night .lead{color:oklch(86% .02 350);font-size:19px;max-width:42ch;margin-top:18px}
+.stat{border-radius:28px;background:var(--night-2);padding:26px;display:grid;gap:8px}
+.stat big{font:400 clamp(80px,10vw,120px)/.9 var(--font-display);color:var(--rose)}
+.stat p{color:oklch(86% .02 350)}
+.brands{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.brands span{padding:10px 18px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--night-line);font-weight:700;letter-spacing:.02em}
+/* contacto */
+.now{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border-radius:999px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);font-weight:600}
+.now i{width:10px;height:10px;border-radius:50%;background:oklch(64% .15 150)}
+.now.off i{background:var(--ink-3)}
+.tel{display:block;font:400 clamp(52px,12.5vw,160px)/.95 var(--font-display);letter-spacing:-.03em;margin:16px 0 30px;white-space:nowrap;transition:color .3s var(--ease)}
+@media (hover:hover){.tel:hover{color:var(--polish)}}
+.cg{display:grid;gap:12px}
+@media (min-width:980px){.cg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cc{border-radius:24px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);padding:22px;display:flex;flex-direction:column;gap:14px}
+.cc b{font-size:18px}
+.hours div{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.hours div.today{font-weight:700;color:var(--polish)}
+form{display:grid;gap:10px}
+input,select{width:100%;font:16px var(--font-body);padding:14px 16px;border-radius:14px;border:0;box-shadow:inset 0 0 0 1px var(--line);background:var(--bg);color:var(--ink)}
+input:focus-visible,select:focus-visible{outline:none;box-shadow:inset 0 0 0 2px var(--polish)}
+.ok{display:none;color:var(--polish);font-weight:700}
+footer{padding:30px 0 120px;font-size:14px;color:var(--ink-3)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.dock{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:6px;padding:6px;border-radius:999px;background:oklch(24% .04 350/.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 20px 40px -16px oklch(10% .04 350/.6);transition:transform .4s var(--ease),opacity .3s var(--ease);opacity:0;transform:translate(-50%,140%)}
+.dock.show{opacity:1;transform:translateX(-50%)}
+.dock a{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;color:#fff;font-weight:600;font-size:15px;white-space:nowrap;transition:transform .12s var(--ease),background-color .3s var(--ease)}
+.dock a:active{transform:scale(.95)}
+.dock a:first-child{background:oklch(100% 0 0/.12)}.dock a:last-child{background:var(--polish)}
+.dock svg{width:18px;height:18px}
+@media (min-width:980px){.dock{display:none}footer{padding-bottom:30px}}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.dock{opacity:1;transform:translateX(-50%)}}
+</style>
+<script src="/ph.js" defer></script>
+</head>
+<body>
+<div class="demo-bar">Propuesta de rediseño preparada por MejoraPaginas · Demo no oficial</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+ <symbol id="bottle" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><rect x="24" y="4" width="16" height="22" rx="3"/><path d="M20 26h24l4 10v18a6 6 0 0 1-6 6H22a6 6 0 0 1-6-6V36z"/></symbol>
+</svg>
+
+<header id="hdr"><div class="hd">
+ <a class="brand" href="#inicio"><b>Les Ungles de Lola</b><small>Centro médico estético · Almàssera</small></a>
+ <nav aria-label="Principal"><a href="#tratamientos">Tratamientos</a><a href="#centro">El centro</a><a href="#contacto">Contacto</a></nav>
+ <a class="btn b-polish" href="https://www.treatwell.es/establecimiento/les-ungles-de-lola-centre-estetic/" target="_blank" rel="noopener"><svg><use href="#cal"/></svg><span>Pide cita</span></a>
+</div></header>
+
+<main id="inicio">
+<section class="hero" aria-label="Portada">
+ <canvas id="gl" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <div class="chips"><span class="chip" id="chip"><i></i><span>Martes a sábado</span></span><span class="chip">79 opiniones en Google</span></div>
+  <h1><span class="ln"><span>Manos que</span></span><span class="ln"><span><em>hablan por ti.</em></span></span></h1>
+  <div class="hb">
+   <div><p>Uñas, estética y medicina estética en tu centro de Almàssera.</p>
+    <div class="pal" role="group" aria-label="Prueba un color de esmalte"><span>Prueba un color</span></div></div>
+   <div class="cta"><a class="btn b-polish" href="https://www.treatwell.es/establecimiento/les-ungles-de-lola-centre-estetic/" target="_blank" rel="noopener"><svg><use href="#cal"/></svg>Pide cita online</a><a class="btn b-glass" href="#tratamientos">Ver tratamientos</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="pad" id="tratamientos" style="padding-top:40px"><div class="wrap">
+ <div class="sh"><h2>¿Qué te apetece hoy?</h2><p>De una manicura impecable a un tratamiento médico estético, en el mismo centro.</p></div>
+ <div class="tabs" role="tablist" aria-label="Tipo de tratamiento">
+  <button role="tab" aria-selected="true" data-t="0">Uñas</button><button role="tab" aria-selected="false" data-t="1">Estética</button><button role="tab" aria-selected="false" data-t="2">Medicina estética</button>
+ </div>
+ <div class="ex">
+  <div class="list" id="list" role="group" aria-label="Tratamientos"></div>
+  <div class="card rv" aria-live="polite"><svg class="deco" aria-hidden="true"><use href="#bottle"/></svg><span class="k" id="ck"></span><h3 id="ct"></h3><p id="cp"></p><a class="btn b-polish" href="https://www.treatwell.es/establecimiento/les-ungles-de-lola-centre-estetic/" target="_blank" rel="noopener"><svg><use href="#cal"/></svg>Reservar</a></div>
+ </div>
+ <p class="note">Los tratamientos médicos estéticos requieren una valoración previa en consulta.</p>
+</div></section>
+
+<div class="fuse" aria-hidden="true"></div>
+<section class="night" id="centro"><div class="wrap quote">
+ <div class="rv"><span class="k">El centro</span><h2>Especialistas en uñas. Y en ti.</h2><p class="lead">Un equipo especializado en uñas que también cuida tu piel y tu cuerpo, con tratamientos estéticos y médicos en un solo lugar.</p>
+  <div class="brands" aria-label="Marcas con las que trabajamos"><span>SEMILAC</span><span>NAILOVER</span><span>Láser Elysion-Pro</span></div></div>
+ <div class="stat rv"><big>79</big><p>opiniones de clientas en Google que nos valoran como excelentes.</p></div>
+</div></section>
+
+<section class="pad" id="contacto"><div class="wrap">
+ <span class="now" id="now"><i></i><span>Martes a sábado</span></span>
+ <a class="tel" href="tel:+34639404793">639 404 793</a>
+ <div class="cg">
+  <div class="cc"><span class="k">Cita</span><a class="btn b-polish" href="https://www.treatwell.es/establecimiento/les-ungles-de-lola-centre-estetic/" target="_blank" rel="noopener"><svg><use href="#cal"/></svg>Pide cita online</a><a class="btn b-glass" href="tel:+34639404793"><svg><use href="#tel"/></svg>Llamar</a><span class="k">Correo</span><a href="mailto:lesunglesdelola2019@gmail.com" style="font-weight:600;overflow-wrap:anywhere">lesunglesdelola2019@gmail.com</a></div>
+  <div class="cc"><span class="k">Dónde estamos</span><b>Av. Sta. Maria del Puig, 2 · 46132 Almàssera (Valencia)</b><a class="btn b-glass" href="https://maps.google.com/?q=Les+Ungles+de+Lola+Almassera" target="_blank" rel="noopener">Cómo llegar</a>
+   <div class="hours" id="hours"><div data-d="2-5"><span>Martes a viernes</span><span>9:30–20:00</span></div><div data-d="6"><span>Sábado</span><span>9:30–14:00</span></div><div data-d="0-1"><span>Domingo y lunes</span><span>Cerrado</span></div></div></div>
+  <div class="cc"><span class="k">Te llamamos</span><form id="f" novalidate><input placeholder="Tu nombre" aria-label="Nombre" autocomplete="name"><input type="tel" inputmode="tel" placeholder="Tu teléfono" aria-label="Teléfono" autocomplete="tel"><select aria-label="Me interesa"><option>Uñas</option><option>Estética</option><option>Medicina estética</option></select><button class="btn b-ink" type="submit">Enviar</button><p class="ok" id="ok" role="status">Mensaje enviado (demo)</p></form></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Les Ungles de Lola · Centro médico estético · Almàssera</span><span>Instagram @lesunglesdelola</span></div></footer>
+<nav class="dock" aria-label="Contacto rápido"><a href="tel:+34639404793"><svg><use href="#tel"/></svg>Llamar</a><a href="https://www.treatwell.es/establecimiento/les-ungles-de-lola-centre-estetic/" target="_blank" rel="noopener"><svg><use href="#cal"/></svg>Pide cita</a></nav>
+
+<script>
+document.documentElement.classList.add('js');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=id=>document.getElementById(id);
+/* paleta de esmaltes: cambia el color de la uña en 3D y el acento de la web */
+const COL=[['Burdeos','oklch(42% .15 15)','oklch(36% .13 15)',[.5,.06,.1]],['Nude','oklch(72% .06 40)','oklch(58% .07 40)',[.82,.6,.52]],['Rojo','oklch(55% .21 25)','oklch(47% .19 25)',[.78,.08,.08]],['Malva','oklch(58% .09 330)','oklch(48% .09 330)',[.62,.4,.55]],['Negro','oklch(25% .01 300)','oklch(20% .01 300)',[.06,.05,.07]]];
+let GLC=COL[0][3].slice();const pal=document.querySelector('.pal'),R=document.documentElement.style;
+COL.forEach((c,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',c[0]);b.setAttribute('aria-pressed',i===0);b.style.background=c[1];
+ b.onclick=()=>{pal.querySelectorAll('button').forEach(o=>o.setAttribute('aria-pressed',o===b));R.setProperty('--polish',c[1]);R.setProperty('--polish-2',c[2]);GLC=c[3]};pal.appendChild(b)});
+/* explorador de tratamientos (nombres de su web) */
+const TR=[
+ {n:'Uñas',it:[['Manicura','Manos impecables, con esmaltes de SEMILAC y NAILOVER.'],['Pedicura','Pies cuidados y bonitos, también para el día a día.']]},
+ {n:'Estética',it:[['Tratamientos faciales','Cuidado de la piel del rostro, adaptado a lo que necesita.'],['Tratamientos corporales','Para cuidar y tonificar el cuerpo.'],['Depilación láser','Con láser Elysion-Pro.'],['Maderoterapia','Masaje con instrumentos de madera.'],['Presoterapia','Presión para ayudar a la circulación de las piernas.'],['Radiofrecuencia','Tratamiento con calor para piel y cuerpo.'],['Lifting de pestañas','Pestañas con curva y mirada abierta.']]},
+ {n:'Medicina estética',it:[['Relleno e hidratación de labios','Con ácido hialurónico.'],['Pómulos con ácido hialurónico','Volumen y definición del rostro.'],['Código de barras','Tratamiento de las arrugas del labio superior.'],['Ojeras','Tratamiento para una mirada más descansada.'],['Mesoterapia capilar','Para el cuidado del cabello.'],['Mesoterapia corporal','Tratamiento corporal localizado.'],['Microneedling','Renovación de la piel.'],['Peeling químico','Para una piel más luminosa y uniforme.'],['PRP','Plasma rico en plaquetas.']]}];
+let tab=0;
+function card(t,i){const x=TR[t].it[i];$('ck').textContent=TR[t].n;$('ct').textContent=x[0];$('cp').textContent=x[1];$('list').querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i))}
+function show(t){tab=t;document.querySelectorAll('[role=tab]').forEach(b=>b.setAttribute('aria-selected',+b.dataset.t===t));const L=$('list');L.innerHTML='';
+ TR[t].it.forEach((x,i)=>{const b=document.createElement('button');b.type='button';b.textContent=x[0];b.onclick=()=>card(t,i);L.appendChild(b)});card(t,0)}
+document.querySelectorAll('[role=tab]').forEach(b=>b.onclick=()=>show(+b.dataset.t));show(0);
+/* abierto ahora (hora de España) */
+(function(){try{const f=new Intl.DateTimeFormat('es-ES',{timeZone:'Europe/Madrid',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+ const g=t=>f.find(x=>x.type===t).value,wd=g('weekday').slice(0,3),m=+g('hour')*60+ +g('minute');const map={dom:0,lun:1,mar:2,'mié':3,mie:3,jue:4,vie:5,'sáb':6,sab:6};const d=map[wd]??-1;
+ const open=(d>=2&&d<=5&&m>=570&&m<1200)||(d===6&&m>=570&&m<840);
+ let txt='Abierto ahora';if(!open){if((d>=2&&d<=6)&&m<570)txt='Cerrado · abre a las 9:30';else if(d>=1&&d<=4)txt='Cerrado · abre mañana a las 9:30';else if(d===5)txt='Cerrado · abre mañana a las 9:30';else txt='Cerrado · abre el martes a las 9:30';}
+ [$('now'),$('chip')].forEach(el=>{el.querySelector('span').textContent=txt;el.classList.toggle('off',!open)});
+ document.querySelectorAll('#hours div').forEach(r=>{const [a,b]=r.dataset.d.split('-').map(Number);if(d>=a&&d<=(b??a))r.classList.add('today')})}catch(e){}})();
+/* cabecera y barra */
+const hdr=$('hdr'),dock=document.querySelector('.dock'),night=$('centro');
+function onS(){hdr.classList.toggle('up',scrollY>30);dock.classList.toggle('show',scrollY>innerHeight*.55);const r=night.getBoundingClientRect();hdr.classList.toggle('dark',r.top<60&&r.bottom>60)}
+addEventListener('scroll',onS,{passive:true});onS();
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+$('f').onsubmit=e=>{e.preventDefault();$('ok').style.display='block'};
+/* portada 3D: un dedo con su uña y un pincel que la va esmaltando del color elegido; dibujado en vivo con WebGL */
+(function(){const cv=$('gl'),gl=cv.getContext('webgl',{antialias:false,alpha:true,premultipliedAlpha:false});
+ if(!gl){cv.remove();return}
+ const VS='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+ const FS=`precision highp float;uniform vec2 R;uniform float T;uniform vec2 M;uniform float W;uniform vec3 C;
+ mat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
+ float cap(vec3 p,vec3 a,vec3 b,float r){vec3 pa=p-a,ba=b-a;float h=clamp(dot(pa,ba)/dot(ba,ba),0.,1.);return length(pa-ba*h)-r;}
+ float PX(){float f=fract(T/6.);return mix(-.25,.98,smoothstep(.05,.62,f))*(1.-step(.92,f))+(-.25)*step(.92,f);}
+ vec3 pose(vec3 p){p.xy*=rot(-.38);p.xz*=rot(-.55+M.x*.8+.12*sin(T*.3));p.yz*=rot(-.35+M.y*.3);return p;}
+ vec2 map(vec3 p){vec3 q=pose(p);
+  float fg=cap(q,vec3(-3.2,-.05,0.),vec3(.55,0.,0.),.5);
+  vec3 n=q-vec3(.15,0.,0.);float sh=abs(length(n.yz*vec2(1.,1.05))-.515)-.028;
+  float nail=max(sh,max(abs(n.x-.32)-.62,max(abs(n.z)-.37,.12-n.y)));
+  nail=max(nail,length(vec2(max(n.x-.75,0.),n.z))-.37);
+  vec2 r=vec2(fg,0.);if(nail<r.x)r=vec2(nail,1.);
+  float px=PX();vec3 tip=vec3(.15+px,.6,0.);
+  float bristle=cap(q,tip,tip+vec3(.12,.28,0.),.06);float handle=cap(q,tip+vec3(.15,.32,0.),tip+vec3(.75,1.7,0.),.075);
+  float cp=cap(q,tip+vec3(.7,1.6,0.),tip+vec3(1.,2.3,0.),.16);
+  if(bristle<r.x)r=vec2(bristle,2.);if(handle<r.x)r=vec2(handle,3.);if(cp<r.x)r=vec2(cp,3.);
+  return r;}
+ vec3 nor(vec3 p){vec2 e=vec2(.0015,0.);return normalize(vec3(map(p+e.xyy).x-map(p-e.xyy).x,map(p+e.yxy).x-map(p-e.yxy).x,map(p+e.yyx).x-map(p-e.yyx).x));}
+ vec3 env(vec3 d){float y=d.y*.5+.5;vec3 c=mix(vec3(.85,.78,.78),vec3(1.,.99,.98),y);float a=atan(d.x,d.z);c-=vec3(.4,.42,.42)*smoothstep(.9,.99,sin(a*3.+.6))*smoothstep(-.3,.4,d.y);return c;}
+ void main(){vec2 uv=(gl_FragCoord.xy-.5*R)/min(R.x,R.y);uv.x-=W*.34;uv.y-=(1.-W)*.44+W*.14;
+  vec3 ro=vec3(0.,0.,6.+(1.-W)*.8+W*4.2),rd=normalize(vec3(uv,-1.8));float t=0.;vec2 h;bool hit=false;
+  for(int i=0;i<100;i++){h=map(ro+rd*t);if(h.x<.001){hit=true;break;}t+=h.x*.8;if(t>16.)break;}
+  if(!hit){gl_FragColor=vec4(0.);return;}
+  vec3 p=ro+rd*t,n=nor(p),q=pose(p),rf=env(reflect(rd,n));float fr=pow(1.-max(dot(n,-rd),0.),3.);
+  vec3 L=normalize(vec3(-.4,.8,.6));float dif=max(dot(n,L),0.),sp=pow(max(dot(reflect(-L,n),-rd),0.),60.);vec3 col;
+  if(h.y<.5){float sss=.5+.5*dot(n,L);col=vec3(.93,.72,.62)*(.45+.55*sss)+vec3(.9,.4,.35)*fr*.25;}
+  else if(h.y<1.5){bool pol=q.x<.15+PX()+.02;col=pol?C*(.45+.6*dif)+rf*(.12+.6*fr)+vec3(1.)*sp*.9:vec3(.97,.86,.83)*(.6+.4*dif)+rf*.15*fr+vec3(1.)*sp*.4;}
+  else if(h.y<2.5){col=C*(.5+.5*dif)+vec3(1.)*sp*.6;}
+  else{col=vec3(.06,.05,.06)*(.5+.5*dif)+rf*(.2+.6*fr);}
+  gl_FragColor=vec4(col,1.);}`;
+ function mk(t,s){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o}
+ const pr=gl.createProgram();gl.attachShader(pr,mk(gl.VERTEX_SHADER,VS));gl.attachShader(pr,mk(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);
+ if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){cv.remove();return}
+ gl.useProgram(pr);const bf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+ const lp=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);
+ const U=x=>gl.getUniformLocation(pr,x),uR=U('R'),uT=U('T'),uM=U('M'),uW=U('W'),uC=U('C');
+ let mx=0,my=0,tx=0,ty=0,vis=true,run=false,cc=GLC.slice();const t0=performance.now();
+ function size(){const dpr=Math.min(devicePixelRatio||1,innerWidth<700?1.5:1.25);cv.width=cv.clientWidth*dpr;cv.height=cv.clientHeight*dpr;gl.viewport(0,0,cv.width,cv.height)}
+ size();addEventListener('resize',()=>{size();if(RM)draw(3.4)});
+ addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5},{passive:true});
+ function draw(t){mx+=(tx-mx)*.05;my+=(ty-my)*.05;for(let i=0;i<3;i++)cc[i]+=(GLC[i]-cc[i])*(RM?1:.08);gl.uniform2f(uR,cv.width,cv.height);gl.uniform1f(uT,t);gl.uniform2f(uM,mx,my);gl.uniform1f(uW,innerWidth>=980?1:0);gl.uniform3f(uC,cc[0],cc[1],cc[2]);gl.drawArrays(gl.TRIANGLES,0,3)}
+ function f(x){if(!vis){run=false;return}draw((x-t0)/1000);requestAnimationFrame(f)}
+ new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis&&!RM&&!run){run=true;requestAnimationFrame(f)}}).observe(cv);
+ if(RM){draw(3.4);pal.addEventListener('click',()=>setTimeout(()=>draw(3.4),0))}})();
+</script>
+</body>
+</html>
