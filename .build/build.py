@@ -74,8 +74,8 @@ def bot_svgs(s):
 
 def build_home():
     t = rd('home.html')
-    h = head('Diseño de páginas web para negocios: 360 € · MejoraPaginas',
-             'Diseño de páginas web para negocios en Valencia y toda España: web nueva o renovada por 360 €, publicada al día siguiente del pago. Demo gratis antes de pagar.',
+    h = head('Diseño de páginas web para negocios: 300 € · MejoraPaginas',
+             'Diseño de páginas web para negocios en Valencia y toda España: web nueva o renovada por 300 €, publicada al día siguiente del pago. Demo gratis antes de pagar.',
              'https://mejorapaginas.com/',
              extra='<link rel="stylesheet" href="/assets/home.css">\n' + rd('jsonld.html') + '\n',
              engine=True, gancho=True)

@@ -120,7 +120,7 @@ def build(wr, head, header, footer, WA, bot_cards):
         <ul><li>Compras a precio coste sin límite</li><li>Mantenimiento de vuestra web</li><li>3 Pequerobots a elegir</li><li>Vuestro producto, destacado</li></ul>
         <a class="btn btn-p" href="#unirse" data-plan="potencia">Ser Socio Potencia</a></div>
     </div>
-    <p class="note rv">¿Aún no tenéis web? Os la hacemos por 360 €, con 2 Pequerobots gratis. Sin permanencia en ningún plan.</p>
+    <p class="note rv">¿Aún no tenéis web? Os la hacemos por 300 €, con 2 Pequerobots gratis. Sin permanencia en ningún plan.</p>
   </div>
 </section>
 

@@ -227,8 +227,8 @@ def build(wr, head, header, footer, WA, bot_cards):
   <div class="total rv" id="total">
     <div class="t-copy">
       <h3>Todo esto, vuestra web nueva.</h3>
-      <p class="big"><span id="t-num">360 €</span></p>
-      <p id="t-promo" data-promo-block hidden>En diciembre, <b>288 €</b> en vez de <span class="old">360 €</span>.</p>
+      <p class="big"><span id="t-num">300 €</span></p>
+      <p id="t-promo" data-promo-block hidden>En diciembre, <b>249,99 €</b> en vez de <span class="old">300 €</span>.</p>
       <p>Un solo pago. Primero os enseñamos la demo gratis y solo pagáis si os gusta. Los Pequerobots de pago, desde 5 € al mes y el primer mes gratis.</p>
       <div class="ctas mt-5"><a class="btn btn-p" id="wa-scan" href="https://wa.me/34634045679" target="_blank" rel="noopener">{WA}Lo quiero por WhatsApp</a></div>
     </div>

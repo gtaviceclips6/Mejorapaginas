@@ -1,7 +1,7 @@
 var ALL=["rest","clin","taller","oficio","tienda","pelu","gest","inmo","acad"];
 var SVC=[
-    {t:"Rediseño completo de vuestra web",d:"Rehacemos vuestra web antigua de arriba abajo, con un diseño actual y vuestras fotos reales.",tag:"360 €",k:"main",s:ALL,kw:"rehacer renovar antigua vieja"},
-    {t:"Web nueva si todavía no tenéis",d:"Si solo aparecéis en directorios o en Facebook, os hacemos vuestra primera web propia.",tag:"360 €",k:"main",s:ALL,kw:"sin web primera facebook directorio"},
+    {t:"Rediseño completo de vuestra web",d:"Rehacemos vuestra web antigua de arriba abajo, con un diseño actual y vuestras fotos reales.",tag:"300 €",k:"main",s:ALL,kw:"rehacer renovar antigua vieja"},
+    {t:"Web nueva si todavía no tenéis",d:"Si solo aparecéis en directorios o en Facebook, os hacemos vuestra primera web propia.",tag:"300 €",k:"main",s:ALL,kw:"sin web primera facebook directorio"},
     {t:"Diseño pensado para el móvil",d:"La mayoría de vuestros clientes os buscan desde el móvil: la web se lee y se usa bien en cualquier pantalla.",tag:"Incluido",s:ALL,kw:"movil responsive pantalla"},
     {t:"Botones de llamar, WhatsApp y mapa",d:"Siempre a mano, para que quien os encuentra os llame o llegue a vuestro local con un toque.",tag:"Incluido",s:ALL,kw:"llamar telefono whatsapp mapa como llegar"},
     {t:"Formulario de contacto a vuestro email",d:"Las consultas y peticiones de presupuesto os llegan directamente a vuestro correo.",tag:"Incluido",s:ALL,kw:"formulario email correo consultas contacto"},

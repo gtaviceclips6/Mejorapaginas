@@ -113,7 +113,7 @@ def convert(src, slug, head, header, footer, WA):
             ps = [p for p in pr.find_all('p', recursive=False) if not p.find('a') and 'eyebrow' not in (p.get('class') or [])]
             out.append(f'''<section class="sec night" id="precio" aria-labelledby="{sid}">
   <div class="wrap pz">
-    <div class="rv"><h2 id="{sid}" class="vh">Precio cerrado</h2><p class="amt">360 €</p></div>
+    <div class="rv"><h2 id="{sid}" class="vh">Precio cerrado</h2><p class="amt">300 €</p></div>
     <div class="rv">{''.join(f'<p>{inner(p)}</p>' for p in ps)}<div class="ctas"><a class="btn btn-p" href="/#presupuesto">Pedir mi demo gratis</a></div></div>
   </div>
 </section>''')
