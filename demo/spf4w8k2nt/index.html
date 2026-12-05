@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Spafont · Agua mineral a domicilio en Tavernes Blanques y Valencia</title>
+<meta name="description" content="Spafont: botellas de 19 litros de agua mineral natural y dispensadores para hogares y empresas. Tavernes Blanques (Valencia). Tel. 645 266 089.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#eef5fb">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:oklch(96.8% .012 235);--bg-2:oklch(99.4% .004 235);--ink:oklch(26% .08 255);--ink-2:oklch(45% .05 250);--ink-3:oklch(60% .04 245);
+  --line:oklch(89% .025 235);--navy:oklch(32% .11 255);--cyan:oklch(65% .13 225);--cyan-2:oklch(55% .13 230);--sky:oklch(82% .06 245);--wa:oklch(63% .15 150);
+  --night:oklch(24% .09 258);--night-2:oklch(30% .1 256);--night-line:oklch(38% .09 255);
+  --font-display:'Outfit',system-ui,sans-serif;--font-body:'Manrope',system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);--max:1200px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{-webkit-text-size-adjust:100%}
+body{font:17px/1.6 var(--font-body);color:var(--ink);background:var(--bg);-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:10px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.demo-bar{position:relative;z-index:50;background:var(--ink);color:var(--bg);font-size:13px;text-align:center;padding:7px 14px}
+h1,h2,h3{font-family:var(--font-display);font-weight:700;letter-spacing:-.035em;line-height:.98;overflow-wrap:break-word;min-width:0}
+h2{font-size:clamp(40px,7.5vw,88px)}
+.k{font-size:14px;color:var(--ink-3);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;font-weight:700;font-size:16px;border:0;cursor:pointer;transition:transform .12s var(--ease),background-color .2s var(--ease),box-shadow .2s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:19px;height:19px}
+.b-navy{background:var(--navy);color:#fff;box-shadow:0 12px 30px -12px var(--navy)}
+.b-wa{background:var(--wa);color:#fff}
+.b-glass{background:oklch(100% 0 0/.62);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+@media (hover:hover){.b-navy:hover{background:var(--cyan-2)}.b-glass:hover{background:#fff}}
+header{position:fixed;left:0;right:0;top:44px;z-index:40;transition:top .3s var(--ease)}
+header.up{top:10px}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:10px;height:60px;margin:0 12px;padding:0 8px 0 16px;border-radius:999px;background:oklch(100% 0 0/.62);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.8),0 10px 30px -20px oklch(25% .08 255/.5);max-width:var(--max);transition:background-color .3s var(--ease),color .3s var(--ease)}
+@media (min-width:1224px){.hd{margin:0 auto}}
+header.dark .hd{background:oklch(30% .1 256/.62);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.08);color:var(--bg)}
+.brand{display:flex;align-items:center;gap:10px}
+.brand svg{width:26px;height:30px;color:var(--cyan-2)}
+.brand b{font:700 21px/1 var(--font-display);letter-spacing:-.02em;display:block}
+.brand small{display:block;font-size:12px;opacity:.6;margin-top:2px}
+.hd nav{display:none;gap:4px}
+.hd nav a{padding:8px 14px;border-radius:999px;font-size:15px;opacity:.75;transition:opacity .2s var(--ease),background-color .2s var(--ease)}
+@media (hover:hover){.hd nav a:hover{opacity:1;background:oklch(50% .05 250/.1)}}
+.hd .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media (min-width:980px){.hd nav{display:flex}}
+@media (max-width:420px){.hd .btn span{display:none}.hd .btn{padding:0 14px}}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:130px 0 40px;overflow:hidden;background:radial-gradient(80% 60% at 70% 30%,oklch(99% .01 230),transparent 70%),linear-gradient(oklch(93% .03 235),var(--bg))}
+#gl{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:oklch(100% 0 0/.7);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.9);font-size:14px;font-weight:700}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--cyan)}
+.hero h1{font-size:clamp(60px,14vw,164px);max-width:9ch}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln span{display:block;animation:up 1.2s var(--ease) both}
+.hero h1 .ln:nth-child(2) span{animation-delay:.1s}
+.hero h1 em{font-style:normal;font-weight:300;color:var(--cyan-2)}
+@keyframes up{from{transform:translateY(110%)}}
+.hb{display:grid;gap:22px;margin-top:22px;align-items:end}
+.hb p{font-size:19px;color:var(--ink-2);max-width:34ch;line-height:1.5}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+@media (min-width:980px){.hb{grid-template-columns:minmax(0,1fr) auto}}
+section.pad{padding:90px 0}
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px;margin-bottom:30px}
+.sh p{font-size:18px;color:var(--ink-2);max-width:38ch}
+/* ruta */
+.route{display:grid;gap:0;position:relative}
+.route li{list-style:none;display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;align-items:start;padding:20px 0;border-top:1px solid var(--line)}
+.route b{font:300 56px/1 var(--font-display);color:var(--cyan-2)}
+.route h3{font-size:clamp(28px,3.4vw,40px);letter-spacing:-.025em}
+.route p{color:var(--ink-2);margin-top:6px;max-width:40ch}
+@media (min-width:980px){.route{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}.route li{grid-template-columns:1fr;border-top:2px solid var(--navy)}}
+/* calculadora */
+.calc{display:grid;gap:18px;border-radius:32px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line),0 40px 80px -50px oklch(30% .1 250/.5);padding:24px;overflow:hidden}
+@media (min-width:980px){.calc{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:44px;gap:50px;align-items:center}}
+.seg{display:inline-grid;grid-template-columns:1fr 1fr;padding:5px;border-radius:999px;background:var(--bg);box-shadow:inset 0 0 0 1px var(--line);margin:20px 0}
+.seg button{min-height:46px;padding:0 20px;border-radius:999px;border:0;background:none;cursor:pointer;font-weight:700;transition:background-color .2s var(--ease),color .2s var(--ease)}
+.seg button[aria-pressed=true]{background:var(--navy);color:#fff}
+.step{display:flex;align-items:center;gap:14px}
+.step button{width:56px;height:56px;border-radius:50%;border:0;cursor:pointer;background:var(--bg);box-shadow:inset 0 0 0 1px var(--line);font:500 28px/1 var(--font-display);transition:transform .12s var(--ease)}
+.step button:active{transform:scale(.92)}
+.step output{font:700 64px/1 var(--font-display);min-width:2ch;text-align:center;letter-spacing:-.04em}
+.step span{color:var(--ink-2);font-weight:600}
+.tank{position:relative;border-radius:28px;background:var(--night);color:#fff;padding:26px;min-height:300px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
+.tank .lvl{position:absolute;left:0;right:0;bottom:0;height:var(--h,40%);background:linear-gradient(var(--cyan),var(--cyan-2));transition:height .6s var(--ease)}
+.tank .lvl::before{content:"";position:absolute;left:-50%;top:-14px;width:200%;height:28px;background:radial-gradient(18px 14px at 50% 100%,var(--cyan) 98%,transparent) 0 0/48px 28px repeat-x;animation:wave 3s linear infinite}
+@keyframes wave{to{transform:translateX(48px)}}
+.tank>*:not(.lvl){position:relative}
+.tank big{display:block;font:700 clamp(64px,9vw,96px)/1 var(--font-display);letter-spacing:-.04em}
+.tank p{font-weight:600;opacity:.9}
+.tank small{font-size:13px;opacity:.75;margin-top:8px;display:block}
+.tank .btn{margin-top:18px;align-self:flex-start}
+/* hogar y empresa */
+.fuse{height:200px;background:linear-gradient(var(--bg),var(--night))}
+.night{background:var(--night);color:var(--bg);padding:20px 0 110px}
+.night h2{color:var(--bg)}
+.night .k{color:oklch(78% .07 225)}
+.two{display:grid;gap:12px;margin-top:30px}
+@media (min-width:980px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pan{border-radius:30px;background:var(--night-2);padding:28px;min-height:300px;display:flex;flex-direction:column;gap:14px}
+.pan svg{width:64px;height:64px;color:var(--sky)}
+.pan h3{font-size:clamp(36px,4.4vw,54px);color:#fff}
+.pan p{color:oklch(84% .03 240);max-width:36ch;flex:1}
+.pan a{font-weight:700;color:var(--sky);min-height:44px;display:flex;align-items:center}
+/* marca */
+.brandb{display:grid;gap:20px;align-items:center}
+@media (min-width:980px){.brandb{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:60px}}
+.bottle{border-radius:32px;overflow:hidden;background:linear-gradient(oklch(45% .07 225),oklch(30% .1 255));max-width:420px;margin:0 auto;width:100%}
+.bottle img{width:100%;height:auto;mix-blend-mode:normal}
+.logo{max-width:360px;border-radius:24px;margin-top:24px}
+.quote{font:300 clamp(40px,6vw,76px)/1.02 var(--font-display);letter-spacing:-.035em}
+.quote b{font-weight:700;color:var(--navy)}
+/* contacto */
+.tel{display:block;font:700 clamp(58px,14vw,170px)/.9 var(--font-display);letter-spacing:-.05em;margin:14px 0 30px;transition:color .3s var(--ease)}
+@media (hover:hover){.tel:hover{color:var(--cyan-2)}}
+.cg{display:grid;gap:12px}
+@media (min-width:980px){.cg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cc{border-radius:24px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);padding:22px;display:flex;flex-direction:column;gap:14px}
+.cc b{font-size:18px}
+.gap{padding:10px 14px;border-radius:14px;background:var(--bg);box-shadow:inset 0 0 0 1px var(--line);font-size:15px;color:var(--ink-2)}
+form{display:grid;gap:10px}
+input,select{width:100%;font:16px var(--font-body);padding:14px 16px;border-radius:14px;border:0;box-shadow:inset 0 0 0 1px var(--line);background:var(--bg);color:var(--ink)}
+input:focus-visible,select:focus-visible{outline:none;box-shadow:inset 0 0 0 2px var(--cyan)}
+.ok{display:none;color:var(--wa);font-weight:700}
+footer{padding:30px 0 120px;font-size:14px;color:var(--ink-3)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.dock{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:6px;padding:6px;border-radius:999px;background:oklch(26% .09 256/.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 20px 40px -16px oklch(10% .05 256/.6);transition:transform .4s var(--ease),opacity .3s var(--ease);opacity:0;transform:translate(-50%,140%)}
+.dock.show{opacity:1;transform:translateX(-50%)}
+.dock a{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;color:#fff;font-weight:700;font-size:15px;white-space:nowrap;transition:transform .12s var(--ease)}
+.dock a:active{transform:scale(.95)}
+.dock a:first-child{background:oklch(100% 0 0/.12)}.dock a:last-child{background:var(--wa)}
+.dock svg{width:18px;height:18px}
+@media (min-width:980px){.dock{display:none}footer{padding-bottom:30px}}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.dock{opacity:1;transform:translateX(-50%)}}
+</style>
+</head>
+<body>
+<div class="demo-bar">Propuesta de rediseño preparada por MejoraPaginas · Demo no oficial</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></symbol>
+ <symbol id="drop" viewBox="0 0 26 30" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M13 2C9 9 4 14 4 19a9 9 0 0 0 18 0c0-5-5-10-9-17z"/><path d="M9.5 12 13 8l3.5 4-1.6-.6L13 13l-1.9-1.6z" fill="currentColor" stroke="none"/></symbol>
+</svg>
+
+<header id="hdr"><div class="hd">
+ <a class="brand" href="#inicio"><svg aria-hidden="true"><use href="#drop"/></svg><span><b>Spafont</b><small>Agua a domicilio</small></span></a>
+ <nav aria-label="Principal"><a href="#como">Cómo funciona</a><a href="#calcula">Calcula</a><a href="#para">Hogar y empresa</a><a href="#contacto">Contacto</a></nav>
+ <a class="btn b-wa" href="https://wa.me/34645266089?text=Hola%20Spafont%2C%20quiero%20informaci%C3%B3n%20del%20agua%20a%20domicilio" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span>Pedir agua</span></a>
+</div></header>
+
+<main id="inicio">
+<section class="hero" aria-label="Portada">
+ <canvas id="gl" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <div class="chips"><span class="chip"><i></i>Botellas de 19 litros</span><span class="chip"><i></i>Dispensadores</span></div>
+  <h1><span class="ln"><span>Agua a casa,</span></span><span class="ln"><span><em>sin cargar.</em></span></span></h1>
+  <div class="hb">
+   <p>Agua mineral natural en botellas de 19 litros y dispensadores, para hogares y empresas.</p>
+   <div class="cta"><a class="btn b-navy" href="https://wa.me/34645266089?text=Hola%20Spafont%2C%20quiero%20informaci%C3%B3n%20del%20agua%20a%20domicilio" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Pide por WhatsApp</a><a class="btn b-glass" href="#calcula">¿Cuánta necesito?</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="pad" id="como" style="padding-top:30px"><div class="wrap">
+ <div class="sh"><h2>Así de fácil.</h2><p>Sin subir garrafas por la escalera ni cargar packs del súper.</p></div>
+ <ol class="route">
+  <li class="rv"><b>1</b><div><h3>Nos escribes</h3><p>Por WhatsApp o por teléfono: cuántas botellas y si necesitas dispensador.</p></div></li>
+  <li class="rv"><b>2</b><div><h3>Te lo llevamos</h3><p>A tu casa o a tu empresa, con la botella de 19 litros lista para poner.</p></div></li>
+  <li class="rv"><b>3</b><div><h3>Agua cuando quieras</h3><p>En el dispensador, siempre a mano para toda la familia o el equipo.</p></div></li>
+ </ol>
+</div></section>
+
+<section class="pad" id="calcula" style="padding-top:10px"><div class="wrap">
+ <div class="calc rv">
+  <div>
+   <span class="k">Calcula</span><h2>¿Cuánta agua necesitas?</h2>
+   <div class="seg" role="group" aria-label="Dónde"><button type="button" aria-pressed="true" data-m="casa">En casa</button><button type="button" aria-pressed="false" data-m="emp">En la empresa</button></div>
+   <div class="step"><button type="button" id="mn" aria-label="Menos personas">−</button><output id="n" aria-live="polite">3</output><button type="button" id="pl" aria-label="Más personas">+</button><span id="nl">personas en casa</span></div>
+  </div>
+  <div class="tank" id="tank"><span class="lvl"></span><span class="k" style="color:oklch(85% .05 225)">Al mes, más o menos</span><big id="b">8</big><p id="bl">botellas de 19 litros</p><small id="bs">Cálculo orientativo: 1,5 litros por persona y día.</small><a class="btn b-wa" id="wb" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Pedir así</a></div>
+ </div>
+</div></section>
+
+<div class="fuse" aria-hidden="true"></div>
+<section class="night" id="para"><div class="wrap">
+ <span class="k">Para quién</span><h2 class="rv">Hogares y empresas.</h2>
+ <div class="two">
+  <article class="pan rv"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M8 30 32 10l24 20"/><path d="M14 26v28h36V26"/><path d="M28 54V40h8v14"/></svg><h3>Para casa</h3><p>Agua mineral natural siempre lista en la cocina, sin cargar peso ni llenar la nevera de botellas.</p><a href="https://wa.me/34645266089?text=Hola%20Spafont%2C%20quiero%20agua%20para%20casa" target="_blank" rel="noopener">Pedir para casa</a></article>
+  <article class="pan rv"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="10" y="12" width="44" height="42" rx="3"/><path d="M10 24h44M22 12v42M42 12v42"/></svg><h3>Para empresas</h3><p>Dispensador y botellas para la oficina, el taller o la tienda: agua para el equipo y para quien os visita.</p><a href="https://wa.me/34645266089?text=Hola%20Spafont%2C%20quiero%20agua%20para%20mi%20empresa" target="_blank" rel="noopener">Pedir para la empresa</a></article>
+ </div>
+</div></section>
+
+<section class="pad"><div class="wrap brandb">
+ <div class="bottle rv"><img src="img/garrafa.webp" alt="Botella azul de 19 litros de agua Spafont" width="600" height="1033" loading="lazy"></div>
+ <div class="rv"><p class="quote">Sólo agua, <b>más que agua.</b></p><p style="font-size:18px;color:var(--ink-2);margin-top:18px;max-width:40ch">Agua mineral natural en botellas de 19 litros, con el servicio cercano de una empresa de Tavernes Blanques.</p><img class="logo" src="img/logo.webp" alt="Logotipo de Spafont: sólo agua, más que agua" width="700" height="560" loading="lazy"></div>
+</div></section>
+
+<section class="pad" id="contacto" style="padding-top:20px"><div class="wrap">
+ <span class="k">Pide tu agua</span>
+ <a class="tel" href="tel:+34645266089">645 266 089</a>
+ <div class="cg">
+  <div class="cc"><span class="k">Contacto</span><b>Teléfono y WhatsApp</b><a class="btn b-wa" href="https://wa.me/34645266089?text=Hola%20Spafont%2C%20quiero%20informaci%C3%B3n%20del%20agua%20a%20domicilio" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a><a class="btn b-glass" href="tel:+34645266089"><svg><use href="#tel"/></svg>Llamar</a></div>
+  <div class="cc"><span class="k">Dónde estamos</span><b>Carrer Uno de Maig, 2 · 46016 Tavernes Blanques (Valencia)</b><a class="btn b-glass" href="https://maps.google.com/?q=Spafont+Tavernes+Blanques" target="_blank" rel="noopener">Cómo llegar</a><span class="k">Horario y zona de reparto</span><p class="gap">Aquí irán vuestro horario y los pueblos donde repartís.</p></div>
+  <div class="cc"><span class="k">Te llamamos</span><form id="f" novalidate><input placeholder="Tu nombre" aria-label="Nombre" autocomplete="name"><input type="tel" inputmode="tel" placeholder="Tu teléfono" aria-label="Teléfono" autocomplete="tel"><select aria-label="Es para"><option>Para casa</option><option>Para mi empresa</option></select><button class="btn b-navy" type="submit">Enviar</button><p class="ok" id="ok" role="status">Mensaje enviado (demo)</p></form></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Spafont · Agua mineral a domicilio · Tavernes Blanques</span><span>Botellas de 19 litros y dispensadores</span></div></footer>
+<nav class="dock" aria-label="Contacto rápido"><a href="tel:+34645266089"><svg><use href="#tel"/></svg>Llamar</a><a href="https://wa.me/34645266089?text=Hola%20Spafont%2C%20quiero%20informaci%C3%B3n%20del%20agua%20a%20domicilio" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a></nav>
+
+<script>
+document.documentElement.classList.add('js');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* calculadora orientativa */
+let mode='casa',n=3;const $=id=>document.getElementById(id);
+function calc(){const casa=mode==='casa';const l=casa?n*1.5*30:n*1*22;const b=Math.max(1,Math.ceil(l/19));
+ $('n').textContent=n;$('nl').textContent=casa?(n===1?'persona en casa':'personas en casa'):(n===1?'persona en la empresa':'personas en la empresa');
+ $('b').textContent=b;$('bl').textContent=b===1?'botella de 19 litros':'botellas de 19 litros';
+ $('bs').textContent=casa?'Cálculo orientativo: 1,5 litros por persona y día.':'Cálculo orientativo: 1 litro por persona y día laborable.';
+ $('tank').style.setProperty('--h',Math.min(88,18+b*4)+'%');
+ $('wb').href='https://wa.me/34645266089?text='+encodeURIComponent('Hola Spafont, '+(casa?'somos '+n+' en casa':'somos '+n+' en la empresa')+'. Calculo unas '+b+' botellas de 19 L al mes. ¿Me dais información?')}
+document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{mode=b.dataset.m;document.querySelectorAll('.seg button').forEach(o=>o.setAttribute('aria-pressed',o===b));n=mode==='casa'?3:10;calc()});
+$('mn').onclick=()=>{n=Math.max(1,n-1);calc()};$('pl').onclick=()=>{n=Math.min(mode==='casa'?12:80,n+1);calc()};calc();
+/* cabecera y barra */
+const hdr=$('hdr'),dock=document.querySelector('.dock'),night=$('para');
+function onS(){hdr.classList.toggle('up',scrollY>30);dock.classList.toggle('show',scrollY>innerHeight*.55);const r=night.getBoundingClientRect();hdr.classList.toggle('dark',r.top<60&&r.bottom>60)}
+addEventListener('scroll',onS,{passive:true});onS();
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+$('f').onsubmit=e=>{e.preventDefault();$('ok').style.display='block'};
+/* portada 3D: una botella de 19 litros que gira, con el agua moviéndose dentro, dibujada en vivo con WebGL */
+(function(){const cv=$('gl'),gl=cv.getContext('webgl',{antialias:false,alpha:true,premultipliedAlpha:false});
+ if(!gl){cv.remove();return}
+ const VS='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+ const FS=`precision highp float;uniform vec2 R;uniform float T;uniform vec2 M;uniform float W;
+ mat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
+ float cyl(vec3 p,float h,float r){vec2 d=abs(vec2(length(p.xz),p.y))-vec2(r,h);return min(max(d.x,d.y),0.)+length(max(d,0.));}
+ float smin(float a,float b,float k){float h=clamp(.5+.5*(b-a)/k,0.,1.);return mix(b,a,h)-k*h*(1.-h);}
+ vec3 xf(vec3 p){p.y+=.08*sin(T*.8);p.yz*=rot(-.18+M.y*.25);p.xy*=rot(.12*sin(T*.5));p.xz*=rot(T*.35+M.x*1.4);return p;}
+ vec2 map(vec3 p){vec3 q=xf(p);
+  float rib=.035*(.5+.5*cos(q.y*7.));
+  float b=cyl(q,.9,.62+rib)-.3;
+  float nk=cyl(q-vec3(0.,1.35,0.),.3,.2)-.02;
+  float d=smin(b,nk,.25);
+  float cap=cyl(q-vec3(0.,1.68,0.),.08,.24)-.02;
+  vec2 r=vec2(d,0.);if(cap<r.x)r=vec2(cap,1.);return r;}
+ vec3 nor(vec3 p){vec2 e=vec2(.0015,0.);return normalize(vec3(map(p+e.xyy).x-map(p-e.xyy).x,map(p+e.yxy).x-map(p-e.yxy).x,map(p+e.yyx).x-map(p-e.yyx).x));}
+ void main(){vec2 uv=(gl_FragCoord.xy-.5*R)/min(R.x,R.y);uv.x-=W*.34;uv.y-=(1.-W)*.48+W*.02;
+  vec3 ro=vec3(0.,0.,6.+(1.-W)*1.8+W*4.5),rd=normalize(vec3(uv,-1.8));float t=0.;vec2 h;bool hit=false;
+  for(int i=0;i<90;i++){h=map(ro+rd*t);if(h.x<.001){hit=true;break;}t+=h.x*.85;if(t>14.)break;}
+  if(!hit){gl_FragColor=vec4(0.);return;}
+  vec3 p=ro+rd*t,n=nor(p),q=xf(p),L=normalize(vec3(-.5,.7,.6));
+  float d=max(dot(n,L),0.),fr=pow(1.-max(dot(n,-rd),0.),2.5);
+  float sp=pow(max(dot(reflect(-L,n),-rd),0.),50.);
+  float sp2=pow(max(dot(reflect(-normalize(vec3(.8,.2,.5)),n),-rd),0.),20.);
+  vec3 col;
+  if(h.y==1.){col=vec3(.1,.62,.85)*(.5+.6*d)+sp*.8;}
+  else{
+   float lvl=.55+.06*sin(T*1.6+q.x*3.)+.04*sin(T*2.3+q.z*4.);
+   float wet=smoothstep(lvl+.02,lvl-.02,q.y);
+   vec3 deep=vec3(.05,.25,.75),glass=vec3(.55,.75,.98);
+   col=mix(glass,deep,wet*(.75+.25*(1.-fr)));
+   col*=.6+.5*d;
+   float caus=wet*pow(.5+.5*sin(q.y*9.-T*2.+sin(q.x*5.+T)),6.);col+=vec3(.3,.6,1.)*caus*.25;
+   float band=step(abs(q.y+.05),.32);col=mix(col,mix(vec3(.04,.16,.38),vec3(.05,.6,.78),step(.5,fract(atan(q.z,q.x)/6.2832*3.))*step(abs(q.y+.05),.12)),band*.9);
+   col+=vec3(.7,.85,1.)*fr*.55+vec3(1.)*(sp*.9+sp2*.25);
+   float edge=smoothstep(lvl-.03,lvl,q.y)*smoothstep(lvl+.03,lvl,q.y);col+=vec3(.8,.95,1.)*edge*.5*(1.-band);}
+  gl_FragColor=vec4(col,1.);}`;
+ function mk(t,s){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o}
+ const pr=gl.createProgram();gl.attachShader(pr,mk(gl.VERTEX_SHADER,VS));gl.attachShader(pr,mk(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);
+ if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){cv.remove();return}
+ gl.useProgram(pr);const bf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+ const lp=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);
+ const U=x=>gl.getUniformLocation(pr,x),uR=U('R'),uT=U('T'),uM=U('M'),uW=U('W');
+ let mx=0,my=0,tx=0,ty=0,vis=true,run=false;const t0=performance.now();
+ function size(){const dpr=Math.min(devicePixelRatio||1,innerWidth<700?1.5:1.25);cv.width=cv.clientWidth*dpr;cv.height=cv.clientHeight*dpr;gl.viewport(0,0,cv.width,cv.height)}
+ size();addEventListener('resize',()=>{size();if(RM)draw(2)});
+ addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5},{passive:true});
+ function draw(t){mx+=(tx-mx)*.05;my+=(ty-my)*.05;gl.uniform2f(uR,cv.width,cv.height);gl.uniform1f(uT,t);gl.uniform2f(uM,mx,my);gl.uniform1f(uW,innerWidth>=980?1:0);gl.drawArrays(gl.TRIANGLES,0,3)}
+ function f(x){if(!vis){run=false;return}draw((x-t0)/1000);requestAnimationFrame(f)}
+ new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis&&!RM&&!run){run=true;requestAnimationFrame(f)}}).observe(cv);
+ if(RM)draw(2)})();
+</script>
+</body>
+</html>
