@@ -98,7 +98,7 @@ body.home { background: var(--bg); --bar-h: 64px; }
 .x3 { display: grid; grid-template-columns: auto 1fr; gap: var(--s-4); align-items: start; padding-top: var(--s-5); border-top: 1px solid var(--line); }
 .x3 b { font: 800 clamp(3rem, 2rem + 3vw, 4.5rem)/0.9 var(--display); color: var(--accent); letter-spacing: -0.04em; }
 .x3 p { font-size: var(--t-md); }
-.ba { position: relative; aspect-ratio: 16 / 11; border-radius: var(--r-lg); overflow: hidden; box-shadow: 0 40px 80px -30px var(--shadow-2); --cut: 50%; user-select: none; }
+.ba { position: relative; aspect-ratio: 16 / 10; border-radius: var(--r-lg); overflow: hidden; box-shadow: 0 40px 80px -30px var(--shadow-2); --cut: 50%; user-select: none; }
 .ba-old, .ba-new { position: absolute; inset: 0; }
 .ba-old { background: var(--old-paper); font-family: var(--font-old); color: var(--old-ink); }
 .bo-title { background: var(--old-band); color: var(--old-band-ink); text-align: center; font-weight: 700; font-size: clamp(14px, 1.6vw, 22px); padding: 3% 2%; }
@@ -108,7 +108,8 @@ body.home { background: var(--bg); --bar-h: 64px; }
 .bo-menu span { color: var(--old-link); text-decoration: underline; }
 .bo-img { aspect-ratio: 16 / 7; background: var(--old-bg); border: 2px inset var(--old-ink); margin-bottom: 4%; }
 .bo-foot { margin-top: 6%; font-size: 0.8em; opacity: 0.7; }
-.ba-new { background: var(--phone-screen); color: var(--phone-ink); clip-path: inset(0 0 0 var(--cut)); padding: 0 5% 5%; display: grid; align-content: start; gap: 3%; }
+.ba-new { background: var(--phone-screen); color: var(--phone-ink); clip-path: inset(0 0 0 var(--cut)); }
+.ba-new img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
 .bn-open { margin: 0 -6%; background: var(--accent); color: var(--accent-ink); font-weight: 600; font-size: clamp(11px, 1vw, 14px); padding: 2% 6%; }
 .bn-top { display: flex; justify-content: space-between; align-items: center; font-size: clamp(13px, 1.4vw, 20px); }
 .bn-top b { font-family: var(--display); font-weight: 800; }
@@ -121,7 +122,7 @@ body.home { background: var(--bg); --bar-h: 64px; }
 .bn-rate { display: flex; gap: 2%; align-items: baseline; font-size: clamp(11px, 1vw, 14px); color: var(--phone-soft); }
 .bn-rate b { font: 800 clamp(18px, 2vw, 28px) var(--display); color: var(--phone-ink); }
 .ba-line { position: absolute; top: 0; bottom: 0; left: var(--cut); width: 3px; margin-left: -1.5px; background: var(--surface); box-shadow: 0 0 0 1px var(--shadow); pointer-events: none; }
-.ba-line span { position: absolute; top: 50%; left: 50%; width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 50%; background: var(--surface); box-shadow: 0 6px 20px var(--shadow-2); }
+.ba-line span { position: absolute; top: 50%; left: 50%; width: 44px; height: 44px; translate: -50% -50%; border-radius: 50%; background: var(--surface); box-shadow: 0 6px 20px var(--shadow-2); }
 .ba-line span::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent 30%, var(--ink) 30% 36%, transparent 36% 64%, var(--ink) 64% 70%, transparent 70%); clip-path: polygon(20% 50%, 38% 30%, 38% 70%, 20% 50%, 62% 30%, 80% 50%, 62% 70%); }
 .ba-range { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; }
 .ba-range:focus-visible + .ba-tag { outline: 3px solid var(--focus); }
