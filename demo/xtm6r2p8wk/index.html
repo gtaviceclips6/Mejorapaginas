@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>extraMURS Arquitectura · Constructora y estudio de arquitectura en Valencia</title>
+<meta name="description" content="extraMURS: empresa constructora y estudio de arquitectura en Alboraya (Valencia). Chalets, casas, reformas integrales y construcción para arquitectos. Más de 10 años de experiencia.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f3f6f4">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;600;700;800&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:oklch(97% .005 170);--bg-2:oklch(99.6% .002 170);--ink:oklch(25% .03 300);--ink-2:oklch(43% .02 200);--ink-3:oklch(58% .02 200);
+  --line:oklch(89% .01 180);--teal:oklch(52% .12 160);--teal-2:oklch(44% .11 162);--teal-l:oklch(94% .03 160);--amber:oklch(80% .14 160);--wa:oklch(63% .15 150);
+  --night:oklch(22% .03 300);--night-2:oklch(28% .035 300);--night-line:oklch(36% .035 300);
+  --font-display:'Exo 2',system-ui,sans-serif;--font-body:'Inter Tight',system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);--max:1200px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{-webkit-text-size-adjust:100%}
+body{font:17px/1.6 var(--font-body);color:var(--ink);background:var(--bg);-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:10px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.demo-bar{position:relative;z-index:50;background:var(--ink);color:var(--bg);font-size:13px;text-align:center;padding:7px 14px}
+h1,h2,h3{font-family:var(--font-display);font-weight:800;letter-spacing:-.04em;line-height:.95;overflow-wrap:break-word;min-width:0}
+h2{font-size:clamp(42px,7.6vw,90px)}
+.k{font-size:15px;color:var(--ink-3);font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:999px;font-weight:700;font-size:17px;border:0;cursor:pointer;transition:transform .12s var(--ease),background-color .2s var(--ease),box-shadow .2s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:20px;height:20px}
+.b-teal{background:var(--teal);color:#fff;box-shadow:0 12px 30px -12px var(--teal)}
+.b-wa{background:var(--wa);color:#fff}
+.b-glass{background:oklch(100% 0 0/.66);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.b-amber{background:var(--amber);color:var(--ink)}
+@media (hover:hover){.b-teal:hover{background:var(--teal-2)}.b-glass:hover{background:#fff}}
+header{position:fixed;left:0;right:0;top:44px;z-index:40;transition:top .3s var(--ease)}
+header.up{top:10px}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:10px;height:62px;margin:0 12px;padding:0 8px 0 16px;border-radius:999px;background:oklch(100% 0 0/.66);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.8),0 10px 30px -20px oklch(25% .02 200/.5);max-width:var(--max);transition:background-color .3s var(--ease),color .3s var(--ease)}
+@media (min-width:1224px){.hd{margin:0 auto}}
+header.dark .hd{background:oklch(27% .03 210/.66);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.08);color:var(--bg)}
+.brand b{font:800 21px/1 var(--font-display);letter-spacing:-.03em;display:block}
+.brand small{display:block;font-size:12px;opacity:.65;margin-top:3px}
+.hd nav{display:none;gap:4px}
+.hd nav a{padding:8px 14px;border-radius:999px;font-size:16px;opacity:.75;transition:opacity .2s var(--ease),background-color .2s var(--ease)}
+@media (hover:hover){.hd nav a:hover{opacity:1;background:oklch(50% .02 200/.1)}}
+.hd .btn{min-height:46px;padding:0 18px;font-size:16px}
+@media (min-width:980px){.hd nav{display:flex}}
+@media (max-width:420px){.hd .btn span{display:none}.hd .btn{padding:0 14px}}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:130px 0 40px;overflow:hidden;background:radial-gradient(70% 55% at 70% 32%,var(--bg-2),transparent 70%),linear-gradient(var(--teal-l),var(--bg))}
+#gl{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:oklch(100% 0 0/.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.9);font-size:15px;font-weight:700}
+.chip i{width:9px;height:9px;border-radius:50%;background:var(--wa)}
+.chip i.off{background:var(--ink-3)}
+.hero h1{font-size:clamp(58px,13.5vw,156px);max-width:9ch}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln span{display:block;animation:up 1.1s var(--ease) both}
+.hero h1 .ln:nth-child(2) span{animation-delay:.1s}
+.hero h1 em{font-style:normal;color:var(--teal)}
+@keyframes up{from{transform:translateY(110%)}}
+.hb{display:grid;gap:22px;margin-top:22px;align-items:end}
+.hb p{font-size:20px;color:var(--ink-2);max-width:34ch;line-height:1.5}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+@media (min-width:980px){.hb{grid-template-columns:minmax(0,1fr) auto}}
+section.pad{padding:90px 0}
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px;margin-bottom:30px}
+.sh p{font-size:19px;color:var(--ink-2);max-width:38ch}
+/* adaptaciones */
+.ad{display:grid;gap:18px}
+@media (min-width:980px){.ad{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}}
+.list{display:grid;gap:8px}
+.it{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;align-items:center;min-height:72px;padding:10px 16px;border-radius:20px;border:0;cursor:pointer;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);text-align:left;transition:background-color .2s var(--ease),color .2s var(--ease),transform .12s var(--ease)}
+.it:active{transform:scale(.98)}
+.it svg{width:44px;height:44px;color:var(--teal)}
+.it b{font:700 21px/1.15 var(--font-display);letter-spacing:-.02em;display:block}
+.it[aria-pressed=true]{background:var(--ink);color:#fff;box-shadow:none}
+.it[aria-pressed=true] svg{color:var(--amber)}
+.det{position:sticky;top:96px;border-radius:30px;background:var(--teal);color:#fff;padding:28px;display:grid;gap:14px;min-height:330px;align-content:start}
+.det h3{font-size:clamp(38px,4.6vw,58px)}
+.det p{font-size:19px;color:oklch(94% .02 185);max-width:36ch}
+.det .btn{justify-self:start}
+.det small{font-size:14px;color:oklch(88% .03 185)}
+/* chapa */
+.fuse{height:200px;background:linear-gradient(var(--bg),var(--night))}
+.night{background:var(--night);color:var(--bg);padding:20px 0 110px}
+.night h2{color:var(--bg)}
+.night .k{color:oklch(78% .08 70)}
+.ch{display:grid;gap:30px;align-items:center}
+@media (min-width:980px){.ch{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:60px}}
+.night .lead{color:oklch(84% .02 200);font-size:20px;max-width:40ch;margin-top:18px}
+.shot{border-radius:30px;background:var(--night-2);padding:26px;display:grid;gap:16px}
+.shot ol{list-style:none;display:grid;gap:4px;counter-reset:s}
+.shot li{display:flex;gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--night-line);font-size:19px;counter-increment:s}
+.shot li::before{content:counter(s);font:800 34px/1 var(--font-display);color:var(--amber);width:30px}
+/* mecanica */
+.mec{display:grid;gap:12px}
+@media (min-width:980px){.mec{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.mec article{border-radius:26px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);padding:24px;display:grid;gap:10px}
+.mec h3{font-size:34px}
+.mec p{color:var(--ink-2)}
+/* contacto */
+.now{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border-radius:999px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);font-weight:700}
+.now i{width:10px;height:10px;border-radius:50%;background:var(--wa)}
+.now.off i{background:var(--ink-3)}
+.tel{display:block;font:800 clamp(56px,13vw,160px)/.9 var(--font-display);letter-spacing:-.05em;margin:18px 0 30px;white-space:nowrap;transition:color .3s var(--ease)}
+@media (hover:hover){.tel:hover{color:var(--teal)}}
+.cg{display:grid;gap:12px}
+@media (min-width:980px){.cg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cc{border-radius:24px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);padding:22px;display:flex;flex-direction:column;gap:14px}
+.cc b{font-size:19px}
+.hours{display:grid;gap:6px}
+.hours div{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.hours div.today{font-weight:700;color:var(--teal)}
+form{display:grid;gap:10px}
+input,select{width:100%;font:17px var(--font-body);padding:14px 16px;border-radius:14px;border:0;box-shadow:inset 0 0 0 1px var(--line);background:var(--bg);color:var(--ink)}
+input:focus-visible,select:focus-visible{outline:none;box-shadow:inset 0 0 0 3px var(--teal)}
+.ok{display:none;color:var(--teal);font-weight:700}
+footer{padding:30px 0 120px;font-size:15px;color:var(--ink-3)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.dock{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:6px;padding:6px;border-radius:999px;background:oklch(22% .02 210/.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 20px 40px -16px oklch(10% .02 210/.6);transition:transform .4s var(--ease),opacity .3s var(--ease);opacity:0;transform:translate(-50%,140%)}
+.dock.show{opacity:1;transform:translateX(-50%)}
+.dock a{display:flex;align-items:center;gap:8px;min-height:50px;padding:0 20px;border-radius:999px;color:#fff;font-weight:700;font-size:16px;white-space:nowrap;transition:transform .12s var(--ease)}
+.dock a:active{transform:scale(.95)}
+.dock a:first-child{background:oklch(100% 0 0/.12)}.dock a:last-child{background:var(--wa)}
+.dock svg{width:18px;height:18px}
+@media (min-width:980px){.dock{display:none}footer{padding-bottom:30px}}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.dock{opacity:1;transform:translateX(-50%)}}
+/* proyectos */
+.pj{display:grid}
+.pj a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;padding:22px 0;border-top:1px solid var(--line);transition:color .2s var(--ease)}
+.pj a:last-child{border-bottom:1px solid var(--line)}
+.pj h3{font-size:clamp(30px,4.6vw,58px);font-weight:700}
+.pj span{font-size:15px;color:var(--ink-3);font-weight:600}
+@media (hover:hover){.pj a:hover{color:var(--teal)}}
+.photos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:30px}
+.photos img{border-radius:24px;width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+@media (min-width:980px){.photos{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,2fr)}.photos .txt{align-self:end}}
+.photos .txt{grid-column:1/-1;font-size:19px;color:var(--ink-2);max-width:40ch}
+@media (min-width:980px){.photos .txt{grid-column:auto}}
+.rate{display:inline-flex;align-items:baseline;gap:10px;font:300 clamp(80px,11vw,140px)/.9 var(--font-display);letter-spacing:-.04em;color:var(--amber)}
+.rate small{font:600 17px/1.3 var(--font-body);letter-spacing:0;color:oklch(84% .02 300)}
+</style>
+</head>
+<body>
+<div class="demo-bar">Propuesta de rediseño preparada por MejoraPaginas · Demo no oficial</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></symbol>
+ 
+ <symbol id="i-casa" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 20 22 8l16 12"/><path d="M10 17v19h24V17"/><path d="M18 36v-9h8v9"/></symbol>
+ <symbol id="i-reforma" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M8 36h28"/><rect x="10" y="10" width="24" height="18" rx="2"/><path d="M10 19h24M22 10v18"/></symbol>
+ <symbol id="i-rehab" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M8 36V14l14-6 14 6v22z"/><path d="M15 36V24h6v12M26 20h5v5h-5z"/></symbol>
+ <symbol id="i-arq" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M22 6 10 38M22 6l12 32M14 28h16"/><circle cx="22" cy="6" r="2"/></symbol>
+</svg>
+
+<header id="hdr"><div class="hd">
+ <a class="brand" href="#inicio"><b>extraMURS</b><small>Constructora y arquitectura</small></a>
+ <nav aria-label="Principal"><a href="#proyecto">Tu proyecto</a><a href="#obras">Obras</a><a href="#equipo">Equipo</a><a href="#contacto">Contacto</a></nav>
+ <a class="btn b-wa" href="https://wa.me/34646759980?text=Hola%20extraMURS%2C%20quiero%20contaros%20mi%20proyecto" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span>WhatsApp</span></a>
+</div></header>
+
+<main id="inicio">
+<section class="hero" aria-label="Portada">
+ <canvas id="gl" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <div class="chips"><span class="chip"><i></i>Más de 10 años de experiencia</span><span class="chip">4,2 en Google</span></div>
+  <h1><span class="ln"><span>Construye</span></span><span class="ln"><span><em>tus sueños.</em></span></span></h1>
+  <div class="hb">
+   <p>Constructora y estudio de arquitectura: chalets, casas y reformas integrales en Valencia.</p>
+   <div class="cta"><a class="btn b-teal" href="https://wa.me/34646759980?text=Hola%20extraMURS%2C%20quiero%20contaros%20mi%20proyecto" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Cuéntanos tu proyecto</a><a class="btn b-glass" href="#obras">Ver obras</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="pad" id="proyecto" style="padding-top:30px"><div class="wrap">
+ <div class="sh"><h2>¿Qué quieres construir?</h2><p>Elige y cuéntanos tu idea: arquitectura y construcción con el mismo equipo.</p></div>
+ <div class="ad">
+  <div class="list" role="group" aria-label="Tipo de proyecto">
+   <button class="it" type="button" aria-pressed="true" data-i="0"><svg><use href="#i-casa"/></svg><span><b>Un chalet o una casa</b></span></button>
+   <button class="it" type="button" aria-pressed="false" data-i="1"><svg><use href="#i-reforma"/></svg><span><b>Una reforma integral</b></span></button>
+   <button class="it" type="button" aria-pressed="false" data-i="2"><svg><use href="#i-rehab"/></svg><span><b>Rehabilitar una vivienda</b></span></button>
+   <button class="it" type="button" aria-pressed="false" data-i="3"><svg><use href="#i-arq"/></svg><span><b>Soy arquitecto</b></span></button>
+  </div>
+  <div class="det rv" aria-live="polite"><span class="k" style="color:oklch(92% .04 160)">extraMURS</span><h3 id="dt"></h3><p id="dp"></p><a class="btn b-amber" id="dw" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Hablar de mi proyecto</a></div>
+ </div>
+</div></section>
+
+<section class="pad" id="obras" style="padding-top:20px"><div class="wrap">
+ <div class="sh"><h2>Obras.</h2><p>Algunos de nuestros proyectos.</p></div>
+ <div class="pj">
+  <a class="rv" href="https://extramurs.com/" target="_blank" rel="noopener"><h3>Rehabilitación de vivienda en Alboraya</h3><span>Rehabilitación</span></a>
+  <a class="rv" href="https://extramurs.com/" target="_blank" rel="noopener"><h3>Rehabilitación de vivienda unifamiliar</h3><span>Rehabilitación</span></a>
+  <a class="rv" href="https://extramurs.com/" target="_blank" rel="noopener"><h3>Reforma de baño estilo spa</h3><span>Reforma</span></a>
+  <a class="rv" href="https://extramurs.com/" target="_blank" rel="noopener"><h3>Reforma integral en Massamagrell</h3><span>Reforma integral</span></a>
+ </div>
+ <div class="photos">
+  <img class="rv" src="img/pasillo.webp" alt="Pasillo reformado con suelo hidráulico restaurado y paredes blancas" width="286" height="944" loading="lazy">
+  <img class="rv" src="img/fachada.webp" alt="Fachada rehabilitada con ladrillo visto y ventanas nuevas" width="260" height="462" loading="lazy">
+  <p class="txt rv">Suelos hidráulicos que se recuperan, fachadas que vuelven a lucir: cada obra, cuidada de principio a fin.</p>
+ </div>
+</div></section>
+
+<div class="fuse" aria-hidden="true"></div>
+<section class="night" id="equipo"><div class="wrap ch">
+ <div class="rv"><span class="k">Un solo equipo</span><h2>Arquitectura y construcción propia.</h2><p class="lead">Diseñamos y construimos con nuestro propio equipo. También trabajamos como constructora para arquitectos.</p><div class="cta" style="margin-top:24px"><a class="btn b-amber" href="mailto:info@extramurs.com?subject=Portfolio">Enviar portfolio</a></div></div>
+ <div class="shot rv"><span class="rate">4,2<small>en Google<br>29 opiniones</small></span><p style="color:oklch(84% .02 300)">Conoce al mejor equipo: el tuyo.</p></div>
+</div></section>
+
+<section class="pad" id="contacto"><div class="wrap">
+ <span class="k">Hablemos de tu obra</span>
+ <a class="tel" href="https://wa.me/34646759980?text=Hola%20extraMURS%2C%20quiero%20contaros%20mi%20proyecto" target="_blank" rel="noopener">646 759 980</a>
+ <div class="cg">
+  <div class="cc"><span class="k">WhatsApp</span><b>646 759 980</b><a class="btn b-wa" href="https://wa.me/34646759980?text=Hola%20extraMURS%2C%20quiero%20contaros%20mi%20proyecto" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a><span class="k">Correo</span><a href="mailto:info@extramurs.com" style="font-weight:700">info@extramurs.com</a></div>
+  <div class="cc"><span class="k">Dónde estamos</span><b>Alboraya (Valencia)</b><a class="btn b-glass" href="https://maps.google.com/?q=Empresa+Constructora+extraMURS+Arquitectura" target="_blank" rel="noopener">Cómo llegar</a><span class="k">Horario</span><p class="gap" style="padding:10px 14px;border-radius:14px;box-shadow:inset 0 0 0 1px var(--line);color:var(--ink-2)">Aquí irá vuestro horario.</p></div>
+  <div class="cc"><span class="k">Te llamamos</span><form id="f" novalidate><input placeholder="Tu nombre" aria-label="Nombre" autocomplete="name"><input type="tel" inputmode="tel" placeholder="Tu teléfono" aria-label="Teléfono" autocomplete="tel"><select aria-label="Proyecto"><option>Chalet o casa</option><option>Reforma integral</option><option>Rehabilitación</option><option>Soy arquitecto</option></select><button class="btn b-teal" type="submit">Enviar</button><p class="ok" id="ok" role="status">Mensaje enviado (demo)</p></form></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>extraMURS Arquitectura · Empresa constructora · Alboraya (Valencia)</span><span>Chalets, casas, reformas integrales y construcción para arquitectos</span></div></footer>
+<nav class="dock" aria-label="Contacto rápido"><a href="mailto:info@extramurs.com"><svg><use href="#tel"/></svg>Correo</a><a href="https://wa.me/34646759980?text=Hola%20extraMURS%2C%20quiero%20contaros%20mi%20proyecto" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a></nav>
+
+<script>
+document.documentElement.classList.add('js');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=id=>document.getElementById(id);
+const A=[['Un chalet o una casa','Construcción de chalets y casas en Valencia: del proyecto de arquitectura a la entrega de llaves.','un chalet o una casa'],
+ ['Una reforma integral','Reformas integrales de vivienda, como la que hicimos en Massamagrell, y baños nuevos de arriba abajo.','una reforma integral'],
+ ['Rehabilitar una vivienda','Rehabilitamos viviendas y fachadas respetando lo que vale la pena conservar, como los suelos hidráulicos.','rehabilitar una vivienda'],
+ ['Soy arquitecto','Trabajamos como constructora para arquitectos: tu proyecto, ejecutado por nuestro equipo.','construir un proyecto de arquitecto']];
+function pick(i){$('dt').textContent=A[i][0];$('dp').textContent=A[i][1];$('dw').href='https://wa.me/34646759980?text='+encodeURIComponent('Hola extraMURS, quiero hablar sobre '+A[i][2]+'.');
+ document.querySelectorAll('.it').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===i))}
+document.querySelectorAll('.it').forEach(b=>b.onclick=()=>pick(+b.dataset.i));pick(0);
+const hdr=$('hdr'),dock=document.querySelector('.dock'),night=$('equipo');
+function onS(){hdr.classList.toggle('up',scrollY>30);dock.classList.toggle('show',scrollY>innerHeight*.55);const r=night.getBoundingClientRect();hdr.classList.toggle('dark',r.top<60&&r.bottom>60)}
+addEventListener('scroll',onS,{passive:true});onS();
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+$('f').onsubmit=e=>{e.preventDefault();$('ok').style.display='block'};
+/* portada 3D: una casa que se construye sola: losa, muros que suben con sus ventanas y el tejado que baja a su sitio; dibujada en vivo con WebGL */
+(function(){const cv=$('gl'),gl=cv.getContext('webgl',{antialias:false,alpha:true,premultipliedAlpha:false});
+ if(!gl){cv.remove();return}
+ const VS='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+ const FS=`precision highp float;uniform vec2 R;uniform float T;uniform vec2 M;uniform float W;
+ mat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
+ float rbox(vec3 p,vec3 b,float r){vec3 q=abs(p)-b+r;return length(max(q,0.))+min(max(q.x,max(q.y,q.z)),0.)-r;}
+ float smin(float a,float b,float k){float h=clamp(.5+.5*(b-a)/k,0.,1.);return mix(b,a,h)-k*h*(1.-h);}
+ float whl(vec3 q){vec2 d=vec2(length(q.xy)-.4,abs(q.z)-.15);return min(max(d.x,d.y),0.)+length(max(d,0.))-.04;}
+ float F(){return fract(T/10.);}
+ float HW(){float f=F();return 1.25*smoothstep(.04,.34,f)*(1.-smoothstep(.9,.99,f));}
+ float RY(){float f=F();return mix(4.5,1.38,smoothstep(.38,.58,f))+3.*smoothstep(.86,.95,f);}
+ vec3 pose(vec3 p){p.xz*=rot(.7+M.x*.8+.25*sin(T*.18));p.yz*=rot(.32+M.y*.25);p.y+=.9;return p;}
+ float prism(vec3 p,vec2 h){vec3 q=abs(p);return max(q.z-h.y,max(q.x*.7071+p.y*.7071,-p.y)-h.x*.7071);}
+ vec2 map(vec3 p){p=pose(p);
+  vec2 r=vec2(rbox(p-vec3(0.,.05,0.),vec3(1.75,.06,1.35),.03),1.);
+  float H=max(HW(),.001);
+  float o=rbox(p-vec3(0.,.11+H*.5,0.),vec3(1.4,H*.5,1.05),.01);float i=rbox(p-vec3(0.,.11+H*.5,0.),vec3(1.28,H*.5+.1,.93),.0);float w=max(o,-i);
+  float win=min(rbox(p-vec3(.72,.82,0.),vec3(.26,.24,1.2),.02),rbox(p-vec3(-.72,.82,0.),vec3(.26,.24,1.2),.02));
+  win=min(win,rbox(p-vec3(0.,.5,1.),vec3(.2,.4,.2),.02));win=min(win,rbox(p-vec3(1.4,.75,.4),vec3(.2,.22,.25),.02));
+  w=max(w,-win);if(w<r.x)r=vec2(w,0.);
+  float rf=prism((p-vec3(0.,RY(),0.)).zyx,vec2(1.02,1.55));rf=max(rf,-prism((p-vec3(0.,RY()-.1,0.)).zyx,vec2(.9,1.65)));if(rf<r.x)r=vec2(rf,2.);
+  float gr=max(length(p.xz*vec2(.55,.75))-1.6,abs(p.y+.02)-.02);if(gr<r.x)r=vec2(gr,3.);
+  return r;}
+ vec3 nor(vec3 p){vec2 e=vec2(.0015,0.);return normalize(vec3(map(p+e.xyy).x-map(p-e.xyy).x,map(p+e.yxy).x-map(p-e.yxy).x,map(p+e.yyx).x-map(p-e.yyx).x));}
+ vec3 env(vec3 d){float y=d.y*.5+.5;vec3 c=mix(vec3(.85,.88,.87),vec3(.99,.995,.99),y);float a=atan(d.x,d.z);c-=vec3(.5)*smoothstep(.9,.99,sin(a*3.+.6))*smoothstep(-.3,.4,d.y);return c;}
+ void main(){vec2 uv=(gl_FragCoord.xy-.5*R)/min(R.x,R.y);uv.x-=W*.4;uv.y-=(1.-W)*.36+W*.02;
+  vec3 ro=vec3(0.,0.,13.5+(1.-W)*1.+W*4.),rd=normalize(vec3(uv,-1.8));float t=0.;vec2 h;bool hit=false;
+  for(int i=0;i<110;i++){h=map(ro+rd*t);if(h.x<.001){hit=true;break;}t+=h.x*.85;if(t>22.)break;}
+  if(!hit){gl_FragColor=vec4(0.);return;}
+  vec3 p=ro+rd*t,n=nor(p),q=pose(p);float fr=pow(1.-max(dot(n,-rd),0.),3.);vec3 col;float al=1.;
+  float dif=max(dot(n,normalize(vec3(.5,.8,.4))),0.),amb=.5+.5*n.y;
+  if(h.y<.5){col=vec3(.97,.96,.94)*(.45+.45*dif+.15*amb);col=mix(col,vec3(.3,.75,.55),smoothstep(.02,0.,abs(q.y-.11-HW()))*.0);}
+  else if(h.y<1.5){col=vec3(.62,.62,.64)*(.5+.5*dif);}
+  else if(h.y<2.5){col=vec3(.76,.38,.25)*(.4+.65*dif)+fr*.1;}
+  else{al=smoothstep(1.6,.6,length(q.xz*vec2(.55,.75)));col=vec3(.55,.8,.62)*(.75+.25*dif);}
+  col+=vec3(.2,.6,.45)*fr*.15;
+  gl_FragColor=vec4(col,al);}`;
+ function mk(t,s){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o}
+ const pr=gl.createProgram();gl.attachShader(pr,mk(gl.VERTEX_SHADER,VS));gl.attachShader(pr,mk(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);
+ if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){cv.remove();return}
+ gl.useProgram(pr);gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);const bf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+ const lp=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);
+ const U=x=>gl.getUniformLocation(pr,x),uR=U('R'),uT=U('T'),uM=U('M'),uW=U('W');
+ let mx=0,my=0,tx=0,ty=0,vis=true,run=false;const t0=performance.now();
+ function size(){const dpr=Math.min(devicePixelRatio||1,innerWidth<700?1.5:1.25);cv.width=cv.clientWidth*dpr;cv.height=cv.clientHeight*dpr;gl.viewport(0,0,cv.width,cv.height)}
+ size();addEventListener('resize',()=>{size();if(RM)draw(4)});
+ addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5},{passive:true});
+ function draw(t){mx+=(tx-mx)*.05;my+=(ty-my)*.05;gl.uniform2f(uR,cv.width,cv.height);gl.uniform1f(uT,t);gl.uniform2f(uM,mx,my);gl.uniform1f(uW,innerWidth>=980?1:0);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.drawArrays(gl.TRIANGLES,0,3)}
+ function f(x){if(!vis){run=false;return}draw((x-t0)/1000);requestAnimationFrame(f)}
+ new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis&&!RM&&!run){run=true;requestAnimationFrame(f)}}).observe(cv);
+ if(RM)draw(4)})();
+</script>
+</body>
+</html>
