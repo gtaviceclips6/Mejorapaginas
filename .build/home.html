@@ -104,6 +104,7 @@
       <div class="chips" id="svc-chips" role="group" aria-label="Tipo de negocio"></div>
     </div>
     <div class="svc-grid" id="svc-grid" aria-live="polite"></div>
+    <div class="svc-more-wrap"><button type="button" class="btn btn-s" id="svc-more" hidden>Ver todos los servicios</button></div>
   </div>
 </section>
 
@@ -342,18 +343,22 @@
   /* ---------- buscador de servicios ---------- */
   var SECTORS = [['todos', 'Todos'], ['rest', 'Restaurantes y bares'], ['clin', 'Clínicas'], ['taller', 'Talleres'], ['oficio', 'Reformas y oficios'], ['tienda', 'Comercios'], ['pelu', 'Peluquería y estética'], ['gest', 'Gestorías'], ['inmo', 'Inmobiliarias'], ['acad', 'Academias']];
   var sel = 'todos', q = '';
-  var chips = $('#svc-chips'), grid = $('#svc-grid'), qi = $('#svc-q');
+  var chips = $('#svc-chips'), grid = $('#svc-grid'), qi = $('#svc-q'), more = $('#svc-more'), open = false;
   function norm(s) { return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
   function drawChips() { chips.innerHTML = SECTORS.map(function (s) { return '<button type="button" class="chip' + (s[0] === sel ? ' on' : '') + '" aria-pressed="' + (s[0] === sel) + '" data-s="' + s[0] + '">' + s[1] + '</button>'; }).join(''); }
   function drawGrid() {
     var nq = norm(q.trim());
     var list = SVC.filter(function (v) { return (sel === 'todos' || v.s.indexOf(sel) >= 0) && (!nq || norm(v.t + ' ' + v.d + ' ' + (v.kw || '')).indexOf(nq) >= 0); });
+    var cap = (open || nq || sel !== 'todos') ? list.length : 6, rest = list.length - cap;
+    if (more) { more.hidden = rest <= 0; more.textContent = 'Ver los ' + list.length + ' servicios'; }
+    list = list.slice(0, cap);
     grid.innerHTML = list.length ? list.map(function (v) { return '<article class="svc' + (v.k === 'main' ? ' main' : '') + '"><h3>' + esc(v.t) + '</h3><p>' + esc(v.d) + '</p><span class="tag' + (v.tag === 'Incluido' ? ' inc' : '') + '">' + esc(v.tag) + '</span></article>'; }).join('')
       : '<p class="svc-empty">No hay nada con «' + esc(q) + '». Contadnos qué necesitáis en el formulario y os decimos si lo hacemos.</p>';
   }
   if (chips && grid) {
     chips.addEventListener('click', function (e) { var b = e.target.closest('[data-s]'); if (!b) return; sel = b.getAttribute('data-s'); drawChips(); drawGrid(); });
     qi.addEventListener('input', function () { q = qi.value; drawGrid(); });
+    if (more) more.addEventListener('click', function () { open = true; drawGrid(); });
     drawChips(); drawGrid();
   }
 

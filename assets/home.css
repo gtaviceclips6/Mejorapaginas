@@ -281,3 +281,5 @@ body.home { background: var(--bg); --bar-h: 64px; }
 @media (min-width: 901px) and (max-width: 1200px) {
   .svc-grid, .prom-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+.svc-more-wrap { display: flex; justify-content: center; margin-top: var(--s-6); }
