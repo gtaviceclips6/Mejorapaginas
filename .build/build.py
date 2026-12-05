@@ -48,7 +48,7 @@ def build_home():
     h = head('Diseño de páginas web para negocios: 360 € · MejoraPaginas',
              'Diseño de páginas web para negocios en Valencia y toda España: web nueva o renovada por 360 € + IVA, publicada al día siguiente del pago. Demo gratis antes de pagar.',
              'https://mejorapaginas.com/',
-             extra='<link rel="stylesheet" href="/assets/home.css">\n<link rel="preload" as="image" href="/img/film/d/1.webp" media="(min-aspect-ratio: 1/1)">\n' + rd('jsonld.html') + '\n',
+             extra='<link rel="stylesheet" href="/assets/home.css">\n' + rd('jsonld.html') + '\n',
              engine=True, gancho=True)
     t = (t.replace('{{HEAD}}', h).replace('{{HEADER}}', header()).replace('{{FOOTER}}', footer())
           .replace('{{BOTS}}', bot_cards()).replace('{{EXAMPLES}}', example_cards())

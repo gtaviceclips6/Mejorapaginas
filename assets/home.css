@@ -9,7 +9,7 @@
 :root {
   --sc-canvas: var(--bg); --sc-surface: var(--surface); --sc-ink: var(--ink); --sc-ink-soft: var(--muted); --sc-accent: var(--accent); --sc-accent-ink: var(--accent-ink);
   --sc-font-display: var(--display); --sc-font-text: var(--text);
-  --phone-body: oklch(14% 0.02 266); --phone-rim: oklch(38% 0.03 266); --phone-screen: oklch(99.4% 0.003 265); --phone-ink: oklch(22% 0.04 265); --phone-soft: oklch(48% 0.03 265); --phone-line: oklch(92% 0.012 265); --phone-well: oklch(95% 0.012 265);
+  --serif-old: "Times New Roman", Georgia, serif; --old-ink: oklch(27% 0.02 80); --phone-body: oklch(14% 0.02 266); --phone-rim: oklch(38% 0.03 266); --phone-screen: oklch(99.4% 0.003 265); --phone-ink: oklch(22% 0.04 265); --phone-soft: oklch(48% 0.03 265); --phone-line: oklch(92% 0.012 265); --phone-well: oklch(95% 0.012 265);
   --old-bg: oklch(86% 0.004 250); --old-paper: oklch(96.5% 0.02 95); --old-band: oklch(36% 0.11 255); --old-band-ink: oklch(96% 0.03 95); --old-stripe: oklch(80% 0.13 90); --old-ink: oklch(26% 0.02 70); --old-link: oklch(42% 0.17 262);
   --font-old: "Times New Roman", Times, Georgia, serif;
   --rx: 0; --ry: 0;
@@ -65,12 +65,18 @@ body.home { background: var(--bg); --bar-h: 64px; }
 .lv-wa svg { width: 55%; height: 55%; fill: var(--wa-ink); }
 
 /* ---------- 2 · film ---------- */
-.film canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.film-scene { position: absolute; inset: 0; overflow: hidden; perspective: 1700px; perspective-origin: 62% 45%; background: radial-gradient(ellipse at 64% 48%, var(--night-3) 0%, var(--night) 62%); }
+.fs-grp { position: absolute; inset: 0; transform-style: preserve-3d; }
+.fs-el { position: absolute; left: 0; top: 0; transform-style: preserve-3d; will-change: transform; }
+.fs-skin { position: absolute; left: 0; top: 0; transform-origin: 0 0; overflow: hidden; }
+.fs-old { font-family: var(--serif-old); color: var(--old-ink); }
+.fs-new { font-family: var(--text); color: var(--phone-ink); }
 .film .cap { position: absolute; z-index: 2; max-width: 36rem; }
 .film .cap h2 { font-size: clamp(2.2rem, 1.4rem + 3vw, 4.4rem); line-height: 1; overflow-wrap: normal; }
 .film .cap p { margin-top: var(--s-3); color: var(--night-soft); font-size: var(--t-lg); }
 .cap-l { left: var(--gut); bottom: 14svh; }
 .cap-r { right: var(--gut); bottom: 14svh; text-align: right; max-width: 26rem; }
+.film [data-sc-stage]::after { content: ""; position: absolute; inset: auto 0 0 0; height: 40%; z-index: 1; pointer-events: none; background: linear-gradient(to top, color-mix(in oklab, var(--night) 88%, transparent), transparent); }
 .film-note { position: absolute; z-index: 2; right: var(--gut); bottom: var(--s-5); font-size: 0.8rem; color: var(--night-soft); }
 
 /* ---------- 3 · examples rail ---------- */
@@ -240,6 +246,7 @@ body.home { background: var(--bg); --bar-h: 64px; }
   .net-map .ln { stroke-dashoffset: 0; }
 }
 @media (max-width: 900px) {
+  .film-scene { perspective-origin: 50% 40%; background: radial-gradient(ellipse at 50% 38%, var(--night-3) 0%, var(--night) 62%); }
   .hero-stage { padding-top: calc(var(--bar-h) + var(--s-3)); }
   .hero-copy h1 { font-size: clamp(2.7rem, 12vw, 4rem); }
   .try .btn { flex: 1 1 100%; }
