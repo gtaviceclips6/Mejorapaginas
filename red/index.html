@@ -89,6 +89,29 @@
 .lz-link { display: flex; flex-wrap: wrap; gap: var(--s-4); align-items: center; justify-content: space-between; margin-top: var(--s-6); }
 .lz-link p { max-width: 52ch; color: var(--muted); }
 @media (max-width: 900px) { .calc, .fund { grid-template-columns: minmax(0, 1fr); } .ejemplo { grid-template-columns: minmax(0, 1fr); } }
+
+.promo-lz { margin-top: var(--s-5); display: inline-flex; flex-wrap: wrap; gap: var(--s-2) var(--s-3); align-items: center; padding: var(--s-3) var(--s-4); border-radius: var(--r-md); background: var(--night-2); border: 1px solid var(--night-line); color: var(--night-ink); font-size: var(--t-sm); max-width: 560px; }
+.promo-lz b { color: var(--night-accent); }
+.promo-lz .cd { font-variant-numeric: tabular-nums; font-weight: 700; color: var(--night-ink); }
+.prov { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(24px, 5vw, 72px); align-items: start; }
+.prov ul.why { list-style: none; padding: 0; margin: var(--s-5) 0 0; display: grid; gap: var(--s-3); }
+.prov ul.why li { padding-left: 32px; position: relative; color: var(--muted); }
+.prov ul.why li::before { content: ""; position: absolute; left: 4px; top: 6px; width: 10px; height: 6px; border: solid var(--ok); border-width: 0 0 2.5px 2.5px; transform: rotate(-45deg); }
+.seek { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-3); }
+.seek button { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; text-align: left; min-height: 72px; padding: var(--s-4); border-radius: var(--r-md); border: 1.5px solid var(--line); background: var(--surface); color: var(--ink); font: 600 1rem var(--text); cursor: pointer; transition: border-color 200ms var(--ease), transform 120ms var(--ease); }
+.seek button small { font-weight: 400; color: var(--muted); font-size: var(--t-sm); }
+.seek button:active { transform: scale(0.98); }
+@media (hover: hover) { .seek button:hover { border-color: var(--accent); } }
+.ref { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 64px); align-items: center; }
+.ref ol { margin: var(--s-4) 0 0; padding-left: 1.2em; display: grid; gap: var(--s-2); color: var(--muted); }
+.ref-box { display: grid; gap: var(--s-3); }
+.ref-box input { width: 100%; min-height: 48px; padding: 0 var(--s-4); border-radius: var(--r-sm); border: 1.5px solid var(--line); background: var(--surface-2); color: var(--ink); font: 500 0.95rem var(--text); }
+.btn-wa { background: var(--wa); color: var(--wa-ink); }
+@media (hover: hover) { .btn-wa:hover { filter: brightness(1.05); } }
+.join-wa { margin-top: var(--s-5); }
+.prov .lead, .ref .lead { margin-top: var(--s-4); }
+@media (max-width: 900px) { .prov, .ref { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 480px) { .seek { grid-template-columns: minmax(0, 1fr); } }
 @media (prefers-reduced-motion: reduce) { .net-map .ln { transition: none; stroke-dashoffset: 0; } }
 @media (max-width: 900px) {
   .rd-hero .wrap, .faq-grid, .join { grid-template-columns: minmax(0, 1fr); }
@@ -119,6 +142,7 @@
       <p class="lead">Vuestro producto estrella a precio coste para los socios, y lo suyo para vosotros.</p>
       <div class="ctas"><a class="btn btn-p" href="#unirse">Unirme gratis</a><a class="btn btn-s" href="#planes">Ver planes</a></div>
       <p class="rd-free">Entrar en la red es gratis.</p>
+      <p class="promo-lz" data-promo-red><span><b>Lanzamiento:</b> entrad en diciembre y tenéis <b>Socio Potencia gratis hasta el 31 de enero</b>.</span><span class="cd" data-cd></span></p>
     </div>
     <svg class="net-map rv" viewBox="0 0 520 420" role="img" aria-label="Negocios conectados en una red">
       <path class="ln" pathLength="1" d="M260 210 L90 80 M260 210 L430 80 M260 210 L70 300 M260 210 L450 300 M260 210 L260 380 M90 80 L430 80 M70 300 L260 380 L450 300 M90 80 L70 300 M430 80 L450 300"/>
@@ -199,6 +223,49 @@
   </div>
 </section>
 
+<section id="proveedores" class="sec" aria-labelledby="h-pv">
+  <div class="wrap prov">
+    <div class="rv">
+      <h2 id="h-pv">¿Sois proveedores? Os buscamos.</h2>
+      <p class="lead">Cada socio que entra necesita imprenta, gestoría, informática o reformas. Si sois los primeros de vuestro sector, os llegan todos.</p>
+      <ul class="why">
+        <li>Clientes nuevos cada mes, sin pagar publicidad</li>
+        <li>Destacados como primer proveedor de vuestro sector en vuestra provincia</li>
+        <li>Vosotros ponéis el límite de unidades y la zona</li>
+      </ul>
+    </div>
+    <div class="rv">
+      <p style="font-weight:600;margin-bottom:var(--s-3)">Tocad vuestro sector y os apuntáis en 1 minuto:</p>
+      <div class="seek" role="group" aria-label="Sectores que buscamos">
+        <button type="button" data-sec="Imprenta y rotulación">Imprenta y rotulación<small>Tarjetas, carteles, vinilos</small></button>
+        <button type="button" data-sec="Gestoría y asesoría">Gestoría y asesoría<small>Fiscal, laboral, contable</small></button>
+        <button type="button" data-sec="Informática">Informática<small>Equipos, redes, soporte</small></button>
+        <button type="button" data-sec="Reformas y mantenimiento">Reformas y mantenimiento<small>Pintura, electricidad, fontanería</small></button>
+        <button type="button" data-sec="Hostelería y catering">Hostelería y catering<small>Comidas de empresa, eventos</small></button>
+        <button type="button" data-sec="Limpieza">Limpieza<small>Locales y oficinas</small></button>
+        <button type="button" data-sec="Seguros">Seguros<small>Local, vehículos, responsabilidad</small></button>
+        <button type="button" data-sec="Fotografía y vídeo">Fotografía y vídeo<small>Fotos del local y producto</small></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="trae" class="sec" aria-labelledby="h-tr" style="background:var(--surface-2);border-block:1px solid var(--line)">
+  <div class="wrap ref">
+    <div class="rv">
+      <h2 id="h-tr">Traed un socio, ganad un mes.</h2>
+      <p class="lead">Por cada negocio que entre con vuestro enlace, un mes de Socio Potencia gratis para vosotros. Sin límite.</p>
+      <ol><li>Copiad vuestro enlace o mandadlo por WhatsApp.</li><li>Vuestro conocido se apunta gratis.</li><li>Os sumamos el mes en cuanto entra.</li></ol>
+    </div>
+    <div class="card ref-box rv">
+      <label for="ref-name" style="font-weight:600">Nombre de vuestro negocio</label>
+      <input id="ref-name" placeholder="Para crear vuestro enlace" autocomplete="organization">
+      <input id="ref-url" readonly aria-label="Vuestro enlace para invitar" value="https://mejorapaginas.com/red/">
+      <div class="ctas" style="margin-top:0"><a class="btn btn-wa" id="ref-wa" href="#" target="_blank" rel="noopener">Mandar por WhatsApp</a><button class="btn btn-s" type="button" id="ref-copy">Copiar enlace</button></div>
+    </div>
+  </div>
+</section>
+
 <section id="planes" class="sec" aria-labelledby="h-pl">
   <div class="wrap">
     <div class="sec-head rv"><h2 id="h-pl">Dos planes, el primero gratis.</h2></div>
@@ -233,6 +300,8 @@
       <details><summary>¿Por qué iba a vender a precio coste?</summary><p>Porque ganáis clientes nuevos y ahorráis en todo lo que compráis a los demás socios.</p></details>
       <details><summary>¿De verdad es gratis entrar?</summary><p>Sí. Con el plan gratis aparecéis en la red y hacéis hasta 2 compras al mes.</p></details>
       <details><summary>Acabamos de crear la empresa, ¿podemos entrar?</summary><p>Sí, y es cuando más os sirve: proveedores y clientes desde el primer día. Para empresas recién creadas tenemos la <a href="/lanzadera/">Lanzadera</a>: web, ficha de Google y 3 meses de Socio Potencia gratis.</p></details>
+      <details><summary>¿Qué gano por traer socios?</summary><p>Un mes de Socio Potencia gratis por cada negocio que entre con vuestro enlace, sin límite.</p></details>
+      <details><summary>¿Qué es la promoción de lanzamiento?</summary><p>Quien entra en diciembre tiene Socio Potencia gratis hasta el 31 de enero, aunque elija el plan gratis. Después decidís sin permanencia.</p></details>
       <details><summary>¿Cómo se paga una compra?</summary><p>Directamente al socio que os vende, como a cualquier proveedor. La red solo os presenta y vigila que el precio sea de coste.</p></details>
       <details><summary>¿Y si un socio no cumple?</summary><p>Nos lo decís y lo revisamos. Quien no respeta el precio coste o las normas sale de la red.</p></details>
     </div>
@@ -241,7 +310,7 @@
 
 <section id="unirse" class="sec night" aria-labelledby="h-un">
   <div class="wrap join">
-    <div class="rv"><h2 id="h-un">Unirme a la red.</h2><p class="lead">Os escribimos para daros de alta. Entrar es gratis.</p></div>
+    <div class="rv"><h2 id="h-un">Unirme a la red.</h2><p class="lead">Os escribimos para daros de alta. Entrar es gratis.</p><a class="btn btn-wa join-wa" data-join-wa href="https://wa.me/34634045679?text=Hola%2C%20quiero%20entrar%20gratis%20en%20la%20Red%20MejoraPaginas" target="_blank" rel="noopener">O apuntaos por WhatsApp</a></div>
     <form id="r-form" class="card join-form rv">
       <div class="g2">
         <div class="field"><label for="f-n">Vuestro nombre</label><input id="f-n" name="nombre" required autocomplete="name"></div>
@@ -255,6 +324,7 @@
       <div class="field"><label for="f-w">Vuestra web, si tenéis</label><input id="f-w" name="web" inputmode="url" autocomplete="url" placeholder="www.vuestronegocio.es"></div>
       <fieldset class="plans-pick"><legend>Plan</legend><label class="opt"><input type="radio" name="plan" value="gratis" checked> Socio gratis, 0 €</label><label class="opt"><input type="radio" name="plan" value="potencia"> Socio Potencia, 29 € al mes</label></fieldset>
       <label class="opt"><input type="checkbox" name="normas" required> Acepto las normas de la red y que me contactéis para darme de alta.</label>
+      <input type="hidden" name="tipo" value="socio"><input type="hidden" name="ref" value="">
       <input class="hp" name="empresa-web" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="form-foot"><button class="btn btn-p" type="submit">Enviar solicitud</button><p class="status" id="r-st" role="status"></p></div>
     </form>
@@ -277,6 +347,24 @@
   </div>
 </footer>
 <script>
+(function(){
+  function cap(e,p){try{if(window.posthog)posthog.capture(e,p||{})}catch(x){}}
+  function slug(t){return String(t).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40)}
+  var q=new URLSearchParams(location.search),ref=q.get('ref')||'';try{if(ref)sessionStorage.setItem('mp_ref',ref.slice(0,40));ref=sessionStorage.getItem('mp_ref')||''}catch(x){}
+  var f=document.getElementById('r-form');if(f&&ref){f.elements['ref'].value=ref;cap('red_ref_llega',{ref:ref})}
+  var pr=document.querySelector('[data-promo-red]'),end=new Date('2027-01-01T00:00:00+01:00');
+  if(pr){if(new Date()>=end)pr.remove();else{var d=Math.ceil((end-new Date())/864e5);pr.querySelector('[data-cd]').textContent=d===1?'Último día':'Quedan '+d+' días'}}
+  [].forEach.call(document.querySelectorAll('[data-sec]'),function(b){b.addEventListener('click',function(){if(!f)return;
+    f.elements['sector'].value=b.getAttribute('data-sec');f.elements['tipo'].value='proveedor';cap('red_proveedor_clic',{sector:b.getAttribute('data-sec')});
+    document.getElementById('unirse').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});setTimeout(function(){f.elements['negocio'].focus({preventScroll:true})},500)})});
+  var rn=document.getElementById('ref-name'),ru=document.getElementById('ref-url'),rw=document.getElementById('ref-wa'),rc=document.getElementById('ref-copy');
+  function link(){var s=slug(rn.value);return 'https://mejorapaginas.com/red/'+(s?'?ref='+s:'')}
+  function upd(){var u=link();ru.value=u;rw.href='https://wa.me/?text='+encodeURIComponent('Mira esto: es una red de negocios que se compran entre ellos a precio coste. Entrar es gratis y en diciembre regalan el plan completo hasta el 31 de enero. Apúntate con mi enlace: '+u)}
+  if(rn){rn.addEventListener('input',upd);upd();
+    rw.addEventListener('click',function(){cap('red_ref_comparte',{ref:slug(rn.value),via:'whatsapp'})});
+    rc.addEventListener('click',function(){var u=link();(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){rc.textContent='Copiado ✓'},function(){ru.select();try{document.execCommand('copy')}catch(x){}rc.textContent='Copiado ✓'});cap('red_ref_comparte',{ref:slug(rn.value),via:'copiar'});setTimeout(function(){rc.textContent='Copiar enlace'},2000)})}
+  var jw=document.querySelector('[data-join-wa]');if(jw)jw.addEventListener('click',function(){cap('web_click',{tipo:'whatsapp',donde:'red'});if(window.gtag)gtag('event','contact',{method:'whatsapp'})});
+})();
 (function(){var f=document.getElementById('calc');if(!f)return;var m=document.getElementById('c-m'),mv=document.getElementById('c-mv'),t=document.getElementById('c-tot'),sent=0;
 function upd(){var sum=0;[].forEach.call(f.querySelectorAll('input'),function(i){sum+=Math.max(0,+i.value||0)});var p=+m.value;mv.textContent=p;
  var tot=Math.round(sum*12*p/(100+p));t.textContent=tot.toLocaleString('es-ES')}
@@ -289,10 +377,10 @@ f.addEventListener('submit',function(e){e.preventDefault();var st=document.getEl
   if(f.elements['empresa-web'].value){st.className='status ok';st.textContent='Recibido.';return}
   function v(n,m){return (f.elements[n].value||'').trim().slice(0,m||200)}
   var plan=(f.querySelector('input[name=plan]:checked')||{}).value||'gratis';
-  var d={nombre:v('nombre'),negocio:v('negocio'),email:v('email'),telefono:v('telefono',40),sector:v('sector'),pueblo:v('pueblo'),producto:v('producto',1000),web_actual:v('web'),plan:plan};
+  var d={nombre:v('nombre'),negocio:v('negocio'),email:v('email'),telefono:v('telefono',40),sector:v('sector'),pueblo:v('pueblo'),producto:v('producto',1000),web_actual:v('web'),plan:plan,tipo:v('tipo'),ref:v('ref')};
   if(!window.posthog){st.className='status err';st.textContent='No se ha podido enviar. Escribidnos por WhatsApp al 634 045 679, por favor.';return}
   posthog.capture('red_solicitud',d);if(window.gtag)gtag('event','generate_lead',{form_name:'red'});
-  st.className='status ok';st.textContent='¡Recibido! Os escribimos muy pronto para daros de alta en la red.';f.reset()});
+  st.className='status ok';st.textContent='¡Recibido! Os escribimos muy pronto. Mientras, traed a un conocido y ganad un mes gratis.';var nn=d.negocio,rr=d.ref;f.reset();f.elements['ref'].value=rr;var rn2=document.getElementById('ref-name');if(rn2){rn2.value=nn;rn2.dispatchEvent(new Event('input'))}setTimeout(function(){var t=document.getElementById('trae');if(t)t.scrollIntoView({behavior:'smooth'})},1800)});
 })();
 </script>
 </body>
