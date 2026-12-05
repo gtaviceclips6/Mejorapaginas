@@ -1,6 +1,16 @@
 /* MejoraPaginas: comportamiento común de todas las páginas (menú, entradas al hacer scroll, oferta de diciembre). */
 (function () {
   var d = document;
+  /* la barra se vuelve oscura sobre las secciones oscuras, como en Apple */
+  var bar = d.querySelector('.bar');
+  if (bar && !d.body.classList.contains('scan')) {
+    var bt = 0;
+    var tone = function () { bt = 0; bar.style.pointerEvents = 'none'; var el = d.elementFromPoint(12, bar.offsetHeight + 6); bar.style.pointerEvents = '';
+      bar.classList.toggle('dark', !!(el && el.closest && el.closest('.night, .h3, .t-dark, .lab-hero'))); };
+    addEventListener('scroll', function () { if (!bt) bt = requestAnimationFrame(tone); }, { passive: true });
+    addEventListener('load', tone); tone();
+  }
+
   /* menú: desplegables (clic, teclado y ratón) y panel del móvil */
   var bar = d.querySelector('.bar'), btn = d.querySelector('.menu-btn');
   var subs = [].slice.call(d.querySelectorAll('.has-sub'));

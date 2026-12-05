@@ -51,6 +51,8 @@ p { margin: 0; text-wrap: pretty; }
 .promo s { opacity: 0.7; }
 .bar { position: sticky; top: 0; z-index: 300; }
 .bar::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--bar-bg); backdrop-filter: saturate(1.6) blur(18px); -webkit-backdrop-filter: saturate(1.6) blur(18px); border-bottom: 1px solid var(--line); }
+.bar.dark { --bar-bg: var(--bar-night); --ink: var(--night-ink); --ink-2: var(--night-soft); --muted: var(--night-soft); --line: var(--night-line); --surface: var(--night-2); --surface-2: var(--night-3); color: var(--night-ink); }
+.bar::before, .bar .nv-top, .word { transition: background-color 300ms var(--ease), color 300ms var(--ease), border-color 300ms var(--ease); }
 .bar-in { max-width: var(--max); margin-inline: auto; padding: 0 var(--gut); min-height: 64px; display: flex; align-items: center; gap: var(--s-5); }
 .word { font: 800 1.3rem/1 var(--display); letter-spacing: -0.03em; text-decoration: none; margin-right: auto; white-space: nowrap; }
 .word span { color: var(--accent); }

@@ -2,46 +2,31 @@
 {{HEADER}}
 <main>
 
-<!-- 1 · HERO: el titular, la prueba con vuestro nombre y cinco webs reales que suben con el scroll -->
-<section id="inicio" class="hero" aria-labelledby="h1">
-  <div class="hero-stage">
-    <div class="hero-copy">
-      <h1 id="h1">Vuestra web.<br>Rehecha.</h1>
-      <p class="lead hero-lead">Vuestra web nueva por 360 € + IVA. Demo gratis antes de pagar.</p>
-      <form class="try" onsubmit="return false" aria-label="Probad con vuestro negocio">
-        <label class="visually-hidden" for="try-name">Nombre de vuestro negocio</label>
-        <input class="input" id="try-name" data-name-input placeholder="Nombre de vuestro negocio" autocomplete="organization" maxlength="34">
-        <a class="btn btn-p" data-wa href="https://wa.me/34634045679?text=Hola%2C%20quiero%20mi%20demo%20gratis%20en%2024%20h" target="_blank" rel="noopener">{{WA}}Pedir mi demo gratis</a>
-      </form>
-      <p class="try-note">Escribid el nombre y miradlo en el móvil de abajo. <a class="btn-link" href="#ejemplos">Ver ejemplos</a></p>
-    </div>
-    <div class="fan" aria-hidden="true">
-      <div class="ph ph-1"><div class="ph-scr"><img src="/img/shots/clinica-dental-m.webp" alt="" width="585" height="4605" loading="eager"></div></div>
-      <div class="ph ph-2"><div class="ph-scr"><img src="/img/shots/taller-mecanico-m.webp" alt="" width="585" height="5080" loading="eager"></div></div>
-      <div class="ph ph-c" id="live">
-        <div class="ph-scr live">
-          <span class="island"></span>
-          <div class="lv-open" id="lv-open">Abierto ahora, cierra a las 20:00</div>
-          <div class="lv-head"><span class="lv-name" data-name>Taller López</span><span class="lv-menu"></span></div>
-          <p class="lv-tag" id="lv-tag">Mecánica, chapa y pintura con cita el mismo día.</p>
-          <div class="lv-actions"><span class="lv-call">Llamar</span><span class="lv-cta" id="lv-cta">Pedir cita</span></div>
-          <ul class="lv-list" id="lv-list"></ul>
-          <div class="lv-hours"><b>Horario</b><span id="lv-hours">Lunes a sábado, de 9:00 a 20:00</span></div>
-          <span class="lv-wa">{{WA}}</span>
-        </div>
-      </div>
-      <div class="ph ph-3"><div class="ph-scr"><img src="/img/shots/peluqueria-m.webp" alt="" width="585" height="4639" loading="eager"></div></div>
-      <div class="ph ph-4"><div class="ph-scr"><img src="/img/shots/panaderia-m.webp" alt="" width="585" height="4639" loading="eager"></div></div>
-      <div class="kind-pick">
-        <label class="visually-hidden" for="try-kind">Tipo de negocio</label>
-        <select class="input" id="try-kind" data-kind-input aria-label="Tipo de negocio"></select>
+<!-- 1 · PORTADA 3D: anillo de cristal en vivo, titular gigante y dos botones de cristal -->
+<section id="inicio" class="h3" aria-labelledby="h1">
+  <canvas id="h3d" aria-hidden="true"></canvas>
+  <div class="h3-streaks" aria-hidden="true"></div>
+  <div class="h3-in">
+    <div class="h3-copy">
+      <p class="h3-chip"><i aria-hidden="true"></i>Webs para negocios, desde Valencia</p>
+      <h1 id="h1">Vuestra web,<br>rehecha.</h1>
+      <p class="h3-lead">Os enseñamos gratis cómo quedaría. Si os gusta, mañana publicada.</p>
+      <div class="h3-btns">
+        <a class="glass glass-p" href="#presupuesto">Pedir demo gratis<span class="g-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+        <a class="glass" href="/escaner/">Escanear mi web</a>
       </div>
     </div>
+    <ul class="h3-facts" aria-label="En resumen">
+      <li><b>360 €</b><span>la web entera, más IVA</span></li>
+      <li><b>24 h</b><span>para ver vuestra demo</span></li>
+      <li><b>12</b><span>Pequerobots para automatizar</span></li>
+    </ul>
   </div>
+  <a class="h3-down" href="#lo-nuevo">Descubrid qué hacemos</a>
 </section>
 
 <!-- 2 · ESCAPARATE: bloques grandes, como Apple -->
-<section class="tiles" aria-label="Lo que hacemos">
+<section class="tiles" id="lo-nuevo" aria-label="Lo que hacemos">
   <a class="tile t-dark t-scan" href="/escaner/">
     <div class="t-copy"><h2>Escáner MejoraPaginas.</h2><p>¿Qué falla en vuestra web? Os lo decimos gratis.</p><span class="t-btns"><span class="pill pill-p">Escanear gratis</span><span class="pill pill-o">Más información</span></span></div>
     <div class="t-vis scan-vis" aria-hidden="true">
@@ -285,6 +270,7 @@
 </script>
 <script src="/assets/scrollcraft.js"></script>
 <script src="/assets/film.js"></script>
+<script src="/assets/hero3d.js"></script>
 <script>
 {{SVC}}
 (function () {
@@ -310,6 +296,7 @@
   function openLine(h) { var n = new Date(), d = n.getDay(), t = n.getHours() + n.getMinutes() / 60; return (d !== 0 && t >= h[0] && t < h[1]) ? 'Abierto ahora, cierra a las ' + h[1] + ':00' : 'Cerrado ahora, abre a las ' + h[0] + ':00'; }
   function render() {
     var k = KINDS[st.kind], n = st.name;
+    if (!document.getElementById('lv-tag')) return;
     $$('[data-name]').forEach(function (el) { el.textContent = n || 'Taller López'; });
     $('#lv-tag').textContent = k.tag; $('#lv-cta').textContent = k.cta; $('#lv-open').textContent = openLine(k.h);
     $('#lv-hours').textContent = 'Lunes a sábado, de ' + k.h[0] + ':00 a ' + k.h[1] + ':00';
