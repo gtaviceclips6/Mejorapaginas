@@ -2,5 +2,5 @@ User-agent: *
 Allow: /
 Disallow: /demo/
 Disallow: /d/
-Sitemap: https://mejorapaginas.com/sitemap.xml
 Disallow: /social/
+Sitemap: https://mejorapaginas.com/sitemap.xml
