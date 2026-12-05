@@ -3,9 +3,9 @@
 <main>
 
 <!-- 1 · HERO: el titular, la prueba con vuestro nombre y cinco webs reales que suben con el scroll -->
-<section id="inicio" class="hero" data-sc-act="pin" data-sc-span="1.9" aria-labelledby="h1">
-  <div class="hero-stage" data-sc-stage>
-    <div class="hero-copy" data-sc-cue="0 0.72 0">
+<section id="inicio" class="hero" aria-labelledby="h1">
+  <div class="hero-stage">
+    <div class="hero-copy">
       <h1 id="h1">Vuestra web.<br>Rehecha.</h1>
       <p class="lead hero-lead">Vuestra web nueva por 360 € + IVA. Demo gratis antes de pagar.</p>
       <form class="try" onsubmit="return false" aria-label="Probad con vuestro negocio">
@@ -41,7 +41,7 @@
 </section>
 
 <!-- 2 · NOCHE: la web vieja se desmonta y se monta para el móvil, fotograma a fotograma -->
-<section class="film night" id="film" data-sc-act="pin" data-sc-span="3.4" aria-label="Así rehacemos una web">
+<section class="film night" id="film" data-sc-act="pin" data-sc-span="2.2" aria-label="Así rehacemos una web">
   <div data-sc-stage>
     <div class="film-scene" id="film-scene" aria-hidden="true"></div>
     <div class="cap cap-l" data-sc-cue="0 0.2 0"><h2>Vuestra web de siempre.</h2><p>La de hace años, la que nadie toca.</p></div>
@@ -49,35 +49,30 @@
     <div class="cap cap-l" data-sc-cue="0.45 0.73"><h2>Y la montamos para el móvil.</h2><p>Llamar, WhatsApp, horario y citas, a mano del pulgar.</p></div>
     <div class="cap cap-l" data-sc-cue="0.71 1"><h2>Con robots que trabajan solos.</h2><p>Como el que dice si estáis abiertos ahora mismo.</p></div>
     <p class="film-note" aria-hidden="true">Ejemplo con datos de muestra.</p>
+    <a class="film-skip" href="#ejemplos">Saltar</a>
   </div>
 </section>
 
 <!-- 3 · EJEMPLOS: cuatro webs reales; cada una se recorre por dentro mientras el carril avanza -->
-<section id="ejemplos" class="ex" data-sc-act="pan" data-sc-span="4.4" aria-labelledby="h-ej">
-  <div class="ex-stage" data-sc-stage>
-    <div class="ex-rail" data-sc-pan="0.04">
-      <div class="ex-head">
-        <h2 id="h-ej">Así quedan nuestras webs.</h2>
-        <p class="lead">Cuatro ejemplos con negocios inventados. La demo de vuestro negocio la preparamos con vuestros datos reales.</p>
-      </div>
-      {{EXAMPLES}}
-      <div class="ex-end">
-        <p class="lead">Abridlos en el móvil: así los verán vuestros clientes.</p>
-        <a class="btn btn-p" href="#presupuesto">Quiero la mía</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 4 · ANTES Y DESPUÉS: se compara arrastrando -->
-<section class="sec ba-sec" aria-labelledby="h-ba">
-  <div class="wrap ba-grid">
-    <div class="ba-copy rv">
-      <h2 id="h-ba">De esto, a esto.</h2>
+<section id="ejemplos" class="sec exs" aria-labelledby="h-ej">
+  <div class="wrap">
+    <div class="sec-head rv"><h2 id="h-ej">Así quedan nuestras webs.</h2><p class="lead">Mirad ejemplos, comparad con una web antigua y buscad todo lo que lleva la vuestra.</p></div>
+    <div class="tabs web-tabs rv" data-tabs="web">
+      <div class="seg seg-lg" role="tablist" aria-label="Sobre la web"><button type="button" role="tab">Ejemplos</button><button type="button" role="tab">Antes y después</button><button type="button" role="tab">Qué incluye</button></div>
+      <div class="web-panels">
+        <div class="web-p" role="tabpanel">
+          <div class="tabs" data-tabs="ex" data-auto="7000">
+      <div class="seg" role="tablist" aria-label="Elegid un ejemplo">{{EX_TABS}}</div>
+      <div class="ex-panels">{{EX_PANELS}}</div>
+    
+        </div>
+        <div class="web-p" role="tabpanel"><div class="ba-grid">
+    <div class="ba-copy">
+      <h3 class="ba-h">De esto, a esto.</h3>
       <p class="lead">Arrastrad la barra. Es un ejemplo ilustrativo: así cambia una web antigua cuando la rehacemos.</p>
       <div class="x3"><b>×3</b><p>Una web bien hecha puede llegar a triplicar los clientes nuevos que os llegan en un año. <span class="muted">Depende de cada negocio y de cómo esté ahora su web: es una posibilidad, no una garantía.</span></p></div>
     </div>
-    <div class="ba rv" id="ba" style="--cut:42%">
+    <div class="ba" id="ba" style="--cut:42%">
       <div class="ba-old" aria-hidden="true">
         <div class="bo-title">Bienvenidos a nuestra pagina web</div>
         <div class="bo-strip">*** OFERTAS *** Llamenos para mas informacion *** Pagina en construccion ***</div>
@@ -89,60 +84,81 @@
       <input id="ba-range" class="ba-range" type="range" min="0" max="100" value="42">
       <span class="ba-tag ba-tag-l" aria-hidden="true">Antes</span><span class="ba-tag ba-tag-r" aria-hidden="true">Después</span>
     </div>
-  </div>
-</section>
-
-<!-- 5 · QUÉ INCLUYE: buscador por necesidad y por tipo de negocio -->
-<section id="servicios" class="sec svc-sec" aria-labelledby="h-svc">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <h2 id="h-svc">Todo lo que lleva vuestra web.</h2>
-      <p class="lead">Buscad lo que necesitáis o elegid vuestro tipo de negocio. Lo marcado como incluido va dentro de los 360 €.</p>
-    </div>
-    <div class="finder rv">
+  </div></div>
+        <div class="web-p" role="tabpanel"><div id="servicios" class="svc-in"><p class="lead svc-lead">Buscad lo que necesitáis o elegid vuestro tipo de negocio. Lo marcado como incluido va dentro de los 360 €.</p>
+          <div class="finder">
       <div class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><input class="input" id="svc-q" type="search" placeholder="Buscar: carta, WhatsApp, Google, móvil…" aria-label="Buscar servicios"></div>
       <div class="chips" id="svc-chips" role="group" aria-label="Tipo de negocio"></div>
     </div>
     <div class="svc-grid" id="svc-grid" aria-live="polite"></div>
     <div class="svc-more-wrap"><button type="button" class="btn btn-s" id="svc-more" hidden>Ver todos los servicios</button></div>
+  
+        </div></div>
+      </div>
+    </div>
   </div>
 </section>
 
+<!-- 4 · ANTES Y DESPUÉS: se compara arrastrando -->
+
+
+<!-- 5 · QUÉ INCLUYE: buscador por necesidad y por tipo de negocio -->
+
+
 <!-- 6 · CÓMO FUNCIONA: cinco pasos que se encienden con el scroll -->
-<section id="como" class="steps night" data-sc-act="pin" data-sc-span="2.6" aria-labelledby="h-como">
-  <div class="steps-stage" data-sc-stage>
-    <div class="steps-head">
+<section id="como" class="sec night steps2" aria-labelledby="h-como">
+  <div class="wrap st-grid">
+    <div class="st-head rv">
       <h2 id="h-como">De la web vieja a la nueva, en cinco pasos.</h2>
       <p class="lead">Sin reuniones ni papeleo. Todo por email o WhatsApp.</p>
-      <div class="steps-bar" aria-hidden="true"><i></i></div>
     </div>
-    <ol class="steps-list">
-      <li data-step="0"><span class="n">1</span><div><h3>Pedís presupuesto</h3><p>El formulario de abajo o un WhatsApp, con vuestro negocio y vuestra web actual si la tenéis.</p></div></li>
-      <li data-step="1"><span class="n">2</span><div><h3>Os mandamos una demo</h3><p>En 24 horas, un boceto de vuestra web nueva. Gratis y sin compromiso.</p></div></li>
-      <li data-step="2"><span class="n">3</span><div><h3>Si os gusta, pagáis</h3><p>360 € + IVA con tarjeta, Bizum o Apple Pay, y nos pasáis los accesos de vuestro dominio.</p></div></li>
-      <li data-step="3"><span class="n">4</span><div><h3>Publicada al día siguiente</h3><p>Con vuestras fotos reales. Después, 7 días para pedir una ronda de cambios.</p></div></li>
-      <li data-step="4"><span class="n">5</span><div><h3>Nos dejáis una opinión</h3><p>Si estáis contentos, una reseña en esta página nos ayuda muchísimo.</p></div></li>
-    </ol>
+    <div class="tabs st-box rv" data-tabs="st" data-auto="6000">
+      <div class="st-list" role="tablist" aria-label="Pasos" aria-orientation="vertical">
+        <button class="st-tab" role="tab" type="button"><span class="n">1</span><span class="tt">Pedís presupuesto</span><i class="bar" aria-hidden="true"></i></button>
+        <button class="st-tab" role="tab" type="button"><span class="n">2</span><span class="tt">Os mandamos una demo</span><i class="bar" aria-hidden="true"></i></button>
+        <button class="st-tab" role="tab" type="button"><span class="n">3</span><span class="tt">Si os gusta, pagáis</span><i class="bar" aria-hidden="true"></i></button>
+        <button class="st-tab" role="tab" type="button"><span class="n">4</span><span class="tt">Publicada al día siguiente</span><i class="bar" aria-hidden="true"></i></button>
+        <button class="st-tab" role="tab" type="button"><span class="n">5</span><span class="tt">Nos dejáis una opinión</span><i class="bar" aria-hidden="true"></i></button>
+      </div>
+      <div class="st-panels">
+        <div class="st-panel" role="tabpanel"><p class="st-k">Paso 1 de 5</p><h3>Pedís presupuesto</h3><p>El formulario de abajo o un WhatsApp, con vuestro negocio y vuestra web actual si la tenéis.</p><a class="btn btn-p" href="#presupuesto">Pedir presupuesto</a></div>
+        <div class="st-panel" role="tabpanel"><p class="st-k">Paso 2 de 5</p><h3>Os mandamos una demo</h3><p>En 24 horas, un boceto de vuestra web nueva. Gratis y sin compromiso.</p></div>
+        <div class="st-panel" role="tabpanel"><p class="st-k">Paso 3 de 5</p><h3>Si os gusta, pagáis</h3><p>360 € + IVA con tarjeta, Bizum o Apple Pay, y nos pasáis los accesos de vuestro dominio.</p></div>
+        <div class="st-panel" role="tabpanel"><p class="st-k">Paso 4 de 5</p><h3>Publicada al día siguiente</h3><p>Con vuestras fotos reales. Después, 7 días para pedir una ronda de cambios.</p></div>
+        <div class="st-panel" role="tabpanel"><p class="st-k">Paso 5 de 5</p><h3>Nos dejáis una opinión</h3><p>Si estáis contentos, una reseña en esta página nos ayuda muchísimo.</p><button class="btn btn-s" type="button" data-open="op-dlg">Dejar una opinión</button></div>
+      </div>
+    </div>
   </div>
 </section>
 
 <!-- 7 · PRECIO -->
-<section id="precio" class="price" data-sc-act="pin" data-sc-span="1.7" aria-labelledby="h-precio">
-  <div class="price-stage" data-sc-stage>
-    <div class="price-main" data-sc-cue="0 1 0 0">
+<section id="precio" class="sec price2" aria-labelledby="h-precio">
+  <div class="wrap pr-grid">
+    <div class="pr-main rv">
       <h2 id="h-precio">Un precio cerrado.</h2>
-      <p class="price-big"><span data-sc-count="0 360">360</span><span class="eur"> €</span><small>+ IVA, la web entera</small></p>
+      <p class="price-big"><span id="pr-num">360</span><span class="eur"> €</span><small>+ IVA, la web entera. Un solo pago.</small></p>
+      <p class="pr-month" id="pr-month" hidden>Y después <b id="pr-mo">0 €</b> al mes + IVA, sin permanencia.</p>
       <p class="promo-chip" data-promo-block hidden>En diciembre, <b>288 € + IVA</b>. <a data-promo="precio" href="https://wa.me/34634045679?text=Hola%2C%20quiero%20la%20oferta%20de%20diciembre%3A%20mi%20web%20con%20un%2020%20%25%20de%20descuento%20%28288%20%E2%82%AC%20%2B%20IVA%20en%20vez%20de%20360%20%E2%82%AC%29." target="_blank" rel="noopener">Pedirla por WhatsApp</a></p>
+      <div class="pr-opts" aria-label="Sumad lo que queráis">
+        <p class="pr-q">¿Queréis algo más?</p>
+        <label class="sw"><input type="checkbox" id="pr-mant"><span class="sw-ui" aria-hidden="true"></span><span>Mantenimiento <small>15 € al mes</small></span></label>
+        <div class="pr-bots"><span class="pr-bl">Pequerobots de pago</span>
+          <div class="seg seg-sm" role="radiogroup" aria-label="Pequerobots de pago">
+            <button type="button" role="radio" aria-checked="true" data-mo="0">Solo los 2 gratis</button><button type="button" role="radio" aria-checked="false" data-mo="5">1 más</button><button type="button" role="radio" aria-checked="false" data-mo="12">3 más</button><button type="button" role="radio" aria-checked="false" data-mo="15">5 más</button>
+          </div>
+        </div>
+        <p class="pr-fine">El primer mes de los robots, gratis. Podéis quitarlos cuando queráis.</p>
+      </div>
       <a class="btn btn-p" href="#presupuesto">Pedir mi demo gratis</a>
     </div>
-    <ul class="incl">
-      <li data-sc-cue="0.05 1 0.3 0"><b>Pensada primero para el móvil</b><span>Se lee y se usa bien en cualquier pantalla.</span></li>
-      <li data-sc-cue="0.12 1 0.3 0"><b>Llamar, WhatsApp y mapa</b><span>Siempre a mano, con un toque.</span></li>
-      <li data-sc-cue="0.19 1 0.3 0"><b>Formulario a vuestro email</b><span>Las consultas os llegan directamente.</span></li>
-      <li data-sc-cue="0.26 1 0.3 0"><b>SEO básico y ficha de Google</b><span>Para que os encuentren en vuestro pueblo.</span></li>
-      <li data-sc-cue="0.33 1 0.3 0"><b>En vuestro dominio, al día siguiente</b><span>Y 7 días para una ronda de cambios.</span></li>
-      <li data-sc-cue="0.40 1 0.3 0"><b>2 Pequerobots gratis para siempre</b><span>El que contesta solo a cada contacto y el que os manda el informe del mes.</span></li>
-    </ul>
+    <div class="rv"><ul class="incl">
+      <li><b>Pensada primero para el móvil</b><span>Se lee y se usa bien en cualquier pantalla.</span></li>
+      <li><b>Llamar, WhatsApp y mapa</b><span>Siempre a mano, con un toque.</span></li>
+      <li><b>Formulario a vuestro email</b><span>Las consultas os llegan directamente.</span></li>
+      <li><b>SEO básico y ficha de Google</b><span>Para que os encuentren en vuestro pueblo.</span></li>
+      <li><b>En vuestro dominio, al día siguiente</b><span>Y 7 días para una ronda de cambios.</span></li>
+      <li><b>2 Pequerobots gratis para siempre</b><span>El que contesta solo a cada contacto y el que os manda el informe del mes.</span></li>
+    </ul></div>
   </div>
 </section>
 
@@ -156,13 +172,20 @@
 </section>
 
 <!-- 8 · PEQUEROBOTS -->
-<section id="robots" class="bots night" data-sc-act="pan" data-sc-span="4.6" aria-labelledby="h-robots">
-  <div class="bots-stage" data-sc-stage>
-    <div class="rail" data-sc-pan="0.04">
-      <div class="rail-head"><h2 id="h-robots">Robots que trabajan solos.</h2><p class="lead">Pequerobots MejoraTrabajos: pequeñas tareas que vuestra web hace cada día sin que toquéis nada.</p></div>
-      {{BOTS}}
-      <div class="rail-end"><p class="lead">Dos van gratis con vuestra web: Respuesta e Informe. Los demás, 5 € al mes cada uno; 3 por 12 € y 5 por 15 €. El primer mes, gratis.</p><a class="btn btn-p" href="/planes/">Ver los 12 Pequerobots</a></div>
+<section id="robots" class="sec night bots2" aria-labelledby="h-robots">
+  <div class="wrap">
+    <div class="car-head rv">
+      <div><h2 id="h-robots">Robots que trabajan solos.</h2><p class="lead">Pequerobots MejoraTrabajos: pequeñas tareas que vuestra web hace cada día sin que toquéis nada.</p></div>
+      <div class="car-nav"><button class="car-btn" type="button" data-car="-1" aria-label="Robots anteriores"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><button class="car-btn" type="button" data-car="1" aria-label="Más robots"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
     </div>
+  </div>
+  <div class="car rv" id="car" tabindex="0" aria-label="Los 12 Pequerobots, deslizad para ver más">
+    {{BOTS}}
+  </div>
+  <div class="wrap car-foot rv">
+    <div class="car-prog" aria-hidden="true"><i id="car-prog"></i></div>
+    <p>Dos van gratis con vuestra web. Los demás, 5 € al mes cada uno.</p>
+    <a class="btn btn-p" href="/planes/">Ver los 12 Pequerobots</a>
   </div>
 </section>
 
@@ -188,13 +211,17 @@
 </section>
 
 <!-- 10 · OPINIONES -->
-<section id="opiniones" class="sec op-sec" aria-labelledby="h-op">
-  <div class="wrap op-grid">
-    <div class="rv">
-      <h2 id="h-op">Lo que dicen los negocios con su web nueva.</h2>
-      <p class="lead">Todavía no hay opiniones publicadas. Si ya os hemos hecho la web, sed los primeros en dejar la vuestra.</p>
+<section id="opiniones" class="sec op2" aria-labelledby="h-op">
+  <div class="wrap">
+    <div class="op-band rv">
+      <div><h2 id="h-op">Lo que dicen los negocios con su web nueva.</h2><p class="lead">Todavía no hay opiniones publicadas. Si ya os hemos hecho la web, sed los primeros.</p></div>
+      <button class="btn btn-p" type="button" data-open="op-dlg">Dejar una opinión</button>
     </div>
-    <form id="rev-form" class="card op-form rv" name="opinion" method="POST" action="https://mejorapaginas.netlify.app/gracias.html?o=1">
+  </div>
+  <dialog class="dlg" id="op-dlg" aria-labelledby="op-dlg-t">
+    <div class="dlg-in">
+      <div class="dlg-top"><h3 id="op-dlg-t">Vuestra opinión</h3><button class="dlg-x" type="button" data-close aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+      <form id="rev-form" class="op-form" name="opinion" method="POST" action="https://mejorapaginas.netlify.app/gracias.html?o=1">
       <input type="hidden" name="form-name" value="opinion">
       <p class="hp"><label>No rellenar: <input name="empresa-web" tabindex="-1" autocomplete="off"></label></p>
       <input type="hidden" name="valoracion" id="r-val" value="5">
@@ -214,23 +241,17 @@
       <div class="field"><label for="r-text">Vuestra opinión</label><textarea id="r-text" name="opinion" maxlength="600" minlength="10" required></textarea></div>
       <div class="form-foot"><button class="btn btn-p" type="submit">Enviar opinión</button><span class="status" id="r-status" role="status"></span></div>
     </form>
-  </div>
+    </div>
+  </dialog>
 </section>
 
 <!-- 11 · PREGUNTAS -->
 <section id="preguntas" class="sec faq-sec" aria-labelledby="h-faq">
   <div class="wrap faq-grid">
-    <h2 id="h-faq" class="rv">Lo que nos suelen preguntar.</h2>
-    <div class="faq rv">
-      <details><summary>¿Cuánto cuesta y qué incluye?</summary><p>360 € + IVA (435,60 € en total), precio cerrado. Incluye el diseño pensado para el móvil, botones de llamar, WhatsApp y mapa, formulario que llega a vuestro email, SEO básico y la publicación en vuestro dominio.</p></details>
-      <details><summary>¿Puedo ver cómo quedaría antes de pagar?</summary><p>Sí. Os preparamos gratis una demo con vuestro negocio. Solo pagáis si os gusta.</p></details>
-      <details><summary>¿Cuánto tardáis?</summary><p>La web queda publicada al día siguiente del pago, en cuanto tenemos vuestro logo, fotos y el acceso al dominio.</p></details>
-      <details><summary>Ya tengo web. ¿Pierdo el dominio o el correo?</summary><p>No. El dominio y el correo siguen siendo vuestros y no los tocamos: solo cambiamos la web que se ve en vuestra dirección.</p></details>
-      <details><summary>¿Y si todavía no tengo web ni dominio?</summary><p>Os la hacemos desde cero y os ayudamos a registrar el dominio a vuestro nombre.</p></details>
-      <details><summary>¿Tengo que saber de informática?</summary><p>No. Nos mandáis fotos y lo que queréis contar, y del resto nos encargamos nosotros. Podéis hablar con nosotros por email o WhatsApp.</p></details>
-      <details><summary>¿Y si después quiero cambiar algo?</summary><p>Tenéis 7 días para pedir cambios. Después, el mantenimiento opcional de 15 €/mes cubre horarios, textos, fotos o precios, sin permanencia.</p></details>
-      <details><summary>¿Qué son los Pequerobots?</summary><p>Pequeños robots que montamos dentro de vuestra web y hacen una tarea solos: contestar a cada contacto, dar citas, pedir reseñas, preparar presupuestos… Con la web os regalamos 2. Los demás cuestan 5 €/mes cada uno (3 por 12 € o 5 por 15 €) y el primer mes es gratis. No tenéis que instalar nada ni darnos contraseñas.</p></details>
-      <details><summary>¿Cómo se paga?</summary><p>Con un enlace de pago seguro: tarjeta, Bizum o Apple Pay. Os mandamos la factura.</p></details>
+    <div class="rv"><h2 id="h-faq">Lo que nos suelen preguntar.</h2><p class="lead mt-4">¿Otra duda? <a class="btn-link" href="https://wa.me/34634045679?text=Hola%2C%20tengo%20una%20duda%20sobre%20mi%20web" target="_blank" rel="noopener">Escribidnos por WhatsApp</a>.</p></div>
+    <div class="tabs rv" data-tabs="faq">
+      <div class="seg" role="tablist" aria-label="Temas"><button type="button" role="tab">La web</button><button type="button" role="tab">Pago y plazos</button><button type="button" role="tab">Después</button></div>
+      <div class="faq-panels"><div class="faq faq-p" role="tabpanel"><details name="faq"><summary>¿Cuánto cuesta y qué incluye?</summary><p>360 € + IVA (435,60 € en total), precio cerrado. Incluye el diseño pensado para el móvil, botones de llamar, WhatsApp y mapa, formulario que llega a vuestro email, SEO básico y la publicación en vuestro dominio.</p></details><details name="faq"><summary>¿Puedo ver cómo quedaría antes de pagar?</summary><p>Sí. Os preparamos gratis una demo con vuestro negocio. Solo pagáis si os gusta.</p></details><details name="faq"><summary>¿Y si todavía no tengo web ni dominio?</summary><p>Os la hacemos desde cero y os ayudamos a registrar el dominio a vuestro nombre.</p></details><details name="faq"><summary>¿Tengo que saber de informática?</summary><p>No. Nos mandáis fotos y lo que queréis contar, y del resto nos encargamos nosotros. Podéis hablar con nosotros por email o WhatsApp.</p></details></div><div class="faq faq-p" role="tabpanel"><details name="faq"><summary>¿Cuánto tardáis?</summary><p>La web queda publicada al día siguiente del pago, en cuanto tenemos vuestro logo, fotos y el acceso al dominio.</p></details><details name="faq"><summary>¿Cómo se paga?</summary><p>Con un enlace de pago seguro: tarjeta, Bizum o Apple Pay. Os mandamos la factura.</p></details><details name="faq"><summary>Ya tengo web. ¿Pierdo el dominio o el correo?</summary><p>No. El dominio y el correo siguen siendo vuestros y no los tocamos: solo cambiamos la web que se ve en vuestra dirección.</p></details></div><div class="faq faq-p" role="tabpanel"><details name="faq"><summary>¿Y si después quiero cambiar algo?</summary><p>Tenéis 7 días para pedir cambios. Después, el mantenimiento opcional de 15 €/mes cubre horarios, textos, fotos o precios, sin permanencia.</p></details><details name="faq"><summary>¿Qué son los Pequerobots?</summary><p>Pequeños robots que montamos dentro de vuestra web y hacen una tarea solos: contestar a cada contacto, dar citas, pedir reseñas, preparar presupuestos… Con la web os regalamos 2. Los demás cuestan 5 €/mes cada uno (3 por 12 € o 5 por 15 €) y el primer mes es gratis. No tenéis que instalar nada ni darnos contraseñas.</p></details></div></div>
     </div>
   </div>
 </section>
@@ -327,18 +348,127 @@
   var ba = $('#ba'), rng = $('#ba-range');
   if (ba && rng) rng.addEventListener('input', function () { ba.style.setProperty('--cut', rng.value + '%'); });
 
-  /* ---------- pasos: se encienden con el scroll ---------- */
-  var steps = $('#como'), items = $$('.steps-list li');
-  function stepLoop() {
-    if (steps) {
-      var p = parseFloat(getComputedStyle(steps).getPropertyValue('--sc-p')) || 0;
-      var r = steps.getBoundingClientRect(); if (r.bottom < innerHeight * 0.4) p = 1;
-      var on = Math.min(items.length - 1, Math.floor(p * items.length * 0.999));
-      items.forEach(function (li, i) { li.classList.toggle('on', i <= on); li.classList.toggle('now', i === on); });
+  var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- pestañas (ejemplos, pasos y preguntas): clic, flechas y pase automático ---------- */
+  $$('[data-tabs]').forEach(function (root) {
+    var key = root.getAttribute('data-tabs');
+    function own(el) { return el.closest('[data-tabs]') === root; }
+    var tabs = [].slice.call(root.querySelectorAll('[role=tab]')).filter(own);
+    var panels = [].slice.call(root.querySelectorAll('[role=tabpanel]')).filter(own);
+    root._select = function (i) { stop(); select(i, true); }; root._panels = panels;
+    var cur = 0, auto = parseInt(root.getAttribute('data-auto') || '0', 10), timer = 0, seen = false, user = false;
+    tabs.forEach(function (t, i) {
+      t.id = key + '-t' + i; panels[i].id = key + '-p' + i;
+      t.setAttribute('aria-controls', panels[i].id); panels[i].setAttribute('aria-labelledby', t.id);
+      panels[i].tabIndex = 0;
+      t.addEventListener('click', function () { stop(); select(i, true); });
+      t.addEventListener('keydown', function (e) {
+        var n = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+        if (e.key === 'Home') n = -cur; if (e.key === 'End') n = tabs.length - 1 - cur;
+        if (n === undefined) return; e.preventDefault(); stop();
+        var j = (cur + n + tabs.length) % tabs.length; select(j, true); tabs[j].focus();
+      });
+    });
+    function select(i, byUser) {
+      cur = i;
+      tabs.forEach(function (t, k) { t.setAttribute('aria-selected', k === i ? 'true' : 'false'); t.tabIndex = k === i ? 0 : -1; });
+      panels.forEach(function (p, k) { p.hidden = k !== i; });
+      root.dispatchEvent(new CustomEvent('tab', { detail: { i: i, panel: panels[i] } }));
+      if (auto && !user) run();
     }
-    requestAnimationFrame(stepLoop);
+    function run() {
+      clearTimeout(timer); root.classList.remove('playing'); void root.offsetWidth;
+      if (!seen || still || user) return;
+      root.style.setProperty('--auto', auto + 'ms'); root.classList.add('playing');
+      timer = setTimeout(function () { select((cur + 1) % tabs.length); }, auto);
+    }
+    function stop() { user = true; clearTimeout(timer); root.classList.remove('playing'); }
+    root.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse' && auto) { clearTimeout(timer); root.classList.add('paused'); } });
+    root.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse' && auto) { root.classList.remove('paused'); run(); } });
+    if (auto && 'IntersectionObserver' in window) new IntersectionObserver(function (es) {
+      es.forEach(function (e) { seen = e.isIntersecting; if (seen) run(); else { clearTimeout(timer); root.classList.remove('playing'); } });
+    }, { threshold: 0.4 }).observe(root);
+    select(0);
+  });
+
+  function reveal(id, jump) {
+    var el = id && document.getElementById(id); if (!el) return false;
+    var p = el.closest('[role=tabpanel]'), done = false;
+    while (p) { var r = p.parentNode.closest('[data-tabs]'); if (r && r._panels && p.hidden) { r._select(r._panels.indexOf(p)); done = true; } p = r && r.parentNode.closest('[role=tabpanel]'); }
+    if (done || jump) { var t = el.closest('[data-tabs]') || el; setTimeout(function () { t.scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'start' }); }, 30); }
+    return done;
   }
-  requestAnimationFrame(stepLoop);
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="#"]'); if (!a || a.pathname !== location.pathname) return;
+    var id = a.hash.slice(1), el = document.getElementById(id); if (!el || !el.closest('[role=tabpanel]')) return;
+    e.preventDefault(); history.replaceState(null, '', '#' + id); reveal(id, true);
+  });
+  if (location.hash) reveal(location.hash.slice(1), true);
+
+  /* el móvil del ejemplo se recorre solo, de arriba abajo */
+  function scrolly(panel) {
+    var img = panel && panel.querySelector('.scrolly'); if (!img) return;
+    function set() { var box = img.parentNode; var d = img.offsetHeight - box.clientHeight; img.style.setProperty('--d', (-Math.max(0, d)) + 'px'); }
+    if (img.complete) set(); else img.addEventListener('load', set, { once: true });
+  }
+  var exr = $('[data-tabs=ex]');
+  if (exr) { exr.addEventListener('tab', function (e) { scrolly(e.detail.panel); }); scrolly(exr.querySelector('[role=tabpanel]:not([hidden])')); addEventListener('resize', function () { scrolly(exr.querySelector('[role=tabpanel]:not([hidden])')); }); }
+
+  /* ---------- precio: mantenimiento y robots ---------- */
+  var mant = $('#pr-mant'), radios = $$('.pr-bots [role=radio]'), mo = 0;
+  function price() {
+    var m = (mant && mant.checked ? 15 : 0) + mo, box = $('#pr-month');
+    if (!box) return;
+    box.hidden = !m; $('#pr-mo').textContent = m + ' €';
+    box.classList.remove('pop'); void box.offsetWidth; box.classList.add('pop');
+  }
+  if (mant) mant.addEventListener('change', price);
+  radios.forEach(function (r, i) {
+    r.tabIndex = i ? -1 : 0;
+    function pick(j) { radios.forEach(function (x, k) { x.setAttribute('aria-checked', k === j ? 'true' : 'false'); x.tabIndex = k === j ? 0 : -1; }); mo = parseInt(radios[j].getAttribute('data-mo'), 10); price(); }
+    r.addEventListener('click', function () { pick(i); });
+    r.addEventListener('keydown', function (e) { var n = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key]; if (n === undefined) return; e.preventDefault(); var j = (i + n + radios.length) % radios.length; pick(j); radios[j].focus(); });
+  });
+  /* la cifra del precio cuenta al aparecer */
+  var num = $('#pr-num');
+  if (num && !still && 'IntersectionObserver' in window) {
+    num.textContent = '0';
+    var cio = new IntersectionObserver(function (es) { if (!es[0].isIntersecting) return; cio.disconnect();
+      var t0 = performance.now(); (function f(t) { var u = Math.min(1, (t - t0) / 900); num.textContent = Math.round(360 * (1 - Math.pow(1 - u, 3))); if (u < 1) requestAnimationFrame(f); })(t0);
+    }, { threshold: 0.6 }); cio.observe(num);
+  }
+
+  /* ---------- carrusel de robots: flechas, arrastre y barra ---------- */
+  var car = $('#car'), prog = $('#car-prog'), cbs = $$('[data-car]');
+  if (car) {
+    function step() { var c = car.querySelector('.bot-card'); return c ? (c.offsetWidth + 20) * (innerWidth > 900 ? 2 : 1) : 300; }
+    function upd() { var m = car.scrollWidth - car.clientWidth, p = m > 0 ? car.scrollLeft / m : 0;
+      if (prog) prog.style.transform = 'scaleX(' + (0.12 + p * 0.88).toFixed(3) + ')';
+      cbs.forEach(function (b) { var d = +b.getAttribute('data-car'); b.disabled = d < 0 ? car.scrollLeft < 4 : car.scrollLeft > m - 4; }); }
+    cbs.forEach(function (b) { b.addEventListener('click', function () { car.scrollBy({ left: +b.getAttribute('data-car') * step(), behavior: still ? 'auto' : 'smooth' }); }); });
+    car.addEventListener('scroll', upd, { passive: true }); addEventListener('resize', upd); upd();
+    var dx = 0, sl = 0, drag = false, moved = false;
+    car.addEventListener('pointerdown', function (e) { if (e.pointerType !== 'mouse') return; drag = true; moved = false; dx = e.clientX; sl = car.scrollLeft; car.classList.add('drag'); });
+    addEventListener('pointermove', function (e) { if (!drag) return; var d = e.clientX - dx; if (Math.abs(d) > 4) moved = true; car.scrollLeft = sl - d; });
+    addEventListener('pointerup', function () { if (!drag) return; drag = false; car.classList.remove('drag'); });
+    car.addEventListener('click', function (e) { if (moved) { e.preventDefault(); e.stopPropagation(); } }, true);
+    car.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); car.scrollBy({ left: (e.key === 'ArrowRight' ? 1 : -1) * step(), behavior: still ? 'auto' : 'smooth' }); } });
+  }
+
+  /* ---------- ventana de la opinión ---------- */
+  $$('[data-open]').forEach(function (b) { b.addEventListener('click', function () {
+    var dl = document.getElementById(b.getAttribute('data-open')); if (!dl || !dl.showModal) return;
+    dl.showModal(); var f = dl.querySelector('input:not([type=hidden]):not([tabindex="-1"]), textarea'); if (f) setTimeout(function () { f.focus(); }, 60);
+  }); });
+  $$('dialog.dlg').forEach(function (dl) {
+    function shut() { if (!dl.open) return; dl.classList.add('closing'); setTimeout(function () { dl.classList.remove('closing'); dl.close(); }, still ? 0 : 180); }
+    dl.addEventListener('click', function (e) { if (e.target === dl || (e.target.closest && e.target.closest('[data-close]'))) shut(); });
+    dl.addEventListener('cancel', function (e) { e.preventDefault(); shut(); });
+  });
+
+  /* ---------- portada: los móviles suben al cargar ---------- */
+  var hero = $('#inicio'); if (hero) requestAnimationFrame(function () { requestAnimationFrame(function () { hero.classList.add('ready'); }); });
 
   /* ---------- buscador de servicios ---------- */
   var SECTORS = [['todos', 'Todos'], ['rest', 'Restaurantes y bares'], ['clin', 'Clínicas'], ['taller', 'Talleres'], ['oficio', 'Reformas y oficios'], ['tienda', 'Comercios'], ['pelu', 'Peluquería y estética'], ['gest', 'Gestorías'], ['inmo', 'Inmobiliarias'], ['acad', 'Academias']];

@@ -33,18 +33,50 @@ def head(title, desc, canonical, extra='', robots=None, og=True, engine=False, g
 </head>
 '''
 
+IC = {
+ 'phone': '<path d="M8 3h8a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M11 18h2"/>',
+ 'list': '<path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01"/>',
+ 'tag': '<path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9z"/><path d="M8 8h.01"/>',
+ 'map': '<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>',
+ 'bot': '<rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01"/>',
+ 'cart': '<path d="M4 5h2l2 11h10l2-8H7"/><circle cx="10" cy="20" r="1"/><circle cx="17" cy="20" r="1"/>',
+ 'play': '<circle cx="12" cy="12" r="9"/><path d="M10 9l5 3-5 3z"/>',
+ 'steps': '<path d="M4 18h5v-5h5V8h6"/>',
+ 'help': '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.7M12 17h.01"/>',
+ 'chat': '<path d="M4 5h16v11H9l-5 4z"/>',
+ 'net': '<circle cx="12" cy="12" r="3"/><circle cx="5" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M7 7l3 3M17 7l-3 3M7 17l3-3M17 17l-3-3"/>',
+}
+MENU = [
+ ('webs', 'Webs', [('/#ejemplos', 'phone', 'Ejemplos', 'Cuatro webs de muestra'), ('/#servicios', 'list', 'Qué incluye', 'Buscad por necesidad o negocio'), ('/#precio', 'tag', 'Precio', '360 € + IVA, cerrado'), ('/diseno-web/', 'map', 'Zonas y sectores', 'Vuestro pueblo o vuestro gremio')]),
+ ('planes', 'Pequerobots', [('/planes/', 'bot', 'Los 12 robots', 'Qué hace cada uno'), ('/planes/#pedir', 'cart', 'Elegir robots', 'Desde 5 € al mes'), ('/ejemplos/taller-mecanico/#cita', 'play', 'Verlos trabajar', 'En una web de ejemplo')]),
+ ('red', 'La Red', None),
+ ('ayuda', 'Ayuda', [('/#como', 'steps', 'Cómo funciona', 'De la demo a la web publicada'), ('/#preguntas', 'help', 'Preguntas', 'Las dudas de siempre'), ('https://wa.me/34634045679?text=Hola%2C%20tengo%20una%20duda%20sobre%20mi%20web', 'chat', 'Escribidnos', 'WhatsApp, 634 045 679')]),
+]
 NAV = [('/#ejemplos', 'Ejemplos', 'ejemplos'), ('/#precio', 'Precio', 'precio'), ('/planes/', 'Pequerobots', 'planes'), ('/red/', 'La Red', 'red'), ('/#preguntas', 'Preguntas', 'preguntas')]
 
+def _ic(k):
+    return f'<svg class="mi-ic" viewBox="0 0 24 24" aria-hidden="true">{IC[k]}</svg>'
+
 def header(active='', promo=True):
-    links = ''.join(f'<li><a href="{h}"{" aria-current=\"page\"" if k == active else ""}>{t}</a></li>' for h, t, k in NAV)
+    items = []
+    for key, label, sub in MENU:
+        cur = ' aria-current="page"' if key == active else ''
+        if not sub:
+            items.append(f'<li class="nv-i"><a class="nv-top" href="/red/"{cur}>{label}</a></li>')
+            continue
+        links = ''.join(
+            f'<li><a class="mi" href="{h}"{" target=\"_blank\" rel=\"noopener\"" if h.startswith("http") else ""}>{_ic(ic)}<span><b>{t}</b><small>{d}</small></span></a></li>'
+            for h, ic, t, d in sub)
+        items.append(f'<li class="nv-i has-sub"><button class="nv-top" type="button" aria-expanded="false" aria-controls="sub-{key}"{" data-current" if key == active else ""}>{label}<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>'
+                     f'<div class="sub" id="sub-{key}"><ul>{links}</ul></div></li>')
     p = (f'<div class="promo" data-promo-block hidden>Diciembre: vuestra web por <s>360 €</s> <b>288 € + IVA</b> hasta el 31. '
          f'<a data-promo="banner" href="https://wa.me/{WA_NUM}?text=Hola%2C%20quiero%20la%20oferta%20de%20diciembre%3A%20mi%20web%20con%20un%2020%20%25%20de%20descuento%20%28288%20%E2%82%AC%20%2B%20IVA%20en%20vez%20de%20360%20%E2%82%AC%29." target="_blank" rel="noopener">Pedirlo por WhatsApp</a></div>\n') if promo else ''
     return f'''{p}<header class="bar">
   <div class="bar-in">
     <a class="word" href="/" aria-label="MejoraPaginas, portada">Mejora<span>Paginas</span></a>
-    <nav aria-label="Secciones"><ul class="nav-links">{links}</ul></nav>
+    <nav class="nv" aria-label="Menú principal"><ul class="nav-links">{''.join(items)}</ul></nav>
     <a class="btn btn-p btn-sm" href="/#presupuesto">Pedir demo gratis</a>
-    <button class="menu-btn" type="button" aria-label="Menú" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <button class="menu-btn" type="button" aria-label="Abrir el menú" aria-expanded="false"><span class="mb-l"></span><span class="mb-l"></span></button>
   </div>
 </header>
 '''

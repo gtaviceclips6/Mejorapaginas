@@ -43,6 +43,23 @@ def example_cards():
       </article>''')
     return '\n      '.join(out)
 
+def example_tabs():
+    tabs = ''.join(f'<button type="button" role="tab">{sec}</button>' for slug, sec, name, line, h in EXAMPLES)
+    panels = []
+    for slug, sec, name, line, h in EXAMPLES:
+        panels.append(f'''<div class="ex-panel" role="tabpanel">
+        <div class="ex-vis">
+          <div class="ex-desk"><img src="/img/shots/{slug}-d.webp" alt="" width="1440" height="900" loading="lazy" decoding="async"></div>
+          <div class="ph ex-ph"><div class="ph-scr"><img class="scrolly" src="/img/shots/{slug}-m.webp" alt="Web de ejemplo de {name}, {sec.lower()}, en el móvil" width="585" height="{h}" loading="lazy" decoding="async"></div></div>
+        </div>
+        <div class="ex-info">
+          <h3>{name}</h3>
+          <p>{sec}: {line.lower()}.</p>
+          <div class="ctas"><a class="btn btn-p" href="/ejemplos/{slug}/">Abrir el ejemplo</a><a class="btn btn-s" href="#presupuesto">Quiero una así</a></div>
+        </div>
+      </div>''')
+    return tabs, '\n      '.join(panels)
+
 def build_home():
     t = rd('home.html')
     h = head('Diseño de páginas web para negocios: 360 € · MejoraPaginas',
@@ -51,7 +68,7 @@ def build_home():
              extra='<link rel="stylesheet" href="/assets/home.css">\n' + rd('jsonld.html') + '\n',
              engine=True, gancho=True)
     t = (t.replace('{{HEAD}}', h).replace('{{HEADER}}', header()).replace('{{FOOTER}}', footer())
-          .replace('{{BOTS}}', bot_cards()).replace('{{EXAMPLES}}', example_cards())
+          .replace('{{BOTS}}', bot_cards()).replace('{{EX_TABS}}', example_tabs()[0]).replace('{{EX_PANELS}}', example_tabs()[1])
           .replace('{{SVC}}', rd('svc.js')).replace('{{WA}}', WA_SVG))
     wr('index.html', t)
 
