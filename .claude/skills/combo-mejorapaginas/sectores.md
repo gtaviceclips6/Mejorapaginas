@@ -44,3 +44,11 @@ Cómo usar lo que sale:
 - Los colores son un punto de partida: pásalos a tokens en `:root` (en OKLCH si puedes) y comprueba el contraste (texto 4,5:1). No copies la paleta entera si choca con los colores reales del negocio (su logo, su fachada): mandan los del negocio.
 - Las letras: título + texto, dos familias como mucho, de Google Fonts.
 - Lo que diga products.csv sobre estilos («glassmorphism», etc.) es orientativo; el suelo de calidad del combo manda.
+
+## Tiendas de móviles (venta o reparación): plantilla fija
+
+Toda demo de tienda de móviles, reacondicionados o reparación usa la plantilla `plantillas/tienda-moviles/` (estilo Apple, la de Tecno-Ventas):
+- iPhone 3D que gira al bajar y, al tocarlo, se enciende con el nombre de la tienda.
+- Tienda completa en un solo HTML: menús copiados de su web, catálogo con sus fotos y precios reales, ficha, carrito de prueba, buscador, páginas suyas y «Ideas para vender más».
+- No lleva a su web: todo se queda en la demo.
+- Cómo: copia `tiendas/phonetastic.py` (o preciosadictos / mundomovil si no hay precios), rellénalo con sus datos y lanza `python3 generar.py tiendas/<tienda>.py`.

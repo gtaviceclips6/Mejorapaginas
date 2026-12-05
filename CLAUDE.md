@@ -45,3 +45,7 @@ Ya viene instalado en el entorno de Claude: Playwright para Python y para Node, 
   `export SCROLLCRAFT_CHROME="$(ls -d /opt/pw-browsers/chromium-*/chrome-linux64/chrome | tail -1)"`
   (node_modules no se sube al repositorio).
 - El modo con capturas del revisor de hallmark (`--render`) pide puppeteer, que no está: lanza el revisor sin `--render` y haz las capturas con Playwright.
+
+## Tiendas de móviles
+
+Las demos de tiendas de móviles (venta, reacondicionados o reparación) se hacen siempre con la plantilla `.claude/skills/combo-mejorapaginas/plantillas/tienda-moviles/` (ver `sectores.md`).
