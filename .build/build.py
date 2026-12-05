@@ -7,7 +7,15 @@ sys.path.insert(0, HERE)
 from partials import head, header, footer, WA_SVG
 
 def rd(n): return open(os.path.join(HERE, n), encoding='utf-8').read()
+def _ver(m):
+    import hashlib
+    f = os.path.join(ROOT, m.group(2).lstrip('/'))
+    v = hashlib.md5(open(f, 'rb').read()).hexdigest()[:8] if os.path.exists(f) else '1'
+    return m.group(1) + m.group(2) + '?v=' + v + '"'
+
 def wr(path, s):
+    import re as _r
+    s = _r.sub(r'((?:href|src)=")(/(?:assets/[^"?]+\.(?:css|js)|gancho\.js|ph\.js))"', _ver, s)
     p = os.path.join(ROOT, path); os.makedirs(os.path.dirname(p), exist_ok=True)
     open(p, 'w', encoding='utf-8').write(s); print('escrito', path)
 
