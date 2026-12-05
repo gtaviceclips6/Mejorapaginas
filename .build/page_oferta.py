@@ -52,9 +52,9 @@ CHK = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></s
 
 def build(wr, head, header, footer, WA, bot_cards):
     h = head('Web nueva para tu negocio en 24 h: 360 € · MejoraPaginas',
-             'Te enseñamos gratis cómo quedaría la web de tu negocio y, si te gusta, la publicamos al día siguiente del pago. 360 € + IVA, precio cerrado.',
+             'Te enseñamos gratis cómo quedaría la web de tu negocio y, si te gusta, la publicamos al día siguiente del pago. 360 €, precio cerrado.',
              'https://mejorapaginas.com/', extra=CSS, robots='noindex,follow', gancho=True)
-    wa_of = 'https://wa.me/34634045679?text=Hola%2C%20vengo%20de%20vuestra%20web%20y%20quiero%20la%20oferta%20de%20diciembre%3A%20mi%20web%20por%20288%20%E2%82%AC%20%2B%20IVA.'
+    wa_of = 'https://wa.me/34634045679?text=Hola%2C%20vengo%20de%20vuestra%20web%20y%20quiero%20la%20oferta%20de%20diciembre%3A%20mi%20web%20por%20288%20%E2%82%AC.'
     page = h + '<body data-aviso>\n' + header('', promo=True) + f'''<main>
 <section class="of-hero" aria-labelledby="h1">
   <div class="wrap">
@@ -77,8 +77,8 @@ def build(wr, head, header, footer, WA, bot_cards):
     <div class="rv">
       <h2 id="h-pr">Un precio cerrado, sin sorpresas.</h2>
       <p class="lead mt-3">Sin cuotas obligatorias ni letra pequeña.</p>
-      <p class="mt-5"><span class="price-tag" id="ptag">-20 % en diciembre</span> <span class="price-old" id="pold">360 € + IVA</span></p>
-      <p class="price-amt" id="pamt">288 €<small> + IVA</small></p>
+      <p class="mt-5"><span class="price-tag" id="ptag">-20 % en diciembre</span> <span class="price-old" id="pold">360 €</span></p>
+      <p class="price-amt" id="pamt">288 €</p>
     </div>
     <div class="rv">
       <ul class="chk"><li>{CHK}Web completa pensada para el móvil</li><li>{CHK}Botones de llamar, WhatsApp y cómo llegar</li><li>{CHK}Publicada al día siguiente del pago</li><li>{CHK}7 días para pedir cambios</li><li>{CHK}2 Pequerobots gratis para siempre</li></ul>
@@ -142,7 +142,7 @@ def build(wr, head, header, footer, WA, bot_cards):
   var fin=new Date('2027-01-01T00:00:00+01:00');
   if(new Date()>=fin){
     var t=document.getElementById('ptag');if(t)t.remove();var o=document.getElementById('pold');if(o)o.remove();
-    document.getElementById('pamt').innerHTML='360 €<small> + IVA</small>';
+    document.getElementById('pamt').innerHTML='360 €';
     var w=document.getElementById('wa-oferta');w.href='https://wa.me/34634045679?text='+encodeURIComponent('Hola, vengo de vuestra web y quiero información para hacer la web de mi negocio.');w.removeAttribute('data-promo');
   }
 })();

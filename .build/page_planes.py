@@ -112,7 +112,7 @@ def build(wr, head, header, footer, WA, bot_cards):
       <div class="card pack top rv"><p class="tagline">El más elegido</p><h3>Pack 5 robots</h3><p class="big">15 €<small> al mes</small></p><ul><li>5 robots a elegir</li><li>Sale a 3 € cada robot</li><li>Primer mes gratis</li></ul><a class="btn btn-p" href="#pedir" data-pack="5">Elegir</a></div>
       <div class="card pack rv"><h3>Mantenimiento</h3><p class="big">15 €<small> al mes</small></p><ul><li>Cambios de horarios, textos, fotos y precios</li><li>Lo hacemos nosotros</li></ul><a class="btn btn-s" href="#pedir" data-pack="mant">Elegir</a></div>
     </div>
-    <p class="note rv">Precios + IVA. Sin permanencia: podéis quitar un robot cuando queráis.</p>
+    <p class="note rv">Sin permanencia: podéis quitar un robot cuando queráis.</p>
   </div>
 </section>
 
@@ -141,7 +141,7 @@ def build(wr, head, header, footer, WA, bot_cards):
 function paid(){return [].slice.call(f.querySelectorAll('input[name=auto]:checked:not(:disabled)')).map(function(i){return i.value})}
 function price(n){return n>=5?15+5*(n-5):n>=3?Math.min(12+5*(n-3),15):5*n}
 function upd(){var n=paid().length,p=price(n)+(f.elements.mant.checked?15:0),s=document.getElementById('a-sum');
-  s.textContent=n||f.elements.mant.checked?(n+(n===1?' robot':' robots')+(f.elements.mant.checked?' y mantenimiento':'')+': '+p+' € al mes + IVA'+(n?'. El primer mes de los robots, gratis.':'.')):'Elegid los robots y os decimos el precio.'}
+  s.textContent=n||f.elements.mant.checked?(n+(n===1?' robot':' robots')+(f.elements.mant.checked?' y mantenimiento':'')+': '+p+' € al mes'+(n?'. El primer mes de los robots, gratis.':'.')):'Elegid los robots y os decimos el precio.'}
 f.addEventListener('change',upd);
 [].forEach.call(document.querySelectorAll('[data-pack]'),function(a){a.addEventListener('click',function(){if(a.getAttribute('data-pack')==='mant'){f.elements.mant.checked=true;upd()}})});
 f.addEventListener('submit',function(e){e.preventDefault();var st=document.getElementById('a-st');

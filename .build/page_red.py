@@ -116,11 +116,11 @@ def build(wr, head, header, footer, WA, bot_cards):
       <div class="card pc free rv"><p class="tagline">Para empezar</p><h3>Socio gratis</h3><p class="big">0 €<small> al mes</small></p>
         <ul><li>Aparecéis en la red con vuestro producto</li><li>Veis todo el catálogo</li><li>2 compras a precio coste al mes</li><li class="no">Sin mantenimiento ni Pequerobots</li></ul>
         <a class="btn btn-s" href="#unirse" data-plan="gratis">Unirme gratis</a></div>
-      <div class="card pc top rv"><p class="tagline">El más completo</p><h3>Socio Potencia</h3><p class="big">29 €<small> al mes + IVA</small></p>
+      <div class="card pc top rv"><p class="tagline">El más completo</p><h3>Socio Potencia</h3><p class="big">29 €<small> al mes</small></p>
         <ul><li>Compras a precio coste sin límite</li><li>Mantenimiento de vuestra web</li><li>3 Pequerobots a elegir</li><li>Vuestro producto, destacado</li></ul>
         <a class="btn btn-p" href="#unirse" data-plan="potencia">Ser Socio Potencia</a></div>
     </div>
-    <p class="note rv">¿Aún no tenéis web? Os la hacemos por 360 € + IVA, con 2 Pequerobots gratis. Sin permanencia en ningún plan.</p>
+    <p class="note rv">¿Aún no tenéis web? Os la hacemos por 360 €, con 2 Pequerobots gratis. Sin permanencia en ningún plan.</p>
   </div>
 </section>
 
@@ -161,7 +161,7 @@ def build(wr, head, header, footer, WA, bot_cards):
       </div>
       <div class="field"><label for="f-pr">¿Qué ofreceríais a precio coste?</label><textarea id="f-pr" name="producto" rows="3" required placeholder="Tarjetas de visita, revisión del coche…"></textarea></div>
       <div class="field"><label for="f-w">Vuestra web, si tenéis</label><input id="f-w" name="web" inputmode="url" autocomplete="url" placeholder="www.vuestronegocio.es"></div>
-      <fieldset class="plans-pick"><legend>Plan</legend><label class="opt"><input type="radio" name="plan" value="gratis" checked> Socio gratis, 0 €</label><label class="opt"><input type="radio" name="plan" value="potencia"> Socio Potencia, 29 € al mes + IVA</label></fieldset>
+      <fieldset class="plans-pick"><legend>Plan</legend><label class="opt"><input type="radio" name="plan" value="gratis" checked> Socio gratis, 0 €</label><label class="opt"><input type="radio" name="plan" value="potencia"> Socio Potencia, 29 € al mes</label></fieldset>
       <label class="opt"><input type="checkbox" name="normas" required> Acepto las normas de la red y que me contactéis para darme de alta.</label>
       <input class="hp" name="empresa-web" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="form-foot"><button class="btn btn-p" type="submit">Enviar solicitud</button><p class="status" id="r-st" role="status"></p></div>
