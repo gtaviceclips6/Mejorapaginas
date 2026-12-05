@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Taller McDuck Auto · Mecánica, chapa, pintura y personalización en Tavernes Blanques</title>
+<meta name="description" content="Taller McDuck Auto en Tavernes Blanques: mecánica, electrónica, chapa y pintura, tapicería, wrap, fibra de carbono y personalización. C/ Pintor Sorolla, 8. Tel. 643 72 99 18.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#101014">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --dk:oklch(15% .01 270);--dk-2:oklch(21% .015 270);--dk-line:oklch(30% .015 270);--on-dk:oklch(96% .005 80);--on-dk-2:oklch(74% .01 270);
+  --bg:oklch(96% .008 80);--bg-2:oklch(99.2% .004 80);--ink:oklch(18% .01 270);--ink-2:oklch(45% .01 270);--ink-3:oklch(62% .01 270);--line:oklch(89% .01 80);
+  --org:oklch(76% .17 62);--org-2:oklch(68% .19 50);--blu:oklch(48% .18 268);--blu-l:oklch(70% .14 260);--ok:oklch(66% .15 155);--wa:oklch(63% .15 150);
+  --font-display:'Anton',Impact,sans-serif;--font-body:'Geist',system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);--max:1200px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{-webkit-text-size-adjust:100%}
+body{font:17px/1.55 var(--font-body);color:var(--on-dk);background:var(--dk);-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--org);outline-offset:3px;border-radius:10px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.demo-bar{position:relative;z-index:50;background:var(--org);color:var(--ink);font-size:13px;font-weight:500;text-align:center;padding:7px 14px}
+h1,h2,h3{font-family:var(--font-display);font-weight:400;letter-spacing:.005em;line-height:.92;text-transform:uppercase;overflow-wrap:break-word;min-width:0}
+h2{font-size:clamp(48px,10vw,120px)}
+h3{font-size:30px;line-height:1}
+.k{font-size:14px;color:var(--on-dk-2);font-weight:500}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:14px;font-weight:600;font-size:16px;border:0;cursor:pointer;transition:transform .12s var(--ease),background-color .2s var(--ease),box-shadow .2s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:19px;height:19px}
+.b-org{background:var(--org);color:var(--ink);box-shadow:0 12px 30px -12px var(--org)}
+.b-wa{background:var(--wa);color:#fff}
+.b-ghost{background:oklch(100% 0 0/.08);color:var(--on-dk);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.16);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.b-ink{background:var(--ink);color:var(--bg)}
+@media (hover:hover){.b-org:hover{background:var(--org-2)}.b-ghost:hover{background:oklch(100% 0 0/.14)}.b-ink:hover{background:var(--blu)}}
+header{position:fixed;left:0;right:0;top:44px;z-index:40;transition:top .3s var(--ease)}
+header.up{top:10px}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:10px;height:60px;margin:0 12px;padding:0 8px 0 14px;border-radius:18px;background:oklch(18% .01 270/.6);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.1);max-width:var(--max);transition:background-color .3s var(--ease),color .3s var(--ease)}
+@media (min-width:1224px){.hd{margin:0 auto}}
+header.light .hd{background:oklch(100% 0 0/.7);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.9),0 10px 30px -20px oklch(20% .02 270/.5);color:var(--ink)}
+.brand{font:400 26px/1 var(--font-display);letter-spacing:.01em;text-transform:uppercase}
+.brand span{color:var(--org)}
+.brand small{display:block;font:500 11px var(--font-body);letter-spacing:0;text-transform:none;opacity:.6;margin-top:3px}
+.hd nav{display:none;gap:4px}
+.hd nav a{padding:8px 14px;border-radius:12px;font-size:15px;opacity:.75;transition:opacity .2s var(--ease),background-color .2s var(--ease)}
+@media (hover:hover){.hd nav a:hover{opacity:1;background:oklch(50% .01 270/.18)}}
+.hd .btn{min-height:44px;padding:0 16px;font-size:15px}
+@media (min-width:980px){.hd nav{display:flex}}
+@media (max-width:420px){.hd .btn span{display:none}.hd .btn{padding:0 14px}}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:130px 0 40px;overflow:hidden}
+#gl{position:absolute;inset:0;width:100%;height:100%}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 70% 35%,oklch(40% .12 60/.35),transparent 70%),radial-gradient(50% 40% at 20% 70%,oklch(35% .14 268/.35),transparent 70%)}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:oklch(100% 0 0/.08);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.14);font-size:14px;font-weight:600}
+.chip .st{color:var(--org)}
+.hero h1{font-size:clamp(76px,20vw,230px);max-width:8ch}
+.hero h1 .ln{display:block;overflow:hidden;padding-top:.14em;margin-top:-.14em}
+.hero h1 .ln span{display:block;animation:up 1s var(--ease) both}
+.hero h1 .ln:nth-child(2) span{animation-delay:.08s;color:var(--org)}
+@keyframes up{from{transform:translateY(110%)}}
+.hb{display:grid;gap:22px;margin-top:20px;align-items:end}
+.hb p{font-size:19px;color:var(--on-dk-2);max-width:32ch;line-height:1.45}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+@media (min-width:980px){.hb{grid-template-columns:minmax(0,1fr) auto}}
+.tick{border-block:1px solid var(--dk-line);overflow:hidden;white-space:nowrap;padding:14px 0}
+.tick div{display:inline-flex;gap:40px;animation:tk 30s linear infinite;font:400 28px/1 var(--font-display);text-transform:uppercase;color:var(--on-dk-2)}
+.tick b{font-weight:400;color:var(--org)}
+@keyframes tk{to{transform:translateX(-50%)}}
+section.pad{padding:90px 0}
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px;margin-bottom:30px}
+.sh p{font-size:18px;color:var(--on-dk-2);max-width:38ch}
+/* configurador */
+.cfg{display:grid;gap:16px}
+@media (min-width:980px){.cfg{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);align-items:stretch}}
+.stage{position:relative;border-radius:28px;background:radial-gradient(80% 60% at 50% 70%,oklch(30% .02 270),var(--dk-2));box-shadow:inset 0 0 0 1px var(--dk-line);overflow:hidden;min-height:300px;display:grid;place-items:center;padding:20px}
+.stage svg{width:100%;max-width:640px}
+.stage .tagm{position:absolute;left:16px;top:16px;padding:6px 12px;border-radius:999px;background:oklch(100% 0 0/.08);font-size:13px;font-weight:600}
+#body{transition:fill .5s var(--ease)}
+#carbon{transition:opacity .5s var(--ease)}
+#glow{transition:opacity .5s var(--ease)}
+.panel{border-radius:28px;background:var(--dk-2);box-shadow:inset 0 0 0 1px var(--dk-line);padding:22px;display:flex;flex-direction:column;gap:18px}
+.tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.tabs button{min-height:48px;border-radius:12px;border:0;background:oklch(100% 0 0/.06);font-weight:600;font-size:15px;cursor:pointer;transition:background-color .2s var(--ease),color .2s var(--ease)}
+.tabs button[aria-pressed=true]{background:var(--org);color:var(--ink)}
+.sw{display:flex;flex-wrap:wrap;gap:10px}
+.sw button{width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;box-shadow:inset 0 0 0 2px oklch(100% 0 0/.2);transition:transform .15s var(--ease)}
+.sw button[aria-pressed=true]{box-shadow:0 0 0 3px var(--dk-2),0 0 0 5px var(--org)}
+.sw button:active{transform:scale(.92)}
+.panel p{color:var(--on-dk-2);font-size:16px}
+.panel h3{font-size:38px}
+/* servicios */
+.cols{display:grid;gap:12px}
+@media (min-width:980px){.cols{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.col{border-radius:24px;background:var(--dk-2);box-shadow:inset 0 0 0 1px var(--dk-line);padding:22px;display:flex;flex-direction:column;gap:14px}
+.col h3{font-size:40px}
+.col h3 span{color:var(--org)}
+.col ul{list-style:none;display:grid;gap:2px}
+.col li{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid var(--dk-line);font-size:16px}
+.col li:last-child{border:0}
+.col li::after{content:"";width:8px;height:8px;border-radius:2px;background:var(--org);align-self:center;flex:none}
+/* claro */
+.fuse{height:200px;background:linear-gradient(var(--dk),var(--bg))}
+.light{background:var(--bg);color:var(--ink)}
+.light .k{color:var(--ink-3)}
+.light .sh p{color:var(--ink-2)}
+.five{display:grid;gap:26px;align-items:end;padding:10px 0 70px}
+@media (min-width:980px){.five{grid-template-columns:auto minmax(0,1fr);gap:60px}}
+.big{font:400 clamp(170px,38vw,380px)/.8 var(--font-display);background:linear-gradient(180deg,var(--ink) 40%,var(--org-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.five p{color:var(--ink-2);font-size:19px;max-width:40ch;margin-top:14px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (min-width:980px){.facts{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts div{border-radius:20px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);padding:18px;min-height:120px;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.facts b{font:400 24px/1 var(--font-display);text-transform:uppercase}
+.facts svg{width:28px;height:28px;color:var(--blu)}
+.tel{display:block;font:400 clamp(66px,16vw,190px)/.9 var(--font-display);margin:14px 0 30px;transition:color .3s var(--ease)}
+@media (hover:hover){.tel:hover{color:var(--org-2)}}
+.cg{display:grid;gap:12px;padding-bottom:60px}
+@media (min-width:980px){.cg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cc{border-radius:24px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);padding:22px;display:flex;flex-direction:column;gap:14px}
+.cc b{font-size:18px}
+.light .b-ghost{background:var(--bg);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+form{display:grid;gap:10px}
+input,select{width:100%;font:16px var(--font-body);padding:14px 16px;border-radius:14px;border:0;box-shadow:inset 0 0 0 1px var(--line);background:var(--bg);color:var(--ink)}
+input:focus-visible,select:focus-visible{outline:none;box-shadow:inset 0 0 0 2px var(--org-2)}
+.ok{display:none;color:var(--ok);font-weight:600}
+footer{background:var(--bg);color:var(--ink-3);padding:30px 0 120px;font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.dock{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:6px;padding:6px;border-radius:20px;background:oklch(16% .01 270/.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 20px 40px -16px oklch(5% .01 270/.7),inset 0 0 0 1px oklch(100% 0 0/.1);transition:transform .4s var(--ease),opacity .3s var(--ease);opacity:0;transform:translate(-50%,140%)}
+.dock.show{opacity:1;transform:translateX(-50%)}
+.dock a{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:15px;color:#fff;font-weight:600;font-size:15px;white-space:nowrap;transition:transform .12s var(--ease)}
+.dock a:active{transform:scale(.95)}
+.dock a:first-child{background:oklch(100% 0 0/.12)}.dock a:last-child{background:var(--wa)}
+.dock svg{width:18px;height:18px}
+@media (min-width:980px){.dock{display:none}footer{padding-bottom:30px}}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.dock{opacity:1;transform:translateX(-50%)}}
+</style>
+</head>
+<body>
+<div class="demo-bar">Propuesta de rediseño preparada por MejoraPaginas · Demo no oficial</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+</svg>
+
+<header id="hdr"><div class="hd">
+ <a class="brand" href="#inicio">McDuck <span>Auto</span><small>Taller · Tavernes Blanques</small></a>
+ <nav aria-label="Principal"><a href="#personaliza">Personaliza</a><a href="#servicios">Servicios</a><a href="#taller">El taller</a><a href="#contacto">Contacto</a></nav>
+ <a class="btn b-wa" href="https://wa.me/34643729918?text=Hola%2C%20quer%C3%ADa%20pedir%20cita%20en%20el%20taller" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span>Pedir cita</span></a>
+</div></header>
+
+<main id="inicio">
+<section class="hero" aria-label="Portada">
+ <canvas id="gl" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <div class="chips"><span class="chip"><span class="st">★★★★★</span>5 en Google</span><span class="chip">Tavernes Blanques</span></div>
+  <h1><span class="ln"><span>Mecánica</span></span><span class="ln"><span>con estilo.</span></span></h1>
+  <div class="hb">
+   <p>Mecánica, chapa y pintura, tapicería y personalización de tu coche, todo en un taller.</p>
+   <div class="cta"><a class="btn b-org" href="https://wa.me/34643729918?text=Hola%2C%20quer%C3%ADa%20pedir%20cita%20en%20el%20taller" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Pedir cita</a><a class="btn b-ghost" href="#personaliza">Personaliza tu coche</a></div>
+  </div>
+ </div>
+</section>
+<div class="tick" aria-hidden="true"><div><span>Mecánica</span><b>Chapa</b><span>Pintura</span><b>Wrap</b><span>Fibra de carbono</span><b>Electrónica</b><span>Tapicería</span><b>Chip tuning</b><span>Mecánica</span><b>Chapa</b><span>Pintura</span><b>Wrap</b><span>Fibra de carbono</span><b>Electrónica</b><span>Tapicería</span><b>Chip tuning</b></div></div>
+
+<section class="pad" id="personaliza"><div class="wrap">
+ <div class="sh"><h2>Hazlo tuyo.</h2><p>Juega con tu coche: cambia el color del wrap, prueba la fibra de carbono o el chip tuning.</p></div>
+ <div class="cfg">
+  <div class="stage rv"><span class="tagm" id="tagm">Wrap</span>
+   <svg viewBox="0 0 640 300" aria-hidden="true">
+    <defs>
+     <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/></linearGradient>
+     <pattern id="cf" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#1c1c20"/><rect width="5" height="5" fill="#2c2c32"/><rect x="5" y="5" width="5" height="5" fill="#2c2c32"/></pattern>
+     <radialGradient id="gl2" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffb347" stop-opacity=".9"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
+    </defs>
+    <ellipse cx="320" cy="262" rx="270" ry="14" fill="#000" opacity=".45"/>
+    <path id="body" d="M60 218 C58 190 70 176 98 170 L170 160 C205 128 250 104 320 100 C380 98 430 112 470 140 L540 156 C575 164 590 182 588 214 L586 226 L60 226 Z" fill="#e8892a"/>
+    <path d="M60 218 C58 190 70 176 98 170 L170 160 C205 128 250 104 320 100 C380 98 430 112 470 140 L540 156 C575 164 590 182 588 214 L586 226 L60 226 Z" fill="url(#shine)"/>
+    <path id="carbon" d="M455 138 L540 156 C556 160 566 166 572 176 L470 170 Z M190 156 C215 134 250 116 300 110 L300 150 Z" fill="url(#cf)" opacity="0"/>
+    <path d="M200 156 C228 128 262 114 312 112 L318 156 Z" fill="#1b2230"/><path d="M330 112 C380 112 420 124 452 148 L332 156 Z" fill="#1b2230"/>
+    <path d="M210 152 C232 132 258 122 300 119" stroke="#fff" stroke-opacity=".25" stroke-width="3" fill="none"/>
+    <rect x="96" y="186" width="34" height="10" rx="5" fill="#fff" opacity=".85"/><rect x="548" y="178" width="30" height="10" rx="5" fill="#ff5a4e" opacity=".9"/>
+    <g id="glow" opacity="0"><ellipse cx="560" cy="228" rx="40" ry="14" fill="url(#gl2)"/><circle cx="572" cy="228" r="6" fill="#ffcf8a"/></g>
+    <g><circle cx="170" cy="226" r="40" fill="#111"/><circle cx="170" cy="226" r="26" fill="#3a3d45"/><g stroke="#9aa0ab" stroke-width="5"><path d="M170 202v48M146 226h48M153 209l34 34M187 209l-34 34"/></g><circle cx="170" cy="226" r="7" fill="#e8892a"/></g>
+    <g><circle cx="480" cy="226" r="40" fill="#111"/><circle cx="480" cy="226" r="26" fill="#3a3d45"/><g stroke="#9aa0ab" stroke-width="5"><path d="M480 202v48M456 226h48M463 209l34 34M497 209l-34 34"/></g><circle cx="480" cy="226" r="7" fill="#e8892a"/></g>
+   </svg>
+  </div>
+  <div class="panel rv">
+   <div class="tabs" id="tabs"><button type="button" aria-pressed="true" data-m="wrap">Wrap</button><button type="button" aria-pressed="false" data-m="carbon">Fibra de carbono</button><button type="button" aria-pressed="false" data-m="chip">Chip tuning</button><button type="button" aria-pressed="false" data-m="paint">Pintura</button></div>
+   <div><h3 id="mt">Wrap</h3><p id="mp" style="margin-top:8px">Cambia el color de tu coche con vinilo, sin pintarlo. Prueba un color:</p></div>
+   <div class="sw" id="sw"></div>
+   <a class="btn b-org" id="mwa" href="#" target="_blank" rel="noopener" style="margin-top:auto"><svg><use href="#wa"/></svg>Pedir presupuesto</a>
+  </div>
+ </div>
+</div></section>
+
+<section class="pad" id="servicios" style="padding-top:20px"><div class="wrap">
+ <div class="sh"><h2>Todo en un taller.</h2><p>Lo que hacemos, según su ficha de Google.</p></div>
+ <div class="cols">
+  <div class="col rv"><span class="k">01</span><h3>Mecá<span>nica</span></h3><ul><li>Cambio de aceite y filtros</li><li>Frenos</li><li>Suspensión y dirección</li><li>Transmisión</li><li>Aire acondicionado</li><li>Baterías</li></ul></div>
+  <div class="col rv"><span class="k">02</span><h3>Electró<span>nica</span></h3><ul><li>Diagnóstico de motor</li><li>Averías eléctricas</li><li>Personalización de motor</li><li>Mantenimiento de vehículos</li></ul></div>
+  <div class="col rv"><span class="k">03</span><h3>Carro<span>cería</span></h3><ul><li>Chapa y pintura</li><li>Tapicería</li><li>Parabrisas</li><li>Encerado</li><li>Limpieza interior</li></ul></div>
+ </div>
+</div></section>
+
+<div class="fuse" aria-hidden="true"></div>
+<div class="light">
+<section id="taller"><div class="wrap">
+ <div class="five rv"><span class="big">5,0</span><div><span class="k">Google</span><h2>Nota perfecta.</h2><p>Sus clientes le dan un 5 de media en Google. Taller con cita previa, acceso para sillas de ruedas y pago con tarjeta o con el móvil.</p></div></div>
+ <div class="facts rv">
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><b>Con cita</b></div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10" cy="5" r="2"/><path d="M10 8v6h6l3 5M10 11h5"/><path d="M7 11a6 6 0 1 0 8 7"/></svg><b>Accesible</b></div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg><b>Tarjeta y móvil</b></div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 14l2-5h14l2 5v4H3z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><b>Alquiler de coches</b></div>
+ </div>
+</div></section>
+
+<section id="contacto" style="padding-top:90px"><div class="wrap">
+ <span class="k">Llama o escribe</span>
+ <a class="tel" href="https://wa.me/34643729918?text=Hola%2C%20quer%C3%ADa%20pedir%20cita%20en%20el%20taller" target="_blank" rel="noopener">643 72 99 18</a>
+ <div class="cg">
+  <div class="cc"><span class="k">Dónde estamos</span><b>C/ Pintor Sorolla, 8, 46016 Tavernes Blanques (Valencia)</b><a class="btn b-ghost" href="https://maps.google.com/?q=Taller+McDuck+Auto+Tavernes+Blanques" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Cómo llegar</a></div>
+  <div class="cc"><span class="k">Cita previa</span><b>Teléfono y WhatsApp: 643 72 99 18</b><a class="btn b-wa" href="https://wa.me/34643729918?text=Hola%2C%20quer%C3%ADa%20pedir%20cita%20en%20el%20taller" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a><a class="btn b-ghost" href="tel:+34643729918"><svg><use href="#tel"/></svg>Llamar</a><span class="k">Horario: aquí irá el vuestro</span></div>
+  <div class="cc"><span class="k">Pide presupuesto</span><form id="f" novalidate><input placeholder="Tu nombre" aria-label="Nombre" autocomplete="name"><input type="tel" inputmode="tel" placeholder="Tu teléfono" aria-label="Teléfono" autocomplete="tel"><input placeholder="Marca y modelo del coche" aria-label="Coche"><select aria-label="Servicio"><option>Mecánica</option><option>Chapa y pintura</option><option>Wrap</option><option>Fibra de carbono</option><option>Chip tuning</option><option>Tapicería</option></select><button class="btn b-ink" type="submit">Enviar</button><p class="ok" id="ok" role="status">Mensaje enviado (demo)</p></form></div>
+ </div>
+</div></section>
+</div>
+</main>
+<footer><div class="wrap"><span>Taller McDuck Auto · Tavernes Blanques</span><span>Mecánica, chapa, pintura y personalización</span></div></footer>
+<nav class="dock" aria-label="Contacto rápido"><a href="tel:+34643729918"><svg><use href="#tel"/></svg>Llamar</a><a href="https://wa.me/34643729918?text=Hola%2C%20quer%C3%ADa%20pedir%20cita%20en%20el%20taller" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a></nav>
+
+<script>
+document.documentElement.classList.add('js');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const WA=t=>'https://wa.me/34643729918?text='+encodeURIComponent('Hola, quería presupuesto de '+t+' para mi coche');
+/* configurador */
+const body=document.getElementById('body'),carbon=document.getElementById('carbon'),glow=document.getElementById('glow');
+const M={wrap:{t:'Wrap',p:'Cambia el color de tu coche con vinilo, sin pintarlo. Prueba un color:',c:['#e8892a','#2f45b8','#1d1d22','#c9ccd2','#3d7a4a','#b8324a']},
+ carbon:{t:'Fibra de carbono',p:'Detalles en fibra de carbono para capó, techo o retrovisores. Elige el color de base:',c:['#e8892a','#1d1d22','#c9ccd2']},
+ chip:{t:'Chip tuning',p:'Reprogramación de la centralita para que tu motor responda mejor. Te asesoramos en el taller.',c:[]},
+ paint:{t:'Pintura',p:'Chapa y pintura: de un arañazo a pintar el coche entero. Elige color:',c:['#e8892a','#2f45b8','#f4f4f2','#8b1d26','#222226']}};
+let mode='wrap';const sw=document.getElementById('sw');
+function setMode(m){mode=m;const o=M[m];document.getElementById('mt').textContent=o.t;document.getElementById('mp').textContent=o.p;document.getElementById('tagm').textContent=o.t;
+ document.getElementById('mwa').href=WA(o.t.toLowerCase());
+ carbon.style.opacity=m==='carbon'?1:0;glow.style.opacity=m==='chip'?1:0;
+ sw.innerHTML=o.c.map((c,i)=>`<button type="button" style="background:${c}" aria-label="Color ${i+1}" aria-pressed="${i===0}" data-c="${c}"></button>`).join('');
+ if(o.c[0])body.setAttribute('fill',o.c[0]);
+ sw.querySelectorAll('button').forEach(b=>b.onclick=()=>{body.setAttribute('fill',b.dataset.c);sw.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+ document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m))}
+document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>setMode(b.dataset.m));setMode('wrap');
+/* cabecera y barra */
+const hdr=document.getElementById('hdr'),dock=document.querySelector('.dock'),light=document.querySelector('.light');
+function onS(){hdr.classList.toggle('up',scrollY>30);dock.classList.toggle('show',scrollY>innerHeight*.55);hdr.classList.toggle('light',light.getBoundingClientRect().top<60)}
+addEventListener('scroll',onS,{passive:true});onS();
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.getElementById('f').onsubmit=e=>{e.preventDefault();document.getElementById('ok').style.display='block'};
+/* portada 3D: disco de freno perforado con pinza naranja, girando en vivo con WebGL */
+(function(){const cv=document.getElementById('gl'),gl=cv.getContext('webgl',{antialias:false,alpha:true,premultipliedAlpha:false});
+ if(!gl){cv.remove();return}
+ const VS='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+ const FS=`precision highp float;uniform vec2 R;uniform float T;uniform vec2 M;uniform float W;
+ mat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
+ vec3 pose(vec3 p){p.xz*=rot(-.6+M.x*.6);p.yz*=rot(.2+M.y*.35);return p;}
+ vec2 map(vec3 p){p=pose(p);
+  vec3 q=p;q.xy*=rot(T*1.1);float r=length(q.xy);
+  float disc=max(max(r-1.25,.38-r),abs(q.z)-.09);
+  float a=atan(q.y,q.x);float n=18.;float sa=6.2832/n;float aa=mod(a+sa*.5,sa)-sa*.5;
+  vec2 hp=vec2(cos(aa),sin(aa))*r;float holes=min(length(hp-vec2(.82,0.))-.055,length(vec2(cos(aa+sa*.5),sin(aa+sa*.5))*r-vec2(1.04,0.))-.05);
+  disc=max(disc,-holes);
+  float hub=max(max(r-.5,abs(q.z+.05)-.17),-(r-.14));
+  float sl=0.;
+  vec3 c=p-vec3(.0,1.02,.0);float cal=length(max(abs(c)-vec3(.5,.2,.2),0.))-.08;
+  vec2 res=vec2(min(disc,hub),0.);if(cal<res.x)res=vec2(cal,1.);return res;}
+ vec3 nor(vec3 p){vec2 e=vec2(.0015,0.);return normalize(vec3(map(p+e.xyy).x-map(p-e.xyy).x,map(p+e.yxy).x-map(p-e.yxy).x,map(p+e.yyx).x-map(p-e.yyx).x));}
+ vec3 env(vec3 d){float y=d.y*.5+.5;vec3 c=mix(vec3(.05,.05,.07),vec3(.18,.18,.22),y);float a=atan(d.x,d.z);
+  c+=vec3(1.,.62,.2)*smoothstep(.93,1.,sin(a*2.+.4))*.9;c+=vec3(.3,.4,1.)*smoothstep(.95,1.,sin(a*3.-1.4))*.7;c+=vec3(.8)*smoothstep(.97,1.,d.y);return c;}
+ void main(){vec2 uv=(gl_FragCoord.xy-.5*R)/min(R.x,R.y);uv.x-=W*.36+(1.-W)*.02;uv.y-=(1.-W)*.46+W*.1;
+  vec3 ro=vec3(0.,0.,5.4+(1.-W)*.9+W*2.),rd=normalize(vec3(uv,-1.8));float t=0.;vec2 h;bool hit=false;
+  for(int i=0;i<96;i++){h=map(ro+rd*t);if(h.x<.001){hit=true;break;}t+=h.x*.8;if(t>11.)break;}
+  if(!hit){gl_FragColor=vec4(0.);return;}
+  vec3 p=ro+rd*t,n=nor(p);float fr=pow(1.-max(dot(n,-rd),0.),2.5);vec3 rf=env(reflect(rd,n));vec3 col;
+  float dif=max(dot(n,normalize(vec3(.5,.7,.6))),0.);
+  if(h.y<.5){col=vec3(.42,.43,.46)*(.25+.6*dif)+rf*(.55+.4*fr);}
+  else{col=vec3(.95,.5,.1)*(.35+.7*dif)+rf*(.25+.6*fr);}
+  gl_FragColor=vec4(col,1.);}`;
+ function mk(t,s){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o}
+ const pr=gl.createProgram();gl.attachShader(pr,mk(gl.VERTEX_SHADER,VS));gl.attachShader(pr,mk(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);
+ if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){cv.remove();return}
+ gl.useProgram(pr);const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+ const lp=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);
+ const uR=gl.getUniformLocation(pr,'R'),uT=gl.getUniformLocation(pr,'T'),uM=gl.getUniformLocation(pr,'M'),uW=gl.getUniformLocation(pr,'W');
+ let mx=0,my=0,tx=0,ty=0,vis=true,run=false;const t0=performance.now();
+ function size(){const dpr=Math.min(devicePixelRatio||1,innerWidth<700?1.5:1.25);cv.width=cv.clientWidth*dpr;cv.height=cv.clientHeight*dpr;gl.viewport(0,0,cv.width,cv.height)}
+ size();addEventListener('resize',()=>{size();if(RM)draw(2)});
+ addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5},{passive:true});
+ function draw(t){mx+=(tx-mx)*.05;my+=(ty-my)*.05;gl.uniform2f(uR,cv.width,cv.height);gl.uniform1f(uT,t);gl.uniform2f(uM,mx,my);gl.uniform1f(uW,innerWidth>=980?1:0);gl.drawArrays(gl.TRIANGLES,0,3)}
+ function f(n){if(!vis){run=false;return}draw((n-t0)/1000);requestAnimationFrame(f)}
+ new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis&&!RM&&!run){run=true;requestAnimationFrame(f)}}).observe(cv);
+ if(RM)draw(2)})();
+</script>
+</body>
+</html>
