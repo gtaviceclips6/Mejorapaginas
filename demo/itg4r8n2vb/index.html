@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Interogar Reparaciones · Reformas, fontanería y calefacción en Tavernes Blanques</title>
+<meta name="description" content="Interogar Reparaciones: reformas en general, fontanería, calefacción y reparaciones del hogar en Tavernes Blanques. C/ Pintor Sorolla, 6. Tel. 961 85 37 57.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#eef2f5">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:oklch(96% .008 230);--bg-2:oklch(99.3% .003 230);--ink:oklch(20% .03 245);--ink-2:oklch(45% .025 245);--ink-3:oklch(62% .02 240);
+  --line:oklch(89% .012 235);--water:oklch(55% .14 240);--water-l:oklch(93% .035 235);--cu:oklch(64% .13 55);--cu-2:oklch(72% .13 60);--hot:oklch(62% .2 30);--ok:oklch(64% .15 155);
+  --night:oklch(18% .035 245);--night-2:oklch(25% .045 245);--night-line:oklch(33% .045 245);
+  --font-display:'Bricolage Grotesque',system-ui,sans-serif;--font-body:'Geist',system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);--max:1200px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{-webkit-text-size-adjust:100%}
+body{font:17px/1.55 var(--font-body);color:var(--ink);background:var(--bg);-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--water);outline-offset:3px;border-radius:10px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.demo-bar{position:relative;z-index:50;background:var(--ink);color:var(--bg);font-size:13px;text-align:center;padding:7px 14px}
+h1,h2,h3{font-family:var(--font-display);font-weight:800;letter-spacing:-.04em;line-height:.95;overflow-wrap:break-word;min-width:0}
+h2{font-size:clamp(40px,8.6vw,96px)}
+h3{font-size:24px;letter-spacing:-.02em;line-height:1.1}
+.k{font-size:14px;color:var(--ink-3);font-weight:500}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:16px;font-weight:600;font-size:16px;border:0;cursor:pointer;transition:transform .12s var(--ease),background-color .2s var(--ease),box-shadow .2s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:19px;height:19px}
+.b-water{background:var(--water);color:#fff;box-shadow:0 12px 30px -12px var(--water)}
+.b-ink{background:var(--ink);color:var(--bg)}
+.b-glass{background:oklch(100% 0 0/.62);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+@media (hover:hover){.b-water:hover{box-shadow:0 16px 36px -10px var(--water)}.b-ink:hover{background:var(--water)}.b-glass:hover{background:#fff}}
+header{position:fixed;left:0;right:0;top:44px;z-index:40;transition:top .3s var(--ease)}
+header.up{top:10px}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:10px;height:60px;margin:0 12px;padding:0 8px 0 10px;border-radius:20px;background:oklch(100% 0 0/.64);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.8),0 10px 30px -20px oklch(25% .04 245/.5);max-width:var(--max);transition:background-color .3s var(--ease),color .3s var(--ease)}
+@media (min-width:1224px){.hd{margin:0 auto}}
+header.dark .hd{background:oklch(24% .04 245/.62);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.08);color:var(--bg)}
+.brand{display:flex;align-items:center;gap:10px}
+.mk{width:40px;height:40px;border-radius:12px;background:linear-gradient(140deg,var(--water),oklch(40% .12 245));display:grid;place-items:center}
+.mk svg{width:24px;height:24px}
+.brand b{font:800 19px/1 var(--font-display);letter-spacing:-.03em;display:block}
+.brand small{display:block;font-size:12px;opacity:.6;margin-top:2px}
+.hd nav{display:none;gap:4px}
+.hd nav a{padding:8px 14px;border-radius:12px;font-size:15px;opacity:.75;transition:opacity .2s var(--ease),background-color .2s var(--ease)}
+@media (hover:hover){.hd nav a:hover{opacity:1;background:oklch(50% .02 245/.1)}}
+.hd .btn{min-height:44px;padding:0 16px;font-size:15px;border-radius:14px}
+header.dark .hd .b-ink{background:var(--bg);color:var(--ink)}
+@media (min-width:980px){.hd nav{display:flex}}
+@media (max-width:420px){.hd .btn span{display:none}.hd .btn{padding:0 14px}}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:130px 0 40px;overflow:hidden}
+#gl{position:absolute;inset:0;width:100%;height:100%}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:26%;background:linear-gradient(transparent,var(--bg));pointer-events:none}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:oklch(100% 0 0/.68);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.9);font-size:14px;font-weight:600}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--water)}
+.chip i.c{background:var(--cu)}
+.hero h1{font-size:clamp(56px,14vw,160px);max-width:10ch}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .ln span{display:block;animation:up 1s var(--ease) both}
+.hero h1 .ln:nth-child(2) span{animation-delay:.09s}
+.hero h1 em{font-style:normal;color:var(--water)}
+@keyframes up{from{transform:translateY(110%)}}
+.hb{display:grid;gap:22px;margin-top:22px;align-items:end}
+.hb p{font-size:19px;color:var(--ink-2);max-width:32ch;line-height:1.45}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+@media (min-width:980px){.hb{grid-template-columns:minmax(0,1fr) auto}}
+section.pad{padding:90px 0}
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px;margin-bottom:30px}
+.sh p{font-size:18px;color:var(--ink-2);max-width:38ch}
+/* que ha pasado */
+.pb{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:18px}
+@media (min-width:760px){.pb{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1080px){.pb{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.pb button{display:flex;flex-direction:column;align-items:flex-start;gap:14px;padding:16px;min-height:110px;border-radius:20px;border:0;box-shadow:inset 0 0 0 1px var(--line);background:var(--bg-2);font-weight:600;font-size:15px;text-align:left;cursor:pointer;transition:background-color .2s var(--ease),color .2s var(--ease),transform .12s var(--ease)}
+.pb button:active{transform:scale(.97)}
+.pb button svg{width:30px;height:30px;color:var(--water)}
+.pb button[aria-pressed=true]{background:var(--ink);color:var(--bg);box-shadow:none}
+.pb button[aria-pressed=true] svg{color:var(--cu-2)}
+.pc{border-radius:28px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);padding:26px;display:grid;gap:18px}
+@media (min-width:980px){.pc{grid-template-columns:minmax(0,1fr) auto;align-items:end}}
+.pc h3{font-size:clamp(32px,4.6vw,52px);letter-spacing:-.04em}
+.pc p{color:var(--ink-2);margin-top:10px;max-width:52ch}
+.pc ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pc li{padding:8px 14px;border-radius:999px;background:var(--water-l);color:var(--water);font-size:14px;font-weight:600;animation:pop .35s var(--ease) both}
+.urg{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--hot)}
+.urg i{width:8px;height:8px;border-radius:50%;background:var(--hot)}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}}
+/* antes / despues */
+.ba-g{display:grid;gap:22px;align-items:center}
+@media (min-width:980px){.ba-g{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:60px}}
+.ba{position:relative;aspect-ratio:4/3;border-radius:28px;overflow:hidden;user-select:none;touch-action:pan-y;box-shadow:0 40px 80px -40px oklch(25% .05 245/.55)}
+.ba svg{position:absolute;inset:0;width:100%;height:100%}
+.ba .after{clip-path:inset(0 0 0 var(--p,50%))}
+.ba .hand{position:absolute;top:0;bottom:0;left:var(--p,50%);width:2px;background:#fff;transform:translateX(-1px)}
+.ba .hand span{position:absolute;top:50%;left:50%;width:48px;height:48px;margin:-24px 0 0 -24px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 6px 18px -6px oklch(25% .05 245/.5)}
+.ba .lbl{position:absolute;top:14px;padding:5px 13px;border-radius:999px;background:oklch(100% 0 0/.88);font-size:13px;font-weight:600}
+.ba .l1{left:14px}.ba .l2{right:14px}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba-g p{font-size:18px;color:var(--ink-2);margin-top:16px;max-width:40ch}
+.ba-g .note{font-size:14px;color:var(--ink-3)}
+/* servicios */
+.list{border-top:1px solid var(--line)}
+.it{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.it b{font:800 clamp(30px,6vw,64px)/1 var(--font-display);letter-spacing:-.045em;display:block;transition:color .3s var(--ease),transform .4s var(--ease)}
+.it small{display:block;font-size:15px;color:var(--ink-2);margin-top:8px}
+.it .go{width:46px;height:46px;border-radius:14px;box-shadow:inset 0 0 0 1px var(--line);display:grid;place-items:center;transition:background-color .25s var(--ease),color .25s var(--ease)}
+@media (hover:hover){.it:hover b{color:var(--water);transform:translateX(6px)}.it:hover .go{background:var(--water);color:#fff}}
+/* noche */
+.fuse{height:200px;background:linear-gradient(var(--bg),var(--night))}
+.night{background:var(--night);color:var(--bg);padding:20px 0 100px}
+.night h2{color:var(--bg)}
+.night .k{color:oklch(66% .04 240)}
+.night .lead{color:oklch(80% .02 240);font-size:19px;max-width:42ch;margin-top:18px}
+.how{display:grid;gap:10px;margin-top:60px}
+@media (min-width:980px){.how{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.how div{border-radius:22px;background:var(--night-2);padding:22px;min-height:170px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.how b{font:800 26px/1 var(--font-display);letter-spacing:-.03em}
+.how p{color:oklch(78% .02 240);font-size:15px;margin-top:8px}
+/* contacto */
+.tel{display:block;font:800 clamp(56px,14vw,170px)/.9 var(--font-display);letter-spacing:-.05em;margin:14px 0 30px;transition:color .3s var(--ease)}
+@media (hover:hover){.tel:hover{color:var(--water)}}
+.cg{display:grid;gap:12px}
+@media (min-width:980px){.cg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cc{border-radius:24px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);padding:22px;display:flex;flex-direction:column;gap:14px}
+.cc b{font-size:18px;letter-spacing:-.01em}
+form{display:grid;gap:10px}
+input,select,textarea{width:100%;font:16px var(--font-body);padding:14px 16px;border-radius:14px;border:0;box-shadow:inset 0 0 0 1px var(--line);background:var(--bg);color:var(--ink)}
+textarea{min-height:90px;resize:vertical}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:none;box-shadow:inset 0 0 0 2px var(--water)}
+.ok{display:none;color:var(--ok);font-weight:600}
+footer{padding:30px 0 120px;font-size:14px;color:var(--ink-3)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.dock{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:6px;padding:6px;border-radius:22px;background:oklch(20% .03 245/.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 20px 40px -16px oklch(10% .04 245/.6);transition:transform .4s var(--ease),opacity .3s var(--ease);opacity:0;transform:translate(-50%,140%)}
+.dock.show{opacity:1;transform:translateX(-50%)}
+.dock a{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:16px;color:#fff;font-weight:600;font-size:15px;white-space:nowrap;transition:transform .12s var(--ease)}
+.dock a:active{transform:scale(.95)}
+.dock a:first-child{background:oklch(100% 0 0/.12)}.dock a:last-child{background:var(--water)}
+.dock svg{width:18px;height:18px}
+@media (min-width:980px){.dock{display:none}footer{padding-bottom:30px}}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.dock{opacity:1;transform:translateX(-50%)}}
+</style>
+</head>
+<body>
+<div class="demo-bar">Propuesta de rediseño preparada por MejoraPaginas · Demo no oficial</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+ <symbol id="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+ <symbol id="logo" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-6 8 6"/><path d="M6 10v9h12v-9"/><path d="M12 12c-1.6 2-2.4 3.2-2.4 4.2a2.4 2.4 0 0 0 4.8 0c0-1-.8-2.2-2.4-4.2z" fill="#fff" stroke="none"/></symbol>
+</svg>
+
+<header id="hdr"><div class="hd">
+ <a class="brand" href="#inicio"><span class="mk" aria-hidden="true"><svg><use href="#logo"/></svg></span><span><b>Interogar</b><small>Reparaciones · Tavernes Blanques</small></span></a>
+ <nav aria-label="Principal"><a href="#averia">¿Qué ha pasado?</a><a href="#reformas">Reformas</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a></nav>
+ <a class="btn b-ink" href="tel:+34961853757"><svg><use href="#tel"/></svg><span>961 85 37 57</span></a>
+</div></header>
+
+<main id="inicio">
+<section class="hero" aria-label="Portada">
+ <canvas id="gl" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <div class="chips"><span class="chip"><i></i>Fontanería</span><span class="chip"><i class="c"></i>Calefacción</span><span class="chip"><i></i>Reformas</span></div>
+  <h1><span class="ln"><span>Tu casa,</span></span><span class="ln"><span><em>arreglada.</em></span></span></h1>
+  <div class="hb">
+   <p>Reformas, fontanería, calefacción y reparaciones del hogar en Tavernes Blanques.</p>
+   <div class="cta"><a class="btn b-water" href="tel:+34961853757"><svg><use href="#tel"/></svg>Llamar ahora</a><a class="btn b-glass" href="#averia">¿Qué ha pasado?</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="pad" id="averia" style="padding-top:30px"><div class="wrap">
+ <div class="sh"><h2>¿Qué ha pasado en casa?</h2><p>Toca lo que te pasa y te decimos cómo lo resolvemos.</p></div>
+ <div class="pb" id="pb"></div>
+ <div class="pc rv"><div><span class="urg" id="pu" hidden><i></i>Llámanos cuanto antes</span><h3 id="pt"></h3><p id="pp"></p><ul id="pl"></ul></div><a class="btn b-water" href="tel:+34961853757"><svg><use href="#tel"/></svg>Llamar al 961 85 37 57</a></div>
+</div></section>
+
+<section class="pad" id="reformas" style="padding-top:20px"><div class="wrap ba-g">
+ <div class="ba rv" id="ba">
+  <svg viewBox="0 0 400 300" aria-hidden="true">
+   <rect width="400" height="300" fill="#e9e0cf"/><g fill="#d8cdb6"><rect x="0" y="0" width="400" height="40"/></g>
+   <g stroke="#cfc2a6" stroke-width="2"><path d="M0 80h400M0 120h400M0 160h400M0 200h400M50 40v200M100 40v200M150 40v200M200 40v200M250 40v200M300 40v200M350 40v200"/></g>
+   <rect x="0" y="240" width="400" height="60" fill="#b49a77"/><g stroke="#9c825f" stroke-width="2"><path d="M0 260h400M0 280h400M60 240v60M140 240v60M220 240v60M300 240v60"/></g>
+   <path d="M40 190h230a10 10 0 0 1 10 10v20q0 30-30 30H60q-30 0-30-30v-20a10 10 0 0 1 10-10z" fill="#f4efe6" stroke="#cbbfa9" stroke-width="3"/>
+   <path d="M60 150v40M60 150h24" stroke="#a7a093" stroke-width="6" stroke-linecap="round" fill="none"/>
+   <rect x="290" y="70" width="70" height="90" rx="6" fill="#cfd6d8" stroke="#a9a08f" stroke-width="4"/>
+   <path d="M310 175h30v40h-30z" fill="#f4efe6" stroke="#cbbfa9" stroke-width="3"/><circle cx="325" cy="160" r="6" fill="#a7a093"/>
+   <path d="M150 238c6 8 18 8 24 0" stroke="#7d6a52" stroke-width="2" fill="none" opacity=".4"/><circle cx="210" cy="250" r="9" fill="#8a7357" opacity=".25"/>
+  </svg>
+  <svg class="after" viewBox="0 0 400 300" aria-hidden="true">
+   <rect width="400" height="300" fill="#f3f4f2"/><rect x="0" y="0" width="230" height="300" fill="#e7e9e6"/>
+   <g stroke="#dadcd8" stroke-width="1.5"><path d="M0 100h230M0 200h230M115 0v300"/></g>
+   <rect x="0" y="252" width="400" height="48" fill="#8d8f8c"/>
+   <path d="M30 246h190v8H30z" fill="#fbfbfa" stroke="#d4d6d2"/>
+   <rect x="36" y="40" width="4" height="208" fill="#b8c7cf" opacity=".9"/><rect x="40" y="40" width="160" height="208" fill="#cfe3ec" opacity=".35"/>
+   <path d="M150 64h40M190 64v50" stroke="#3b4a55" stroke-width="5" stroke-linecap="round" fill="none"/><rect x="166" y="54" width="44" height="10" rx="5" fill="#3b4a55"/>
+   <g fill="#8fb9d6" opacity=".7"><circle cx="175" cy="90" r="2"/><circle cx="185" cy="110" r="2"/><circle cx="195" cy="95" r="2"/><circle cx="180" cy="130" r="2"/><circle cx="192" cy="150" r="2"/></g>
+   <rect x="280" y="62" width="76" height="96" rx="10" fill="#d9e6ec" stroke="#3b4a55" stroke-width="3"/>
+   <rect x="268" y="176" width="100" height="40" rx="6" fill="#3d4d58"/><path d="M290 176h56v14h-56z" fill="#fbfbfa"/><path d="M318 160v16" stroke="#3b4a55" stroke-width="4" stroke-linecap="round"/>
+   <path d="M286 216v34M350 216v34" stroke="#2f3c45" stroke-width="3"/>
+  </svg>
+  <div class="hand"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></div>
+  <span class="lbl l1">Antes</span><span class="lbl l2">Después</span>
+  <input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después de una reforma de baño">
+ </div>
+ <div class="rv"><span class="k">Reformas</span><h2>De bañera a ducha.</h2><p>Reformas generales y mantenimiento en viviendas y locales: baños, cocinas, instalaciones y lo que necesite tu casa. Arrastra la línea.</p><p class="note">Ilustración de ejemplo: aquí irán fotos de vuestros trabajos reales.</p></div>
+</div></section>
+
+<section class="pad" id="servicios" style="padding-top:10px"><div class="wrap">
+ <div class="sh"><h2>Servicios.</h2><span class="k">Toca uno para llamar</span></div>
+ <div class="list">
+  <a class="it" href="tel:+34961853757"><span><b>Fontanería</b><small>Fugas, atascos, grifos y tuberías</small></span><span class="go"><svg width="18" height="18"><use href="#arr"/></svg></span></a>
+  <a class="it" href="tel:+34961853757"><span><b>Calefacción</b><small>Instalaciones, radiadores y agua caliente</small></span><span class="go"><svg width="18" height="18"><use href="#arr"/></svg></span></a>
+  <a class="it" href="tel:+34961853757"><span><b>Sanitarios</b><small>Inodoros, lavabos, platos de ducha y mamparas</small></span><span class="go"><svg width="18" height="18"><use href="#arr"/></svg></span></a>
+  <a class="it" href="tel:+34961853757"><span><b>Reformas en general</b><small>Viviendas y locales, de principio a fin</small></span><span class="go"><svg width="18" height="18"><use href="#arr"/></svg></span></a>
+  <a class="it" href="tel:+34961853757"><span><b>Reparaciones del hogar</b><small>Mantenimiento y arreglos de casa</small></span><span class="go"><svg width="18" height="18"><use href="#arr"/></svg></span></a>
+ </div>
+</div></section>
+
+<div class="fuse" aria-hidden="true"></div>
+<section class="night" id="como"><div class="wrap">
+ <span class="k">Cómo trabajamos</span>
+ <h2>De tu llamada a tu casa arreglada.</h2>
+ <p class="lead">Somos de Tavernes Blanques: estamos cerca cuando algo falla en casa.</p>
+ <div class="how rv">
+  <div><span class="k">01</span><span><b>Nos llamas</b><p>Nos cuentas qué ha pasado.</p></span></div>
+  <div><span class="k">02</span><span><b>Lo vemos</b><p>Revisamos la avería o la obra.</p></span></div>
+  <div><span class="k">03</span><span><b>Presupuesto</b><p>Sabes el precio antes de empezar.</p></span></div>
+  <div><span class="k">04</span><span><b>Arreglado</b><p>Y tu casa, como nueva.</p></span></div>
+ </div>
+</div></section>
+
+<section class="pad" id="contacto"><div class="wrap">
+ <span class="k">Llámanos</span>
+ <a class="tel" href="tel:+34961853757">961 85 37 57</a>
+ <div class="cg">
+  <div class="cc"><span class="k">Dónde estamos</span><b>C/ Pintor Sorolla, 6, bajo, 46016 Tavernes Blanques (Valencia)</b><a class="btn b-glass" href="https://maps.google.com/?q=Calle+Pintor+Sorolla+6+Tavernes+Blanques" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Cómo llegar</a></div>
+  <div class="cc"><span class="k">Horario, WhatsApp y correo</span><b>Aquí irán los vuestros</b><span class="k">Con WhatsApp, os podrán mandar una foto de la avería</span></div>
+  <div class="cc"><span class="k">Pide presupuesto</span><form id="f" novalidate><input placeholder="Tu nombre" aria-label="Nombre" autocomplete="name"><input type="tel" inputmode="tel" placeholder="Tu teléfono" aria-label="Teléfono" autocomplete="tel"><select aria-label="Tipo"><option>Avería de fontanería</option><option>Calefacción</option><option>Reforma de baño</option><option>Reforma de cocina</option><option>Otra reparación</option></select><textarea placeholder="Cuéntanos qué pasa" aria-label="Mensaje"></textarea><button class="btn b-ink" type="submit">Enviar</button><p class="ok" id="ok" role="status">Mensaje enviado (demo)</p></form></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Interogar Reparaciones, S.L. · Tavernes Blanques</span><span>Reformas, fontanería y calefacción</span></div></footer>
+<nav class="dock" aria-label="Contacto rápido"><a href="https://maps.google.com/?q=Calle+Pintor+Sorolla+6+Tavernes+Blanques" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Cómo llegar</a><a href="tel:+34961853757"><svg><use href="#tel"/></svg>Llamar</a></nav>
+
+<script>
+document.documentElement.classList.add('js');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const I={drop:'<path d="M12 3c-3 4-5 7-5 10a5 5 0 0 0 10 0c0-3-2-6-5-10z"/>',hot:'<path d="M5 20h14M7 16V8M11 16V6M15 16V8M19 16V10"/><path d="M9 4c1 1 1 2 0 3M13 2c1 1 1 2 0 3"/>',rad:'<rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 6v12M11 6v12M15 6v12M19 6v12"/>',clog:'<path d="M4 4h16v6a8 8 0 0 1-16 0z"/><path d="M12 18v3"/>',bath:'<path d="M3 12h18v3a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5z"/><path d="M6 12V5a2 2 0 0 1 4 0"/>',kit:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M8 14h2"/>'};
+const P=[
+ {i:'drop',k:'Fuga de agua',t:'Hay una fuga',u:1,p:'Cierra la llave de paso y llámanos: localizamos la fuga y la reparamos.',l:['Tuberías','Llaves de paso','Grifos','Cisternas']},
+ {i:'hot',k:'Sin agua caliente',t:'No sale agua caliente',u:1,p:'Revisamos la instalación de agua caliente y te decimos qué falla.',l:['Agua caliente','Instalación','Reparación']},
+ {i:'rad',k:'Radiador frío',t:'La calefacción no calienta',u:0,p:'Radiadores fríos, ruidos o pérdidas: revisamos tu calefacción.',l:['Radiadores','Calefacción','Purgado','Mantenimiento']},
+ {i:'clog',k:'Atasco',t:'Algo se ha atascado',u:1,p:'Fregaderos, lavabos, duchas o inodoros que no tragan.',l:['Desatascos','Desagües','Sanitarios']},
+ {i:'bath',k:'Reformar el baño',t:'Quiero reformar el baño',u:0,p:'Cambio de bañera por plato de ducha, sanitarios nuevos o reforma completa.',l:['Plato de ducha','Sanitarios','Alicatado','Fontanería']},
+ {i:'kit',k:'Reformar la cocina',t:'Quiero reformar la cocina',u:0,p:'Reforma de cocina con su fontanería y sus instalaciones.',l:['Fontanería','Instalaciones','Reforma completa']}
+];
+const pb=document.getElementById('pb');
+pb.innerHTML=P.map((x,j)=>`<button type="button" aria-pressed="${j===0}" data-i="${j}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${I[x.i]}</svg>${x.k}</button>`).join('');
+function pick(j){const x=P[j];document.getElementById('pt').textContent=x.t;document.getElementById('pp').textContent=x.p;document.getElementById('pu').hidden=!x.u;
+ document.getElementById('pl').innerHTML=x.l.map((s,n)=>`<li style="animation-delay:${n*45}ms">${s}</li>`).join('');
+ pb.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==j))}
+pb.querySelectorAll('button').forEach(b=>b.onclick=()=>pick(+b.dataset.i));pick(0);
+const ba=document.getElementById('ba'),r=ba.querySelector('input');
+r.oninput=()=>ba.style.setProperty('--p',r.value+'%');
+if(!RM){let done=false;new IntersectionObserver(e=>{if(e[0].isIntersecting&&!done){done=true;const s=performance.now();const f=n=>{const k=Math.min(1,(n-s)/1700),p=50+Math.sin(k*Math.PI*2)*26*(1-k);ba.style.setProperty('--p',p+'%');r.value=p;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}},{threshold:.6}).observe(ba)}
+const hdr=document.getElementById('hdr'),dock=document.querySelector('.dock'),night=document.getElementById('como');
+function onS(){hdr.classList.toggle('up',scrollY>30);dock.classList.toggle('show',scrollY>innerHeight*.55);const b=night.getBoundingClientRect();hdr.classList.toggle('dark',b.top<60&&b.bottom>60)}
+addEventListener('scroll',onS,{passive:true});onS();
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.getElementById('f').onsubmit=e=>{e.preventDefault();document.getElementById('ok').style.display='block'};
+/* portada 3D: tuberías de cobre y cromo con una llave y una gota de agua de cristal, dibujadas en vivo con WebGL */
+(function(){const cv=document.getElementById('gl'),gl=cv.getContext('webgl',{antialias:false,alpha:true,premultipliedAlpha:false});
+ if(!gl){cv.remove();return}
+ const VS='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+ const FS=`precision highp float;uniform vec2 R;uniform float T;uniform vec2 M;uniform float W;
+ mat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
+ float seg(vec3 p,vec3 a,vec3 b,float r){vec3 pa=p-a,ba=b-a;float h=clamp(dot(pa,ba)/dot(ba,ba),0.,1.);return length(pa-ba*h)-r;}
+ float tor(vec3 p,vec2 t){return length(vec2(length(p.xz)-t.x,p.y))-t.y;}
+ vec3 pose(vec3 p){p.xz*=rot(.6+M.x*.6+sin(T*.25)*.25);p.yz*=rot(-.25+M.y*.3);return p;}
+ vec2 map(vec3 p){p=pose(p);
+  float pipe=seg(p,vec3(-1.8,-.6,0.),vec3(-.4,-.6,0.),.16);
+  vec3 q=p-vec3(-.4,-.6+.4,0.);float el=max(tor(q.yxz*vec3(1.,1.,1.),vec2(.4,.16)),max(-q.x,-q.y));
+  vec3 q2=p-vec3(-.4,-.2,0.);q2.xy*=rot(1.5708);float elb=length(vec2(length(q2.xy)-.4,q2.z))-.16;elb=max(elb,max(q2.x,-q2.y));
+  pipe=min(pipe,elb);
+  pipe=min(pipe,seg(p,vec3(0.,-.2,0.),vec3(0.,1.3,0.),.16));
+  pipe=min(pipe,seg(p,vec3(0.,1.3,0.),vec3(1.2,1.3,0.),.16));
+  pipe=min(pipe,length(p-vec3(0.,1.3,0.))-.2);
+  float nut=max(length(p.xz)-.27,abs(p.y-.6)-.14);
+  float valve=min(seg(p,vec3(0.,.6,0.),vec3(0.,.6,.55),.07),tor((p-vec3(0.,.6,.6)).xzy,vec2(.26,.05)));
+  float copper=min(pipe,nut);float chrome=valve;
+  float tap=seg(p,vec3(1.2,1.3,0.),vec3(1.2,.95,0.),.13);chrome=min(chrome,tap);
+  float fall=mod(T*.55,1.);vec3 dp=p-vec3(1.2,.75-fall*1.9,0.);float drop=length(dp*vec3(1.,.8,1.))-.13*(1.-fall*.3);
+  vec2 r=vec2(copper,0.);if(chrome<r.x)r=vec2(chrome,1.);if(drop<r.x)r=vec2(drop,2.);return r;}
+ vec3 nor(vec3 p){vec2 e=vec2(.0015,0.);return normalize(vec3(map(p+e.xyy).x-map(p-e.xyy).x,map(p+e.yxy).x-map(p-e.yxy).x,map(p+e.yyx).x-map(p-e.yyx).x));}
+ vec3 env(vec3 d){float y=d.y*.5+.5;vec3 c=mix(vec3(.88,.9,.93),vec3(.985,.99,1.),y);float a=atan(d.x,d.z);
+  c-=vec3(.45,.42,.38)*smoothstep(.9,.99,sin(a*3.+.6))*smoothstep(-.3,.4,d.y);
+  c=mix(c,vec3(.12,.36,.78),smoothstep(.86,1.,sin(a*2.-1.2)));c+=vec3(.15)*smoothstep(.98,1.,d.y);return c;}
+ void main(){vec2 uv=(gl_FragCoord.xy-.5*R)/min(R.x,R.y);uv.x-=W*.34+(1.-W)*.05;uv.y-=(1.-W)*.5+W*.1;
+  vec3 ro=vec3(0.,.25,6.+(1.-W)*1.2+W*2.2),rd=normalize(vec3(uv,-1.75));float t=0.;vec2 h;bool hit=false;
+  for(int i=0;i<100;i++){h=map(ro+rd*t);if(h.x<.001){hit=true;break;}t+=h.x*.85;if(t>12.)break;}
+  if(!hit){gl_FragColor=vec4(0.);return;}
+  vec3 p=ro+rd*t,n=nor(p);float fr=pow(1.-max(dot(n,-rd),0.),3.);vec3 rf=env(reflect(rd,n));vec3 col;
+  if(h.y<.5){col=rf*vec3(1.,.62,.4)*(.75+.35*fr)+vec3(.08,.03,.0);}
+  else if(h.y<1.5){col=rf*vec3(.92,.94,.97)*(.75+.3*fr);}
+  else{vec3 rr=vec3(env(refract(rd,n,.74)).r,env(refract(rd,n,.75)).g,env(refract(rd,n,.76)).b);col=mix(rr*vec3(.85,.95,1.08),rf,.2+.8*fr);col=mix(col,vec3(.1,.3,.75),pow(fr,1.2)*.6);}
+  gl_FragColor=vec4(col,1.);}`;
+ function mk(t,s){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o}
+ const pr=gl.createProgram();gl.attachShader(pr,mk(gl.VERTEX_SHADER,VS));gl.attachShader(pr,mk(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);
+ if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){cv.remove();return}
+ gl.useProgram(pr);const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+ const lp=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);
+ const uR=gl.getUniformLocation(pr,'R'),uT=gl.getUniformLocation(pr,'T'),uM=gl.getUniformLocation(pr,'M'),uW=gl.getUniformLocation(pr,'W');
+ let mx=0,my=0,tx=0,ty=0,vis=true,run=false;const t0=performance.now();
+ function size(){const dpr=Math.min(devicePixelRatio||1,innerWidth<700?1.5:1.25);cv.width=cv.clientWidth*dpr;cv.height=cv.clientHeight*dpr;gl.viewport(0,0,cv.width,cv.height)}
+ size();addEventListener('resize',()=>{size();if(RM)draw(2)});
+ addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5},{passive:true});
+ function draw(t){mx+=(tx-mx)*.05;my+=(ty-my)*.05;gl.uniform2f(uR,cv.width,cv.height);gl.uniform1f(uT,t);gl.uniform2f(uM,mx,my);gl.uniform1f(uW,innerWidth>=980?1:0);gl.drawArrays(gl.TRIANGLES,0,3)}
+ function f(n){if(!vis){run=false;return}draw((n-t0)/1000);requestAnimationFrame(f)}
+ new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis&&!RM&&!run){run=true;requestAnimationFrame(f)}}).observe(cv);
+ if(RM)draw(2)})();
+</script>
+</body>
+</html>
