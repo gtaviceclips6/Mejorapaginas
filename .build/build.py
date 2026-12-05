@@ -1,0 +1,63 @@
+# Genera las páginas de mejorapaginas.com a partir de las plantillas de esta carpeta.
+# Uso: python3 .build/build.py   (desde la raíz del repositorio)
+import json, os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+from partials import head, header, footer, WA_SVG
+
+def rd(n): return open(os.path.join(HERE, n), encoding='utf-8').read()
+def wr(path, s):
+    p = os.path.join(ROOT, path); os.makedirs(os.path.dirname(p), exist_ok=True)
+    open(p, 'w', encoding='utf-8').write(s); print('escrito', path)
+
+BOTS = json.load(open(os.path.join(HERE, 'bots.json'), encoding='utf-8'))
+BOT_DESC = {
+    'Robot Abierto': 'Dice arriba de la web si estáis abiertos y a qué hora cerráis, con festivos y vacaciones.',
+    'Robot Citas': 'Vuestros clientes reservan día y hora. A ellos les llega la confirmación y un recordatorio.',
+    'Robot Reseñas': 'Al día siguiente de cada cita, pide una reseña en Google con el enlace directo.',
+    'Robot Asistente': 'Responde al momento, a cualquier hora, lo que más os preguntan.',
+    'Robot Vuelve': 'Avisa a vuestro cliente cuando toca volver, con un enlace para pedir cita.',
+    'Robot Vigilante': 'Revisa vuestra web cada hora y os avisa si deja de funcionar.',
+}
+def bot_cards(names=None):
+    out = []
+    for n, d in BOT_DESC.items():
+        svg = BOTS[n].replace('<svg class="bot"', '<svg class="bot" focusable="false"', 1)
+        out.append(f'<article class="bot-card">{svg}<h3>{n.replace("Robot ", "")}</h3><p>{d}</p><p class="price">5 € al mes</p></article>')
+    return '\n      '.join(out)
+
+EXAMPLES = [
+    ('taller-mecanico', 'Taller mecánico', 'Talleres Ribera Motor', 'Cita, pre-ITV y WhatsApp', 5080),
+    ('clinica-dental', 'Clínica dental', 'Clínica Dental Sonrisa Clara', 'Tratamientos claros y cita', 4605),
+    ('peluqueria', 'Peluquería', 'Estudio Malva Peluqueros', 'Servicios y reserva por WhatsApp', 4639),
+    ('panaderia', 'Panadería', 'Forn de la Plaça', 'Encargos y horario siempre al día', 4639),
+]
+def example_cards():
+    out = []
+    for slug, sector, name, line, h in EXAMPLES:
+        out.append(f'''<article class="ex-card">
+        <div class="ph"><div class="ph-scr"><img src="/img/shots/{slug}-m.webp" alt="Web de ejemplo de {name}, {sector.lower()}" width="585" height="{h}" loading="lazy" decoding="async"></div></div>
+        <div><h3>{sector}</h3><p>{name}: {line.lower()}.</p></div>
+        <a class="btn-link" href="/ejemplos/{slug}/">Abrir el ejemplo</a>
+      </article>''')
+    return '\n      '.join(out)
+
+def build_home():
+    t = rd('home.html')
+    h = head('Diseño de páginas web para negocios: 360 € · MejoraPaginas',
+             'Diseño de páginas web para negocios en Valencia y toda España: web nueva o renovada por 360 € + IVA, publicada al día siguiente del pago. Demo gratis antes de pagar.',
+             'https://mejorapaginas.com/',
+             extra='<link rel="stylesheet" href="/assets/home.css">\n<link rel="preload" as="image" href="/img/film/d/1.webp" media="(min-aspect-ratio: 1/1)">\n' + rd('jsonld.html') + '\n',
+             engine=True, gancho=True)
+    t = (t.replace('{{HEAD}}', h).replace('{{HEADER}}', header()).replace('{{FOOTER}}', footer())
+          .replace('{{BOTS}}', bot_cards()).replace('{{EXAMPLES}}', example_cards())
+          .replace('{{SVC}}', rd('svc.js')).replace('{{WA}}', WA_SVG))
+    wr('index.html', t)
+
+if __name__ == '__main__':
+    which = sys.argv[1:] or ['home']
+    if 'home' in which: build_home()
+    for w in which:
+        if w != 'home':
+            mod = __import__('page_' + w); mod.build(wr, head, header, footer, WA_SVG, bot_cards)

@@ -1,0 +1,403 @@
+{{HEAD}}<body class="home">
+{{HEADER}}
+<main>
+
+<!-- 1 · HERO: el titular, la prueba con vuestro nombre y cinco webs reales que suben con el scroll -->
+<section id="inicio" class="hero" data-sc-act="pin" data-sc-span="1.9" aria-labelledby="h1">
+  <div class="hero-stage" data-sc-stage>
+    <div class="hero-copy" data-sc-cue="0 0.72 0">
+      <h1 id="h1">Vuestra web.<br>Rehecha.</h1>
+      <p class="lead hero-lead">Vuestra web nueva por 360 € + IVA. Demo gratis antes de pagar.</p>
+      <form class="try" onsubmit="return false" aria-label="Probad con vuestro negocio">
+        <label class="visually-hidden" for="try-name">Nombre de vuestro negocio</label>
+        <input class="input" id="try-name" data-name-input placeholder="Nombre de vuestro negocio" autocomplete="organization" maxlength="34">
+        <a class="btn btn-p" data-wa href="https://wa.me/34634045679?text=Hola%2C%20quiero%20mi%20demo%20gratis%20en%2024%20h" target="_blank" rel="noopener">{{WA}}Pedir mi demo gratis</a>
+      </form>
+      <p class="try-note">Escribid el nombre y miradlo en el móvil de abajo. <a class="btn-link" href="#ejemplos">Ver ejemplos</a></p>
+    </div>
+    <div class="fan" aria-hidden="true">
+      <div class="ph ph-1"><div class="ph-scr"><img src="/img/shots/clinica-dental-m.webp" alt="" width="585" height="4605" loading="eager"></div></div>
+      <div class="ph ph-2"><div class="ph-scr"><img src="/img/shots/taller-mecanico-m.webp" alt="" width="585" height="5080" loading="eager"></div></div>
+      <div class="ph ph-c" id="live">
+        <div class="ph-scr live">
+          <span class="island"></span>
+          <div class="lv-open" id="lv-open">Abierto ahora, cierra a las 20:00</div>
+          <div class="lv-head"><span class="lv-name" data-name>Taller López</span><span class="lv-menu"></span></div>
+          <p class="lv-tag" id="lv-tag">Mecánica, chapa y pintura con cita el mismo día.</p>
+          <div class="lv-actions"><span class="lv-call">Llamar</span><span class="lv-cta" id="lv-cta">Pedir cita</span></div>
+          <ul class="lv-list" id="lv-list"></ul>
+          <div class="lv-hours"><b>Horario</b><span id="lv-hours">Lunes a sábado, de 9:00 a 20:00</span></div>
+          <span class="lv-wa">{{WA}}</span>
+        </div>
+      </div>
+      <div class="ph ph-3"><div class="ph-scr"><img src="/img/shots/peluqueria-m.webp" alt="" width="585" height="4639" loading="eager"></div></div>
+      <div class="ph ph-4"><div class="ph-scr"><img src="/img/shots/panaderia-m.webp" alt="" width="585" height="4639" loading="eager"></div></div>
+      <div class="kind-pick">
+        <label class="visually-hidden" for="try-kind">Tipo de negocio</label>
+        <select class="input" id="try-kind" data-kind-input aria-label="Tipo de negocio"></select>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · NOCHE: la web vieja se desmonta y se monta para el móvil, fotograma a fotograma -->
+<section class="film night" id="film" data-sc-act="pin" data-sc-span="3.4" aria-label="Así rehacemos una web">
+  <div data-sc-stage>
+    <canvas data-sc-sequence="/img/film/d/{i}.webp:96:1" id="seq" aria-hidden="true"></canvas>
+    <div class="sc-scrim sc-scrim--lead" aria-hidden="true"></div>
+    <div class="sc-scrim sc-scrim--trail" aria-hidden="true"></div>
+    <div class="cap cap-l" data-sc-cue="0 0.2 0"><h2>Vuestra web de siempre.</h2><p>La de hace años, la que nadie toca.</p></div>
+    <div class="cap cap-r" data-sc-cue="0.2 0.47"><h2>La desmontamos.</h2><p>Pieza a pieza. Lo que sirve se queda.</p></div>
+    <div class="cap cap-l" data-sc-cue="0.45 0.73"><h2>Y la montamos para el móvil.</h2><p>Llamar, WhatsApp, horario y citas, a mano del pulgar.</p></div>
+    <div class="cap cap-l" data-sc-cue="0.71 1"><h2>Con robots que trabajan solos.</h2><p>Como el que dice si estáis abiertos ahora mismo.</p></div>
+    <p class="film-note" aria-hidden="true">Ejemplo con datos de muestra.</p>
+  </div>
+</section>
+
+<!-- 3 · EJEMPLOS: cuatro webs reales; cada una se recorre por dentro mientras el carril avanza -->
+<section id="ejemplos" class="ex" data-sc-act="pan" data-sc-span="4.4" aria-labelledby="h-ej">
+  <div class="ex-stage" data-sc-stage>
+    <div class="ex-rail" data-sc-pan="0.04">
+      <div class="ex-head">
+        <h2 id="h-ej">Así quedan nuestras webs.</h2>
+        <p class="lead">Cuatro ejemplos con negocios inventados. La demo de vuestro negocio la preparamos con vuestros datos reales.</p>
+      </div>
+      {{EXAMPLES}}
+      <div class="ex-end">
+        <p class="lead">Abridlos en el móvil: así los verán vuestros clientes.</p>
+        <a class="btn btn-p" href="#presupuesto">Quiero la mía</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · ANTES Y DESPUÉS: se compara arrastrando -->
+<section class="sec ba-sec" aria-labelledby="h-ba">
+  <div class="wrap ba-grid">
+    <div class="ba-copy rv">
+      <h2 id="h-ba">De esto, a esto.</h2>
+      <p class="lead">Arrastrad la barra. Es un ejemplo ilustrativo: así cambia una web antigua cuando la rehacemos.</p>
+      <div class="x3"><b>×3</b><p>Una web bien hecha puede llegar a triplicar los clientes nuevos que os llegan en un año. <span class="muted">Depende de cada negocio y de cómo esté ahora su web: es una posibilidad, no una garantía.</span></p></div>
+    </div>
+    <div class="ba rv" id="ba" style="--cut:50%">
+      <div class="ba-old" aria-hidden="true">
+        <div class="bo-title">Bienvenidos a nuestra pagina web</div>
+        <div class="bo-strip">*** OFERTAS *** Llamenos para mas informacion *** Pagina en construccion ***</div>
+        <div class="bo-body"><div class="bo-menu"><span>Inicio</span><span>Quienes somos</span><span>Servicios</span><span>Galeria</span><span>Contacto</span></div><div><div class="bo-img"></div><p>Somos una empresa con años de experiencia. Para cualquier consulta no dude en contactar con nosotros en horario de oficina.</p><p class="bo-foot">Copyright 2011. Mejor visto con Internet Explorer.</p></div></div>
+      </div>
+      <div class="ba-new" aria-hidden="true">
+        <div class="bn-open">Abierto ahora, cierra a las 20:00</div>
+        <div class="bn-top"><b>Vuestro negocio</b><span>Llamar</span></div>
+        <p class="bn-h">Lo que hacéis, explicado en una frase clara.</p>
+        <p class="bn-p">Horario, dirección y servicios a la vista. Se lee bien en el móvil.</p>
+        <div class="bn-btns"><span class="b1">Pedir cita</span><span class="b2">WhatsApp</span><span class="b2">Cómo llegar</span></div>
+        <div class="bn-rate"><b>4,8</b><span>en Google: opiniones de vuestros clientes</span></div>
+      </div>
+      <div class="ba-line" aria-hidden="true"><span></span></div>
+      <label class="visually-hidden" for="ba-range">Comparar antes y después</label>
+      <input id="ba-range" class="ba-range" type="range" min="0" max="100" value="50">
+      <span class="ba-tag ba-tag-l" aria-hidden="true">Antes</span><span class="ba-tag ba-tag-r" aria-hidden="true">Después</span>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · QUÉ INCLUYE: buscador por necesidad y por tipo de negocio -->
+<section id="servicios" class="sec svc-sec" aria-labelledby="h-svc">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2 id="h-svc">Todo lo que lleva vuestra web.</h2>
+      <p class="lead">Buscad lo que necesitáis o elegid vuestro tipo de negocio. Lo marcado como incluido va dentro de los 360 €.</p>
+    </div>
+    <div class="finder rv">
+      <div class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><input class="input" id="svc-q" type="search" placeholder="Buscar: carta, WhatsApp, Google, móvil…" aria-label="Buscar servicios"></div>
+      <div class="chips" id="svc-chips" role="group" aria-label="Tipo de negocio"></div>
+    </div>
+    <div class="svc-grid" id="svc-grid" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- 6 · CÓMO FUNCIONA: cinco pasos que se encienden con el scroll -->
+<section id="como" class="steps night" data-sc-act="pin" data-sc-span="2.6" aria-labelledby="h-como">
+  <div class="steps-stage" data-sc-stage>
+    <div class="steps-head">
+      <h2 id="h-como">De la web vieja a la nueva, en cinco pasos.</h2>
+      <p class="lead">Sin reuniones ni papeleo. Todo por email o WhatsApp.</p>
+      <div class="steps-bar" aria-hidden="true"><i></i></div>
+    </div>
+    <ol class="steps-list">
+      <li data-step="0"><span class="n">1</span><div><h3>Pedís presupuesto</h3><p>El formulario de abajo o un WhatsApp, con vuestro negocio y vuestra web actual si la tenéis.</p></div></li>
+      <li data-step="1"><span class="n">2</span><div><h3>Os mandamos una demo</h3><p>En 24 horas, un boceto de vuestra web nueva. Gratis y sin compromiso.</p></div></li>
+      <li data-step="2"><span class="n">3</span><div><h3>Si os gusta, pagáis</h3><p>360 € + IVA con tarjeta, Bizum o Apple Pay, y nos pasáis los accesos de vuestro dominio.</p></div></li>
+      <li data-step="3"><span class="n">4</span><div><h3>Publicada al día siguiente</h3><p>Con vuestras fotos reales. Después, 7 días para pedir una ronda de cambios.</p></div></li>
+      <li data-step="4"><span class="n">5</span><div><h3>Nos dejáis una opinión</h3><p>Si estáis contentos, una reseña en esta página nos ayuda muchísimo.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 7 · PRECIO -->
+<section id="precio" class="price" data-sc-act="pin" data-sc-span="1.7" aria-labelledby="h-precio">
+  <div class="price-stage" data-sc-stage>
+    <div class="price-main" data-sc-cue="0 1 0 0">
+      <h2 id="h-precio">Un precio cerrado.</h2>
+      <p class="price-big"><span data-sc-count="0 360">360</span><span class="eur"> €</span><small>+ IVA, la web entera</small></p>
+      <p class="promo-chip" data-promo-block hidden>En diciembre, <b>288 € + IVA</b>. <a data-promo="precio" href="https://wa.me/34634045679?text=Hola%2C%20quiero%20la%20oferta%20de%20diciembre%3A%20mi%20web%20con%20un%2020%20%25%20de%20descuento%20%28288%20%E2%82%AC%20%2B%20IVA%20en%20vez%20de%20360%20%E2%82%AC%29." target="_blank" rel="noopener">Pedirla por WhatsApp</a></p>
+      <a class="btn btn-p" href="#presupuesto">Pedir mi demo gratis</a>
+    </div>
+    <ul class="incl">
+      <li data-sc-cue="0.05 1 0.3 0"><b>Pensada primero para el móvil</b><span>Se lee y se usa bien en cualquier pantalla.</span></li>
+      <li data-sc-cue="0.12 1 0.3 0"><b>Llamar, WhatsApp y mapa</b><span>Siempre a mano, con un toque.</span></li>
+      <li data-sc-cue="0.19 1 0.3 0"><b>Formulario a vuestro email</b><span>Las consultas os llegan directamente.</span></li>
+      <li data-sc-cue="0.26 1 0.3 0"><b>SEO básico y ficha de Google</b><span>Para que os encuentren en vuestro pueblo.</span></li>
+      <li data-sc-cue="0.33 1 0.3 0"><b>En vuestro dominio, al día siguiente</b><span>Y 7 días para una ronda de cambios.</span></li>
+      <li data-sc-cue="0.40 1 0.3 0"><b>2 Pequerobots gratis para siempre</b><span>El que contesta solo a cada contacto y el que os manda el informe del mes.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec promises" aria-label="Garantías">
+  <div class="wrap prom-grid">
+    <div class="card prom rv"><h3>Primero veis la demo</h3><p>No pagáis nada hasta ver cómo quedaría vuestra web.</p></div>
+    <div class="card prom rv"><h3>O queda a vuestro gusto o os devolvemos el dinero</h3><p>Tenéis 7 días desde que la publicamos para pedir cambios. Si aun así no os convence, os devolvemos los 360 € + IVA.</p></div>
+    <div class="card prom rv"><h3>El dominio y el correo son vuestros</h3><p>Siempre a vuestro nombre. No tocamos vuestro correo y, si queréis, os damos el control total de la web.</p></div>
+    <div class="card prom rv"><h3>Mantenimiento opcional: 15 €/mes</h3><p>Cambiamos horarios, textos, fotos o precios cuando nos lo pidáis. Sin permanencia: si lo dejáis, os pasamos la web sin coste.</p></div>
+  </div>
+</section>
+
+<!-- 8 · PEQUEROBOTS -->
+<section id="robots" class="bots night" data-sc-act="pan" data-sc-span="4.6" aria-labelledby="h-robots">
+  <div class="bots-stage" data-sc-stage>
+    <div class="rail" data-sc-pan="0.04">
+      <div class="rail-head"><h2 id="h-robots">Robots que trabajan solos.</h2><p class="lead">Pequerobots MejoraTrabajos: pequeñas tareas que vuestra web hace cada día sin que toquéis nada.</p></div>
+      {{BOTS}}
+      <div class="rail-end"><p class="lead">Dos van gratis con vuestra web: Respuesta e Informe. Los demás, 5 € al mes cada uno; 3 por 12 € y 5 por 15 €. El primer mes, gratis.</p><a class="btn btn-p" href="/planes/">Ver los 12 Pequerobots</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 · LA RED -->
+<section class="sec net" aria-labelledby="h-red">
+  <div class="wrap net-grid">
+    <div class="rv">
+      <h2 id="h-red">Y una red de negocios a precio coste.</h2>
+      <p class="lead">Ofrecéis vuestro producto estrella a precio coste a otros socios y compráis así lo de todos los demás.</p>
+      <div class="plans"><div class="plan"><b>0 €</b><span>Socio gratis: 2 compras a precio coste al mes</span></div><div class="plan"><b>29 €</b><span>al mes + IVA: sin límite, con mantenimiento y 3 Pequerobots</span></div></div>
+      <a class="btn btn-s" href="/red/">Conocer la Red</a>
+    </div>
+    <svg class="net-map rv" viewBox="0 0 520 420" role="img" aria-label="Negocios conectados entre sí">
+      <path class="ln" pathLength="1" d="M260 210 L90 80 M260 210 L430 80 M260 210 L70 300 M260 210 L450 300 M260 210 L260 380 M90 80 L430 80 M70 300 L260 380 L450 300 M90 80 L70 300 M430 80 L450 300"/>
+      <g><circle class="nd" cx="90" cy="80" r="30"/><text x="90" y="130" text-anchor="middle">Imprenta</text></g>
+      <g><circle class="nd" cx="430" cy="80" r="30"/><text x="430" y="130" text-anchor="middle">Reformas</text></g>
+      <g><circle class="nd" cx="70" cy="300" r="30"/><text x="70" y="350" text-anchor="middle">Gestoría</text></g>
+      <g><circle class="nd" cx="450" cy="300" r="30"/><text x="450" y="350" text-anchor="middle">Taller</text></g>
+      <g><circle class="nd" cx="260" cy="380" r="30"/><text x="306" y="386" text-anchor="start">Hostelería</text></g>
+      <circle class="hub" cx="260" cy="210" r="56"/><text class="hub-t" x="260" y="216" text-anchor="middle">La Red</text>
+    </svg>
+  </div>
+</section>
+
+<!-- 10 · OPINIONES -->
+<section id="opiniones" class="sec op-sec" aria-labelledby="h-op">
+  <div class="wrap op-grid">
+    <div class="rv">
+      <h2 id="h-op">Lo que dicen los negocios con su web nueva.</h2>
+      <p class="lead">Todavía no hay opiniones publicadas. Si ya os hemos hecho la web, sed los primeros en dejar la vuestra.</p>
+    </div>
+    <form id="rev-form" class="card op-form rv" name="opinion" method="POST" action="https://mejorapaginas.netlify.app/gracias.html?o=1">
+      <input type="hidden" name="form-name" value="opinion">
+      <p class="hp"><label>No rellenar: <input name="empresa-web" tabindex="-1" autocomplete="off"></label></p>
+      <input type="hidden" name="valoracion" id="r-val" value="5">
+      <fieldset class="stars"><legend>Valoración</legend>
+        <span class="star-row">
+          <input type="radio" name="estrellas" id="st5" value="5" checked><label for="st5" aria-label="5 estrellas">★</label>
+          <input type="radio" name="estrellas" id="st4" value="4"><label for="st4" aria-label="4 estrellas">★</label>
+          <input type="radio" name="estrellas" id="st3" value="3"><label for="st3" aria-label="3 estrellas">★</label>
+          <input type="radio" name="estrellas" id="st2" value="2"><label for="st2" aria-label="2 estrellas">★</label>
+          <input type="radio" name="estrellas" id="st1" value="1"><label for="st1" aria-label="1 estrella">★</label>
+        </span>
+      </fieldset>
+      <div class="g2">
+        <div class="field"><label for="r-name">Vuestro nombre</label><input id="r-name" name="nombre" type="text" maxlength="60" autocomplete="name" required></div>
+        <div class="field"><label for="r-biz">Negocio y pueblo</label><input id="r-biz" name="negocio_y_pueblo" type="text" maxlength="90" placeholder="Taller López, Moncada" required></div>
+      </div>
+      <div class="field"><label for="r-text">Vuestra opinión</label><textarea id="r-text" name="opinion" maxlength="600" minlength="10" required></textarea></div>
+      <div class="form-foot"><button class="btn btn-p" type="submit">Enviar opinión</button><span class="status" id="r-status" role="status"></span></div>
+    </form>
+  </div>
+</section>
+
+<!-- 11 · PREGUNTAS -->
+<section id="preguntas" class="sec faq-sec" aria-labelledby="h-faq">
+  <div class="wrap faq-grid">
+    <h2 id="h-faq" class="rv">Lo que nos suelen preguntar.</h2>
+    <div class="faq rv">
+      <details><summary>¿Cuánto cuesta y qué incluye?</summary><p>360 € + IVA (435,60 € en total), precio cerrado. Incluye el diseño pensado para el móvil, botones de llamar, WhatsApp y mapa, formulario que llega a vuestro email, SEO básico y la publicación en vuestro dominio.</p></details>
+      <details><summary>¿Puedo ver cómo quedaría antes de pagar?</summary><p>Sí. Os preparamos gratis una demo con vuestro negocio. Solo pagáis si os gusta.</p></details>
+      <details><summary>¿Cuánto tardáis?</summary><p>La web queda publicada al día siguiente del pago, en cuanto tenemos vuestro logo, fotos y el acceso al dominio.</p></details>
+      <details><summary>Ya tengo web. ¿Pierdo el dominio o el correo?</summary><p>No. El dominio y el correo siguen siendo vuestros y no los tocamos: solo cambiamos la web que se ve en vuestra dirección.</p></details>
+      <details><summary>¿Y si todavía no tengo web ni dominio?</summary><p>Os la hacemos desde cero y os ayudamos a registrar el dominio a vuestro nombre.</p></details>
+      <details><summary>¿Tengo que saber de informática?</summary><p>No. Nos mandáis fotos y lo que queréis contar, y del resto nos encargamos nosotros. Podéis hablar con nosotros por email o WhatsApp.</p></details>
+      <details><summary>¿Y si después quiero cambiar algo?</summary><p>Tenéis 7 días para pedir cambios. Después, el mantenimiento opcional de 15 €/mes cubre horarios, textos, fotos o precios, sin permanencia.</p></details>
+      <details><summary>¿Qué son los Pequerobots?</summary><p>Pequeños robots que montamos dentro de vuestra web y hacen una tarea solos: contestar a cada contacto, dar citas, pedir reseñas, preparar presupuestos… Con la web os regalamos 2. Los demás cuestan 5 €/mes cada uno (3 por 12 € o 5 por 15 €) y el primer mes es gratis. No tenéis que instalar nada ni darnos contraseñas.</p></details>
+      <details><summary>¿Cómo se paga?</summary><p>Con un enlace de pago seguro: tarjeta, Bizum o Apple Pay. Os mandamos la factura.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 12 · PRESUPUESTO -->
+<section id="presupuesto" class="sec quote night" aria-labelledby="h-q">
+  <div class="wrap q-grid">
+    <div class="q-copy rv">
+      <h2 id="h-q">Mañana tenéis vuestra demo.</h2>
+      <p class="lead">Contadnos un poco de vuestro negocio y os respondemos por email con un boceto de vuestra web nueva y el presupuesto.</p>
+      <div class="d24"><p class="d24-t">¿Con prisa? Pedidla por WhatsApp</p><div data-demo24="portada"></div></div>
+    </div>
+    <form id="q-form" class="card q-form rv" name="presupuesto" method="POST" action="https://mejorapaginas.netlify.app/gracias.html">
+      <input type="hidden" name="form-name" value="presupuesto">
+      <p class="hp"><label>No rellenar: <input name="empresa-web" tabindex="-1" autocomplete="off"></label></p>
+      <div class="g2">
+        <div class="field"><label for="q-name">Nombre</label><input id="q-name" name="nombre" type="text" maxlength="80" autocomplete="name" required></div>
+        <div class="field"><label for="q-biz">Nombre del negocio</label><input id="q-biz" name="negocio" type="text" maxlength="100" autocomplete="organization" required></div>
+        <div class="field"><label for="q-town">Pueblo o ciudad</label><input id="q-town" name="pueblo" type="text" maxlength="60" autocomplete="address-level2" required></div>
+        <div class="field"><label for="q-sector">Tipo de negocio</label>
+          <select id="q-sector" name="sector">
+            <option>Restaurante o bar</option><option>Clínica dental, fisio o veterinaria</option><option>Taller mecánico</option><option>Reformas, carpintería u oficios</option><option>Tienda o comercio</option><option>Peluquería o estética</option><option>Gestoría o asesoría</option><option>Inmobiliaria</option><option>Academia o autoescuela</option><option>Otro</option>
+          </select></div>
+        <div class="field"><label for="q-email">Email</label><input id="q-email" name="email" type="email" maxlength="120" autocomplete="email" required></div>
+        <div class="field"><label for="q-phone">Teléfono <span class="opt">(opcional)</span></label><input id="q-phone" name="telefono" type="tel" inputmode="tel" maxlength="30" autocomplete="tel"></div>
+      </div>
+      <div class="field"><label for="q-web">Vuestra web actual <span class="opt">(si tenéis)</span></label><input id="q-web" name="web_actual" type="text" inputmode="url" maxlength="160" placeholder="www.vuestronegocio.es"></div>
+      <fieldset class="need"><legend>¿Qué necesitáis?</legend>
+        <label><input type="radio" name="necesita" value="Rehacer mi web" checked> Rehacer mi web</label>
+        <label><input type="radio" name="necesita" value="Web nueva (no tengo)"> Web nueva, no tengo</label>
+        <label><input type="radio" name="necesita" value="No lo sé"> No lo sé todavía</label>
+      </fieldset>
+      <div class="field"><label for="q-msg">Algo más que queráis contarnos <span class="opt">(opcional)</span></label><textarea id="q-msg" name="mensaje" maxlength="1500" placeholder="Qué no os gusta de vuestra web, qué servicios queréis destacar…"></textarea></div>
+      <div class="form-foot"><button class="btn btn-p" type="submit">Pedir presupuesto</button><span class="status" id="q-status" role="status"></span></div>
+    </form>
+  </div>
+</section>
+
+</main>
+{{FOOTER}}
+<script>
+(function () { var s = document.getElementById('seq'); if (s && matchMedia('(max-aspect-ratio: 1/1)').matches) s.setAttribute('data-sc-sequence', '/img/film/m/{i}.webp:72:1'); })();
+</script>
+<script src="/assets/scrollcraft.js"></script>
+<script>
+{{SVC}}
+(function () {
+  var $ = function (s) { return document.querySelector(s); };
+  var $$ = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+  /* ---------- el móvil en vivo con vuestro nombre ---------- */
+  var WA = '34634045679';
+  var KINDS = {
+    taller: { label: 'Taller mecánico', tag: 'Mecánica, chapa y pintura con cita el mismo día.', cta: 'Pedir cita', list: [['Revisión y mantenimiento', 'Cita online'], ['Chapa y pintura', 'Presupuesto'], ['Diagnosis', 'En el día']], h: [9, 20] },
+    dental: { label: 'Clínica dental', tag: 'Revisiones, limpiezas y ortodoncia cerca de casa.', cta: 'Pedir cita', list: [['Primera visita', 'Cita online'], ['Limpieza dental', '45 minutos'], ['Ortodoncia', 'Estudio previo']], h: [9, 20] },
+    pelu: { label: 'Peluquería', tag: 'Corte, color y peinado, con cita sin llamar.', cta: 'Reservar', list: [['Corte', 'Cita online'], ['Color', 'Con prueba'], ['Peinado', 'Para eventos']], h: [10, 20] },
+    restaurante: { label: 'Restaurante', tag: 'Cocina de mercado, menú del día y reservas.', cta: 'Reservar', list: [['Menú del día', 'Lunes a viernes'], ['Carta', 'Actualizada'], ['Grupos', 'Con reserva']], h: [13, 23] },
+    fisio: { label: 'Fisioterapia', tag: 'Tratamiento de lesiones y dolor, con cita online.', cta: 'Pedir cita', list: [['Valoración', 'Cita online'], ['Deportiva', 'Sesiones'], ['Suelo pélvico', 'Con cita']], h: [9, 21] },
+    reformas: { label: 'Reformas', tag: 'Cocinas, baños y reformas con presupuesto claro.', cta: 'Presupuesto', list: [['Baños', 'Presupuesto'], ['Cocinas', 'Visita'], ['Reforma integral', 'Por fases']], h: [8, 18] },
+    tienda: { label: 'Tienda', tag: 'Lo de siempre, ahora también para encargar online.', cta: 'Encargar', list: [['Novedades', 'Cada semana'], ['Encargos', 'Por WhatsApp'], ['Recogida', 'En tienda']], h: [10, 20] },
+    gestoria: { label: 'Gestoría', tag: 'Fiscal, laboral y contable para autónomos y pymes.', cta: 'Pedir cita', list: [['Autónomos', 'Cuota mensual'], ['Sociedades', 'Contabilidad'], ['Laboral', 'Nóminas']], h: [9, 18] }
+  };
+  var st = { name: '', kind: 'taller' };
+  var nameIn = $$('[data-name-input]'), kindIn = $$('[data-kind-input]');
+  kindIn.forEach(function (s) { Object.keys(KINDS).forEach(function (k) { var o = document.createElement('option'); o.value = k; o.textContent = KINDS[k].label; s.appendChild(o); }); });
+  function openLine(h) { var n = new Date(), d = n.getDay(), t = n.getHours() + n.getMinutes() / 60; return (d !== 0 && t >= h[0] && t < h[1]) ? 'Abierto ahora, cierra a las ' + h[1] + ':00' : 'Cerrado ahora, abre a las ' + h[0] + ':00'; }
+  function render() {
+    var k = KINDS[st.kind], n = st.name;
+    $$('[data-name]').forEach(function (el) { el.textContent = n || 'Taller López'; });
+    $('#lv-tag').textContent = k.tag; $('#lv-cta').textContent = k.cta; $('#lv-open').textContent = openLine(k.h);
+    $('#lv-hours').textContent = 'Lunes a sábado, de ' + k.h[0] + ':00 a ' + k.h[1] + ':00';
+    $('#lv-list').innerHTML = k.list.map(function (r) { return '<li><span>' + esc(r[0]) + '</span><span>' + esc(r[1]) + '</span></li>'; }).join('');
+    var msg = 'Hola, quiero mi demo gratis en 24 h' + (n ? ' para ' + n : '') + ' (' + k.label.toLowerCase() + ').';
+    $$('[data-wa]').forEach(function (a) { a.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg); });
+  }
+  nameIn.forEach(function (i) { i.addEventListener('input', function () { st.name = i.value.trim(); render(); }); });
+  kindIn.forEach(function (s) { s.addEventListener('change', function () { st.kind = s.value; render(); }); });
+  render();
+  function ads() { try { return /[?&](gclid|gad_source|gbraid|wbraid)=/.test(location.search) || !!sessionStorage.getItem('mp_ads'); } catch (x) { return false; } }
+  $$('[data-wa]').forEach(function (a) { a.addEventListener('click', function () {
+    try { if (window.posthog) posthog.capture('demo_gratis', { negocio: st.name ? st.name + ' (' + KINDS[st.kind].label.toLowerCase() + ')' : '', donde: 'portada', pagina: location.pathname, anuncio: ads() }); } catch (x) {}
+  }); });
+
+  /* el móvil central gira unos grados hacia el ratón */
+  var live = $('#live');
+  if (live && matchMedia('(hover: hover) and (pointer: fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var tx = 0, ty = 0, cx = 0, cy = 0;
+    addEventListener('pointermove', function (e) { tx = (e.clientX / innerWidth - 0.5) * 12; ty = -(e.clientY / innerHeight - 0.5) * 8; }, { passive: true });
+    (function loop() { cx += (tx - cx) * 0.08; cy += (ty - cy) * 0.08; live.style.setProperty('--ry', cx.toFixed(2)); live.style.setProperty('--rx', cy.toFixed(2)); requestAnimationFrame(loop); })();
+  }
+
+  /* ---------- antes / después ---------- */
+  var ba = $('#ba'), rng = $('#ba-range');
+  if (ba && rng) rng.addEventListener('input', function () { ba.style.setProperty('--cut', rng.value + '%'); });
+
+  /* ---------- pasos: se encienden con el scroll ---------- */
+  var steps = $('#como'), items = $$('.steps-list li');
+  function stepLoop() {
+    if (steps) {
+      var p = parseFloat(getComputedStyle(steps).getPropertyValue('--sc-p')) || 0;
+      var r = steps.getBoundingClientRect(); if (r.bottom < innerHeight * 0.4) p = 1;
+      var on = Math.min(items.length - 1, Math.floor(p * items.length * 0.999));
+      items.forEach(function (li, i) { li.classList.toggle('on', i <= on); li.classList.toggle('now', i === on); });
+    }
+    requestAnimationFrame(stepLoop);
+  }
+  requestAnimationFrame(stepLoop);
+
+  /* ---------- buscador de servicios ---------- */
+  var SECTORS = [['todos', 'Todos'], ['rest', 'Restaurantes y bares'], ['clin', 'Clínicas'], ['taller', 'Talleres'], ['oficio', 'Reformas y oficios'], ['tienda', 'Comercios'], ['pelu', 'Peluquería y estética'], ['gest', 'Gestorías'], ['inmo', 'Inmobiliarias'], ['acad', 'Academias']];
+  var sel = 'todos', q = '';
+  var chips = $('#svc-chips'), grid = $('#svc-grid'), qi = $('#svc-q');
+  function norm(s) { return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
+  function drawChips() { chips.innerHTML = SECTORS.map(function (s) { return '<button type="button" class="chip' + (s[0] === sel ? ' on' : '') + '" aria-pressed="' + (s[0] === sel) + '" data-s="' + s[0] + '">' + s[1] + '</button>'; }).join(''); }
+  function drawGrid() {
+    var nq = norm(q.trim());
+    var list = SVC.filter(function (v) { return (sel === 'todos' || v.s.indexOf(sel) >= 0) && (!nq || norm(v.t + ' ' + v.d + ' ' + (v.kw || '')).indexOf(nq) >= 0); });
+    grid.innerHTML = list.length ? list.map(function (v) { return '<article class="svc' + (v.k === 'main' ? ' main' : '') + '"><h3>' + esc(v.t) + '</h3><p>' + esc(v.d) + '</p><span class="tag' + (v.tag === 'Incluido' ? ' inc' : '') + '">' + esc(v.tag) + '</span></article>'; }).join('')
+      : '<p class="svc-empty">No hay nada con «' + esc(q) + '». Contadnos qué necesitáis en el formulario y os decimos si lo hacemos.</p>';
+  }
+  if (chips && grid) {
+    chips.addEventListener('click', function (e) { var b = e.target.closest('[data-s]'); if (!b) return; sel = b.getAttribute('data-s'); drawChips(); drawGrid(); });
+    qi.addEventListener('input', function () { q = qi.value; drawGrid(); });
+    drawChips(); drawGrid();
+  }
+
+  /* ---------- estrellas de la opinión ---------- */
+  $$('input[name=estrellas]').forEach(function (r) { r.addEventListener('change', function () { $('#r-val').value = r.value; }); });
+
+  /* ---------- formularios a Netlify (igual que antes) ---------- */
+  var NET = 'https://mejorapaginas.netlify.app/';
+  function hook(id, okMsg) {
+    var f = document.getElementById(id); if (!f) return;
+    f.addEventListener('submit', function (e) {
+      if (!window.fetch || !window.URLSearchParams) return;
+      e.preventDefault();
+      if (f.checkValidity && !f.checkValidity()) { f.reportValidity && f.reportValidity(); return; }
+      var stt = f.querySelector('.status'), btn = f.querySelector('button[type=submit]');
+      if (btn) btn.disabled = true; if (stt) { stt.className = 'status'; stt.textContent = 'Enviando…'; }
+      var fd = new FormData(f); fd.delete('estrellas');
+      var body = new URLSearchParams(fd).toString();
+      var lead = null; if (id === 'q-form') { lead = {}; fd.forEach(function (v, k) { if (k !== 'empresa-web' && k !== 'form-name') lead[k] = String(v).slice(0, 500); }); }
+      fetch(NET, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: body })
+        .then(function () { if (lead && window.posthog && !(f.querySelector('[name=empresa-web]') || {}).value) posthog.capture('presupuesto_pedido', lead); if (window.gtag) gtag('event', id === 'q-form' ? 'generate_lead' : 'opinion_enviada', { form_name: id === 'q-form' ? 'presupuesto' : 'opinion' }); if (stt) { stt.className = 'status ok'; stt.textContent = okMsg; } f.reset(); var v = document.getElementById('r-val'); if (v) v.value = '5'; })
+        .catch(function () { if (stt) { stt.className = 'status err'; stt.textContent = 'No se ha podido enviar. Revisad la conexión e intentadlo otra vez.'; } })
+        .then(function () { if (btn) btn.disabled = false; });
+    });
+  }
+  hook('q-form', 'Recibido. Os escribiremos por email con vuestra demo y el presupuesto.');
+  hook('rev-form', 'Gracias. Publicaremos vuestra opinión cuando la revisemos.');
+  /* el motor de scroll arranca cuando la página ya tiene su altura, y vuelve a medir si cambia */
+  var SC = ScrollCraft.mount(document.body), lastH = 0, tm = 0;
+  if ('ResizeObserver' in window) new ResizeObserver(function () {
+    var h = document.documentElement.scrollHeight;
+    if (Math.abs(h - lastH) > 2) { lastH = h; clearTimeout(tm); tm = setTimeout(function () { SC.layout(); SC.read && SC.read(); }, 150); }
+  }).observe(document.body);
+  addEventListener('load', function () { SC.layout(); });
+})();
+</script>
+</body>
+</html>
