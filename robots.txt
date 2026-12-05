@@ -3,3 +3,4 @@ Allow: /
 Disallow: /demo/
 Disallow: /d/
 Sitemap: https://mejorapaginas.com/sitemap.xml
+Disallow: /social/
