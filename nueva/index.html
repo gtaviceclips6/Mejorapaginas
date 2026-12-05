@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>MejoraPaginas: vuestra demo gratis en 24 horas</title>
+<meta name="description" content="Webs para negocios de toda España por 360 € + IVA, con Pequerobots que trabajan solos y una red de negocios a precio coste. Veis vuestra demo antes de pagar.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="container">
+    <a class="wordmark" href="/" aria-label="MejoraPaginas, inicio">MejoraPaginas</a>
+    <ul>
+      <li><a href="#precio">Precio</a></li>
+      <li><a href="#robots">Pequerobots</a></li>
+      <li><a href="#red">La Red</a></li>
+    </ul>
+    <a class="btn btn--secondary btn--small" href="#demo">Pedir demo</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="demo" aria-labelledby="h-hero">
+    <div class="container">
+      <div>
+        <h1 id="h-hero">Vuestra demo gratis en 24 horas</h1>
+        <p class="lead">Escribid vuestro negocio y mirad cómo empezaría vuestra web.</p>
+        <form class="ask" id="ask" onsubmit="return false">
+          <label class="field">Nombre del negocio
+            <input id="f-name" name="negocio" autocomplete="organization" placeholder="Taller López" maxlength="40">
+          </label>
+          <label class="field">Tipo de negocio
+            <select id="f-kind" name="tipo">
+              <option value="taller">Taller mecánico</option>
+              <option value="dental">Clínica dental</option>
+              <option value="pelu">Peluquería</option>
+              <option value="restaurante">Restaurante</option>
+              <option value="fisio">Fisioterapia</option>
+              <option value="reformas">Reformas</option>
+              <option value="tienda">Tienda</option>
+              <option value="gestoria">Gestoría</option>
+            </select>
+          </label>
+          <a class="btn btn--primary" id="wa" href="https://wa.me/34634045679?text=Hola%2C%20quiero%20mi%20demo%20gratis%20en%2024%20h" target="_blank" rel="noopener">Pedir mi demo por WhatsApp</a>
+          <p class="ask-note">Os contestamos en vuestro WhatsApp. Sin compromiso.</p>
+        </form>
+      </div>
+
+      <figure class="preview" aria-live="polite">
+        <div class="site">
+          <p class="site-bar"><b id="p-open">Abierto ahora, cierra a las 20:00</b><span>Robot Abierto</span></p>
+          <div class="site-main">
+            <p class="site-name" id="p-name">Taller López</p>
+            <p class="site-tag" id="p-tag">Mecánica, chapa y pintura con cita el mismo día.</p>
+            <div class="site-actions">
+              <span class="btn btn--primary btn--small" id="p-cta">Pedir cita</span>
+              <span class="btn btn--secondary btn--small">Llamar</span>
+            </div>
+          </div>
+          <ul class="site-list" id="p-list">
+            <li><span>Revisión y mantenimiento</span><span>Cita online</span></li>
+            <li><span>Chapa y pintura</span><span>Presupuesto</span></li>
+            <li><span>Diagnosis</span><span>En el día</span></li>
+          </ul>
+        </div>
+        <figcaption>Ejemplo con datos de muestra. La demo de verdad lleva los vuestros.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="precio" aria-labelledby="h-precio">
+    <div class="container">
+      <div class="head">
+        <h2 id="h-precio">Precio cerrado, plazos cortos</h2>
+        <p>Rehacemos vuestra web o la hacemos desde cero. El dominio sigue siendo vuestro.</p>
+      </div>
+      <dl class="board">
+        <div><dt>360 €</dt><dd>+ IVA, la web entera. Sin cuotas obligatorias.</dd></div>
+        <div><dt>1 día</dt><dd>Publicada al día siguiente del pago.</dd></div>
+        <div><dt>7 días</dt><dd>Para pedir una ronda de cambios.</dd></div>
+        <div><dt>2</dt><dd>Pequerobots incluidos con cada web.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="field-band" aria-labelledby="h-garantia">
+    <div class="container">
+      <h2 id="h-garantia">Si no os convence, os devolvemos el dinero</h2>
+      <p>Primero veis la demo. Si después la web no os convence, os devolvemos los 360 € + IVA.</p>
+    </div>
+  </section>
+
+  <section id="robots" aria-labelledby="h-robots">
+    <div class="container">
+      <div class="head">
+        <h2 id="h-robots">Robots que trabajan en vuestra web</h2>
+        <p>Tareas que se hacen solas, cada día.</p>
+      </div>
+      <ul class="rows">
+        <li><h3>Robot Abierto</h3><p>Dice arriba de la web si estáis abiertos y a qué hora cerráis, con festivos y vacaciones.</p><span class="price">5 €/mes</span></li>
+        <li><h3>Robot Huecos</h3><p>Si mañana os quedan huecos libres, la web los anuncia para que se llenen.</p><span class="price">5 €/mes</span></li>
+        <li><h3>Robot Vuelve</h3><p>Avisa a vuestros clientes cuando toca volver: la revisión, la limpieza, el siguiente corte.</p><span class="price">5 €/mes</span></li>
+        <li><h3>Robot Vigilante</h3><p>Revisa vuestra web cada hora y os avisa si deja de funcionar.</p><span class="price">5 €/mes</span></li>
+      </ul>
+      <div class="after">
+        <p>3 robots por 12 €/mes, 5 por 15 €/mes, y el primer mes gratis. El Robot Respuesta y el Robot Informe van gratis con vuestra web.</p>
+        <a class="btn btn--secondary" href="/planes/">Ver todos los robots</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="net-band" id="red" aria-labelledby="h-red">
+    <div class="container">
+      <div class="head">
+        <h2 id="h-red">Una red de negocios a precio coste</h2>
+        <p>Ofrecéis vuestro producto estrella a precio coste y compráis así lo de todos los demás.</p>
+      </div>
+      <div class="plans">
+        <div class="plan">
+          <h3>Socio gratis</h3>
+          <p class="fig">0 €</p>
+          <ul><li>Aparecéis en la red con vuestro producto</li><li>2 compras a precio coste al mes</li></ul>
+        </div>
+        <div class="plan">
+          <h3>Socio Potencia</h3>
+          <p class="fig">29 € <small>/mes + IVA</small></p>
+          <ul><li>Compras a precio coste sin límite</li><li>Mantenimiento de la web y 3 Pequerobots</li></ul>
+        </div>
+      </div>
+      <div class="after">
+        <p>Para entrar, basta con ofrecer algo a precio coste.</p>
+        <a class="btn btn--secondary" href="/red/">Conocer la Red</a>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-qs">
+    <div class="container">
+      <div class="head"><h2 id="h-qs">Lo que nos suelen preguntar</h2></div>
+      <div class="qs">
+        <details><summary>¿Y si todavía no tenemos web?</summary><p>La hacemos desde cero, con los datos de vuestro negocio.</p></details>
+        <details><summary>¿Trabajáis fuera de Valencia?</summary><p>Sí, con negocios de toda España, por WhatsApp y correo.</p></details>
+        <details><summary>¿Hay que pagar algo cada mes?</summary><p>No. El mantenimiento (15 €/mes), los robots y la Red son opcionales.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="close" aria-labelledby="h-close">
+    <div class="container">
+      <h2 id="h-close">Mañana tenéis vuestra demo</h2>
+      <div class="side">
+        <p>Escribidnos el nombre del negocio y os la mandamos en 24 horas.</p>
+        <a class="btn btn--primary" id="wa2" href="https://wa.me/34634045679?text=Hola%2C%20quiero%20mi%20demo%20gratis%20en%2024%20h" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="mast">
+  <div class="container">
+    <p class="big">MejoraPaginas</p>
+    <nav aria-label="Pie de página"><ul>
+      <li><a href="/">Portada actual</a></li>
+      <li><a href="/planes/">Pequerobots</a></li>
+      <li><a href="/red/">La Red</a></li>
+      <li><a href="https://wa.me/34634045679" target="_blank" rel="noopener">WhatsApp 634 045 679</a></li>
+    </ul></nav>
+    <p>Webs para negocios de toda España, desde Valencia.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var WA = '34634045679';
+  var KINDS = {
+    taller:      { label: 'Taller mecánico', tag: 'Mecánica, chapa y pintura con cita el mismo día.', cta: 'Pedir cita', list: [['Revisión y mantenimiento', 'Cita online'], ['Chapa y pintura', 'Presupuesto'], ['Diagnosis', 'En el día']], h: [9, 20] },
+    dental:      { label: 'Clínica dental', tag: 'Revisiones, limpiezas y ortodoncia cerca de casa.', cta: 'Pedir cita', list: [['Primera visita', 'Cita online'], ['Limpieza dental', '45 minutos'], ['Ortodoncia', 'Estudio previo']], h: [9, 20] },
+    pelu:        { label: 'Peluquería', tag: 'Corte, color y peinado, con cita sin llamar.', cta: 'Reservar hora', list: [['Corte', 'Cita online'], ['Color', 'Con prueba'], ['Peinado', 'Para eventos']], h: [10, 20] },
+    restaurante: { label: 'Restaurante', tag: 'Cocina de mercado, menú del día y reservas.', cta: 'Reservar mesa', list: [['Menú del día', 'De lunes a viernes'], ['Carta', 'Actualizada'], ['Grupos', 'Con reserva']], h: [13, 23] },
+    fisio:       { label: 'Fisioterapia', tag: 'Tratamiento de lesiones y dolor, con cita online.', cta: 'Pedir cita', list: [['Primera valoración', 'Cita online'], ['Fisioterapia deportiva', 'Sesiones'], ['Suelo pélvico', 'Con cita']], h: [9, 21] },
+    reformas:    { label: 'Reformas', tag: 'Cocinas, baños y reformas integrales con presupuesto claro.', cta: 'Pedir presupuesto', list: [['Baños', 'Presupuesto'], ['Cocinas', 'Visita'], ['Reforma integral', 'Por fases']], h: [8, 18] },
+    tienda:      { label: 'Tienda', tag: 'Lo de siempre, ahora también para encargar online.', cta: 'Ver productos', list: [['Novedades', 'Cada semana'], ['Encargos', 'Por WhatsApp'], ['Recogida', 'En tienda']], h: [10, 20] },
+    gestoria:    { label: 'Gestoría', tag: 'Fiscal, laboral y contable para autónomos y pymes.', cta: 'Pedir cita', list: [['Autónomos', 'Cuota mensual'], ['Sociedades', 'Contabilidad'], ['Laboral', 'Nóminas']], h: [9, 18] }
+  };
+  var $ = function (id) { return document.getElementById(id); };
+  var name = $('f-name'), kind = $('f-kind');
+
+  function openLine(h) {
+    var now = new Date(), d = now.getDay(), t = now.getHours() + now.getMinutes() / 60;
+    var open = d !== 0 && t >= h[0] && t < h[1];
+    return open ? 'Abierto ahora, cierra a las ' + h[1] + ':00' : 'Cerrado ahora, abre a las ' + h[0] + ':00';
+  }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function msg() {
+    var n = name.value.trim(), k = KINDS[kind.value];
+    return 'Hola, quiero mi demo gratis en 24 h' + (n ? ' para ' + n : '') + ' (' + k.label.toLowerCase() + ').';
+  }
+  function render() {
+    var k = KINDS[kind.value], n = name.value.trim();
+    $('p-name').textContent = n || 'Taller López';
+    $('p-tag').textContent = k.tag;
+    $('p-cta').textContent = k.cta;
+    $('p-open').textContent = openLine(k.h);
+    $('p-list').innerHTML = k.list.map(function (r) { return '<li><span>' + esc(r[0]) + '</span><span>' + esc(r[1]) + '</span></li>'; }).join('');
+    var href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg());
+    $('wa').href = href; $('wa2').href = href;
+  }
+  name.addEventListener('input', render);
+  kind.addEventListener('change', function () { if (!name.value.trim()) name.placeholder = 'Vuestro negocio'; render(); });
+  render();
+
+  function ads() { try { return /[?&](gclid|gad_source|gbraid|wbraid)=/.test(location.search) || !!sessionStorage.getItem('mp_ads'); } catch (x) { return false; } }
+  function sent() {
+    var n = name.value.trim();
+    try { if (window.posthog) posthog.capture('demo_gratis', { negocio: n ? n + ' (' + KINDS[kind.value].label.toLowerCase() + ')' : '', donde: 'nueva', pagina: location.pathname, anuncio: ads() }); } catch (x) {}
+  }
+  $('wa').addEventListener('click', sent);
+  $('wa2').addEventListener('click', sent);
+})();
+</script>
+<script src="/ph.js" defer></script>
+</body>
+</html>

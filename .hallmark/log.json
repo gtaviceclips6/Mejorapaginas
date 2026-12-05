@@ -1,0 +1,26 @@
+[
+ {
+  "shape": "Stat-Led",
+  "theme": "piste",
+  "hero": "Counter",
+  "nav": "edge-aligned",
+  "footer": "mast",
+  "imagery": "product",
+  "photos": [],
+  "entry": "nueva/index.html",
+  "sections": [
+   "hero",
+   "board",
+   "field",
+   "rows",
+   "plans",
+   "questions",
+   "close"
+  ],
+  "signature": "live preview of the visitor web",
+  "waived": [],
+  "prompt": "Portada nueva MejoraPaginas",
+  "date": "2026-12-05",
+  "mode": "build"
+ }
+]
