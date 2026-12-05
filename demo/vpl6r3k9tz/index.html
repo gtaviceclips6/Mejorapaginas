@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Vaperlaire · Tienda de vapeo en el CC Arena de Valencia</title>
+<meta name="description" content="Vaperlaire, tienda de vapeo en el CC Arena Multiespacio (Valencia): pods desechables y rellenables, líquidos y resistencias. Pedidos por WhatsApp.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f5f0e6">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:oklch(96% .015 85);--paper:oklch(99% .006 85);--line:oklch(88% .02 80);
+  --ink:oklch(24% .03 150);--ink-2:oklch(42% .025 140);--ink-3:oklch(56% .02 120);
+  --green:oklch(34% .07 152);--green-2:oklch(27% .06 152);--leaf:oklch(82% .17 128);--wood:oklch(66% .1 62);
+  --wa:oklch(62% .16 150);--age:oklch(55% .19 28);
+  --font-display:'Bricolage Grotesque',system-ui,sans-serif;--font-body:'Inter',system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);--max:1160px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:80px}
+body{font:17px/1.55 var(--font-body);color:var(--ink);background:var(--cream);-webkit-tap-highlight-color:transparent}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+img,svg{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:10px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.demo-bar{background:var(--ink);color:var(--cream);font-size:13px;text-align:center;padding:7px 14px}
+.age{background:var(--age);color:#fff;font-size:13px;font-weight:600;text-align:center;padding:6px 14px}
+h1,h2,h3{font-family:var(--font-display);font-weight:800;letter-spacing:-.035em;line-height:1;overflow-wrap:break-word;min-width:0}
+h2{font-size:clamp(34px,5.4vw,60px)}
+.lead{font-size:19px;color:var(--ink-2);max-width:40ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:999px;font-weight:600;font-size:16px;transition:transform .12s var(--ease),background-color .2s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:19px;height:19px}
+.b-wa{background:var(--wa);color:#fff}
+.b-dark{background:var(--ink);color:var(--cream)}
+.b-line{box-shadow:inset 0 0 0 1.5px var(--ink)}
+@media (hover:hover){.b-wa:hover{background:oklch(56% .16 150)}.b-line:hover{background:oklch(24% .03 150/.06)}}
+header{position:sticky;top:0;z-index:40;background:oklch(96% .015 85/.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px;max-width:var(--max);margin:0 auto;padding:0 20px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--font-display);font-weight:800;font-size:23px;letter-spacing:-.04em}
+.brand em{font-style:normal;color:var(--wood)}
+.brand svg{width:30px;height:30px}
+.hd nav{display:none;gap:24px;font-size:15px;color:var(--ink-2)}
+@media (hover:hover){.hd nav a:hover{color:var(--ink)}}
+.hd .btn{min-height:42px;padding:0 16px;font-size:15px}
+@media (min-width:900px){.hd nav{display:flex}}
+/* portada */
+.hero{padding:34px 0 60px}
+.hg{display:grid;gap:22px}
+@media (min-width:920px){.hg{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:44px;align-items:center}.hero{padding:56px 0 80px}}
+.hero h1{font-size:clamp(50px,8.4vw,98px)}
+.hero h1 span{color:var(--green)}
+.hero .lead{margin-top:18px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.where{display:flex;align-items:center;gap:10px;margin-top:22px;font-size:15px;color:var(--ink-2)}
+.where svg{width:20px;height:20px;color:var(--green);flex:none}
+.stage{position:relative;border-radius:34px;overflow:hidden;background:radial-gradient(90% 70% at 50% 30%,oklch(42% .08 150),var(--green-2) 70%);aspect-ratio:1/1;max-height:640px;width:100%}
+@media (max-width:919px){.stage{aspect-ratio:4/4.3}}
+#gl{position:absolute;inset:0;width:100%;height:100%}
+.stage .tag{position:absolute;left:18px;top:18px;background:oklch(100% 0 0/.12);color:#fff;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.flv{position:absolute;left:14px;right:14px;bottom:14px;display:flex;gap:6px;padding:6px;border-radius:999px;background:oklch(0% 0 0/.28);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.flv button{flex:1;min-height:42px;border-radius:999px;color:#fff;font-size:14px;font-weight:600;transition:background-color .2s var(--ease),color .2s var(--ease)}
+.flv button.on{background:var(--cream);color:var(--ink)}
+/* secciones */
+.sec{padding:84px 0}
+.sh{margin-bottom:30px;display:grid;gap:12px}
+.cats{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:640px){.cats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1000px){.cats{grid-template-columns:1.3fr 1fr 1fr}.cats .c1{grid-row:span 2}}
+.cat{border-radius:26px;background:var(--paper);border:1px solid var(--line);padding:24px;display:flex;flex-direction:column;gap:10px;min-height:190px;transition:transform .3s var(--ease)}
+.cat svg{width:46px;height:46px;color:var(--green)}
+.cat h3{font-size:26px;margin-top:auto}
+.cat p{color:var(--ink-2);font-size:15px}
+.cat.c1{background:var(--green);color:var(--cream);border:0}
+.cat.c1 svg{color:var(--leaf);width:64px;height:64px}
+.cat.c1 h3{font-size:clamp(30px,3.6vw,42px)}
+.cat.c1 p{color:oklch(88% .03 140)}
+@media (hover:hover){.cat:hover{transform:translateY(-3px)}}
+/* pedido */
+.order{border-radius:32px;background:var(--paper);border:1px solid var(--line);padding:26px 20px;display:grid;gap:26px}
+@media (min-width:920px){.order{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);padding:44px;gap:40px}}
+.step{display:grid;gap:10px;margin-bottom:22px}
+.step>b{font-size:15px;color:var(--ink-2);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;background:var(--cream);box-shadow:inset 0 0 0 1px var(--line);font-size:15px;font-weight:600;transition:background-color .2s var(--ease),color .2s var(--ease)}
+.chip.on{background:var(--ink);color:var(--cream);box-shadow:none}
+.step input{width:100%;font-size:16px;padding:14px 16px;border-radius:16px;border:1px solid var(--line);background:var(--cream)}
+.chat{border-radius:26px;background:oklch(92% .03 140);padding:22px;display:flex;flex-direction:column;gap:12px;justify-content:space-between}
+.bub{align-self:flex-end;max-width:92%;background:oklch(88% .09 140);border-radius:18px 18px 4px 18px;padding:14px 16px;font-size:16px;white-space:pre-line;box-shadow:0 1px 0 oklch(0% 0 0/.06)}
+.chat small{color:var(--ink-2);font-size:13px}
+/* instagram */
+.ig{border-radius:32px;background:var(--ink);color:var(--cream);padding:34px 24px;display:grid;gap:18px;position:relative;overflow:hidden}
+@media (min-width:920px){.ig{grid-template-columns:1fr auto;align-items:end;padding:52px}}
+.ig p{color:oklch(84% .02 120);max-width:44ch;font-size:18px}
+.ig .btn{background:var(--cream);color:var(--ink)}
+.pov{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.pov span{font-size:14px;padding:6px 12px;border-radius:999px;background:oklch(100% 0 0/.08)}
+/* dónde */
+.dg{display:grid;gap:12px}
+@media (min-width:920px){.dg{grid-template-columns:1.2fr 1fr}}
+.box{border-radius:26px;background:var(--paper);border:1px solid var(--line);padding:26px;display:flex;flex-direction:column;gap:10px}
+.box .k{font-size:14px;color:var(--ink-3)}
+.box b{font-family:var(--font-display);font-size:26px;letter-spacing:-.03em;line-height:1.1}
+.box .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.gap{border:1.5px dashed var(--wood);border-radius:14px;padding:12px 14px;color:var(--ink-2);font-size:15px}
+footer{padding:30px 0 110px;font-size:13px;color:var(--ink-3);border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+.dock{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:6px;padding:6px;border-radius:999px;background:oklch(24% .03 150/.92);box-shadow:0 18px 36px -16px oklch(0% 0 0/.5);transition:transform .4s var(--ease),opacity .3s var(--ease);opacity:0;transform:translate(-50%,140%)}
+.dock.show{opacity:1;transform:translateX(-50%)}
+.dock a{display:flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border-radius:999px;color:#fff;font-weight:600;font-size:15px;white-space:nowrap}
+.dock a:first-child{background:oklch(100% 0 0/.12)}.dock a:last-child{background:var(--wa)}
+.dock svg{width:18px;height:18px}
+@media (min-width:900px){.dock{display:none}footer{padding-bottom:30px}}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}.js .rv{opacity:1;transform:none}.dock{opacity:1;transform:translateX(-50%)}}
+</style>
+<script src="/ph.js" defer></script>
+</head>
+<body>
+<div class="demo-bar">Propuesta de rediseño preparada por MejoraPaginas · Demo no oficial</div>
+<div class="age">Venta exclusiva a mayores de 18 años</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></symbol>
+ <symbol id="tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+ <symbol id="ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor"/></symbol>
+ <symbol id="i-pod" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="15" y="12" width="18" height="32" rx="6"/><path d="M19 12V6h10v6"/><rect x="19" y="18" width="10" height="11" rx="2"/><circle cx="24" cy="36" r="2"/></symbol>
+ <symbol id="i-ref" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="13" y="14" width="16" height="30" rx="5"/><path d="M17 14V8h8v6"/><path d="M33 6v10l4 4v4h-8v-4l4-4"/><path d="M33 26v6"/></symbol>
+ <symbol id="i-liq" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M18 4h12v6l4 4v28a3 3 0 0 1-3 3H17a3 3 0 0 1-3-3V14l4-4V4z"/><path d="M14 26h20"/><path d="M20 33c2-3 6-3 8 0"/></symbol>
+ <symbol id="i-coil" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M10 24h4"/><path d="M34 24h4"/><path d="M14 24c0-6 3-6 3 0s3 6 3 0 3-6 3 0 3 6 3 0 3-6 3 0 2 6 4 0"/><rect x="8" y="14" width="32" height="20" rx="6"/></symbol>
+ <symbol id="i-leaf" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M10 38C10 20 22 10 40 8c-1 18-11 30-28 30z"/><path d="M10 38 28 20"/></symbol>
+ <symbol id="logo" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="10" fill="oklch(34% .07 152)"/><path d="M9 21c3 0 3-4 6-4s3 4 6 4" stroke="oklch(82% .17 128)" stroke-width="2.4" stroke-linecap="round"/><path d="M11 14c2 0 2-3 4-3s2 3 4 3" stroke="oklch(96% .015 85)" stroke-width="2.2" stroke-linecap="round"/></symbol>
+</svg>
+
+<header><div class="hd">
+ <a class="brand" href="#inicio"><svg><use href="#logo"/></svg><span>Vaper<em>laire</em></span></a>
+ <nav aria-label="Principal"><a href="#tienda">Lo que tenemos</a><a href="#pedido">Pedir por WhatsApp</a><a href="#instagram">Instagram</a><a href="#donde">Dónde estamos</a></nav>
+ <a class="btn b-wa" href="https://wa.me/34605243148?text=Hola%20Vaperlaire%2C%20quer%C3%ADa%20hacer%20un%20pedido" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Pedir</a>
+</div></header>
+
+<main id="inicio">
+<section class="hero"><div class="wrap hg">
+ <div>
+  <h1>Tu vapeo, <span>a tu aire.</span></h1>
+  <p class="lead">Pods, líquidos y resistencias en el CC Arena de Valencia. Pregúntanos y te ayudamos a elegir.</p>
+  <div class="cta"><a class="btn b-wa" href="#pedido"><svg><use href="#wa"/></svg>Hacer un pedido</a><a class="btn b-line" href="#donde">Cómo llegar</a></div>
+  <p class="where"><svg><use href="#pin"/></svg>CC Arena Multiespacio · 1.ª planta · Valencia</p>
+ </div>
+ <div class="stage" id="stage">
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <span class="tag" id="ftag">Sabor: frutal</span>
+  <div class="flv" role="group" aria-label="Elige un sabor"><button type="button" class="on" data-f="0">Frutal</button><button type="button" data-f="1">Mentolado</button><button type="button" data-f="2">Dulce</button><button type="button" data-f="3">Tabaco</button></div>
+ </div>
+</div></section>
+
+<section class="sec" id="tienda" style="padding-top:20px"><div class="wrap">
+ <div class="sh"><h2>Lo que tenemos.</h2><p class="lead">Desechables y rellenables, y todo lo que necesitan.</p></div>
+ <div class="cats">
+  <a class="cat c1 rv" href="#pedido" data-q="Pod desechable"><svg><use href="#i-pod"/></svg><h3>Pods desechables</h3><p>Listos para usar, en muchos sabores. Pregúntanos cuáles tenemos hoy.</p></a>
+  <a class="cat rv" href="#pedido" data-q="Pod rellenable"><svg><use href="#i-ref"/></svg><h3>Rellenables</h3><p>Pods y equipos que recargas con tu líquido.</p></a>
+  <a class="cat rv" href="#pedido" data-q="Líquido"><svg><use href="#i-liq"/></svg><h3>Líquidos</h3><p>Premium y en promoción: frutales, mentolados y dulces.</p></a>
+  <a class="cat rv" href="#pedido" data-q="Resistencias"><svg><use href="#i-coil"/></svg><h3>Resistencias</h3><p>Y cartuchos de recambio para tu equipo.</p></a>
+  <a class="cat rv" href="#pedido" data-q="CBD"><svg><use href="#i-leaf"/></svg><h3>CBD</h3><p>Desechables y líquidos. Pregúntanos.</p></a>
+ </div>
+</div></section>
+
+<section class="sec" id="pedido" style="padding-top:0"><div class="wrap">
+ <div class="sh"><h2>Pídelo por WhatsApp.</h2><p class="lead">Elige qué buscas y te dejamos el mensaje escrito. Nosotros te contestamos.</p></div>
+ <div class="order rv">
+  <div>
+   <div class="step"><b>1. ¿Qué buscas?</b><div class="chips" id="q1"><button class="chip on" type="button">Pod desechable</button><button class="chip" type="button">Pod rellenable</button><button class="chip" type="button">Líquido</button><button class="chip" type="button">Resistencias</button><button class="chip" type="button">CBD</button><button class="chip" type="button">No lo sé, asesoradme</button></div></div>
+   <div class="step"><b>2. ¿Qué sabores te gustan?</b><div class="chips" id="q2"><button class="chip on" type="button">Frutal</button><button class="chip" type="button">Mentolado</button><button class="chip" type="button">Dulce</button><button class="chip" type="button">Tabaco</button><button class="chip" type="button">Me da igual</button></div></div>
+   <div class="step" style="margin:0"><b>3. ¿Algo más? (marca, modelo, cuántos…)</b><input id="q3" type="text" placeholder="Por ejemplo: resistencias para mi pod" autocomplete="off"></div>
+  </div>
+  <div class="chat"><small>Tu mensaje</small><div class="bub" id="msg"></div><a class="btn b-wa" id="send" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Enviar por WhatsApp</a></div>
+ </div>
+</div></section>
+
+<section class="sec" id="instagram" style="padding-top:0"><div class="wrap">
+ <div class="ig rv">
+  <div><svg style="width:40px;height:40px;color:var(--leaf)"><use href="#ig"/></svg><h2 style="margin-top:14px">Nos vas a reconocer.</h2><p style="margin-top:14px">En nuestro Instagram contamos el día a día de la tienda, con humor, y avisamos de las ofertas nuevas.</p>
+   <div class="pov"><span>«Tienes nueva oferta»</span><span>«Cuando no vienen clientes»</span><span>«Juegas a ¿Quién soy?»</span></div></div>
+  <a class="btn" href="https://www.instagram.com/vaperlaire/" target="_blank" rel="noopener"><svg><use href="#ig"/></svg>@vaperlaire</a>
+ </div>
+</div></section>
+
+<section class="sec" id="donde" style="padding-top:0"><div class="wrap">
+ <div class="sh"><h2>Dónde estamos.</h2></div>
+ <div class="dg">
+  <div class="box rv"><span class="k">Tienda</span><b>CC Arena Multiespacio, 1.ª planta</b><span style="color:var(--ink-2)">Calle Santa Genoveva Torres, 21 · 46019 Valencia</span><div class="gap">Aquí irá vuestro horario.</div><div class="row"><a class="btn b-dark" href="https://www.google.com/maps/search/?api=1&query=Vaperlaire%20CC%20Arena%20Multiespacio%20Valencia" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Cómo llegar</a></div></div>
+  <div class="box rv"><span class="k">Teléfono y pedidos</span><b>605 24 31 48</b><span style="color:var(--ink-2)">Pregúntanos lo que necesites.</span><div class="row"><a class="btn b-wa" href="https://wa.me/34605243148?text=Hola%20Vaperlaire" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a><a class="btn b-line" href="tel:+34605243148"><svg><use href="#tel"/></svg>Llamar</a></div></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Vaperlaire · CC Arena Multiespacio, Valencia</span><span>Venta exclusiva a mayores de 18 años. Productos con nicotina: la nicotina es muy adictiva.</span></div></footer>
+<nav class="dock" id="dock" aria-label="Contacto rápido"><a href="tel:+34605243148"><svg><use href="#tel"/></svg>Llamar</a><a href="https://wa.me/34605243148?text=Hola%20Vaperlaire" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a></nav>
+
+<script>
+document.documentElement.classList.add('js');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,$=id=>document.getElementById(id);
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const dock=$('dock');addEventListener('scroll',()=>dock.classList.toggle('show',scrollY>innerHeight*.55),{passive:true});
+/* pedido por WhatsApp */
+function pick(g,txt){[...$(g).children].forEach(b=>b.classList.toggle('on',b.textContent===txt));msg()}
+['q1','q2'].forEach(g=>$(g).addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;pick(g,b.textContent);if(g==='q2'){const i=['Frutal','Mentolado','Dulce','Tabaco'].indexOf(b.textContent);if(i>=0)setF(i)}}));
+$('q3').addEventListener('input',msg);
+function msg(){const a=$('q1').querySelector('.on').textContent,s=$('q2').querySelector('.on').textContent,n=$('q3').value.trim();
+ const t='Hola Vaperlaire 👋\n'+(a.startsWith('No lo sé')?'No sé qué elegir, ¿me asesoráis?':'Busco: '+a.toLowerCase()+'.')+(s==='Me da igual'?'':'\nSabores: '+s.toLowerCase()+'.')+(n?'\n'+n:'');
+ $('msg').textContent=t;$('send').href='https://wa.me/34605243148?text='+encodeURIComponent(t)}
+msg();
+document.querySelectorAll('.cat[data-q]').forEach(c=>c.addEventListener('click',()=>pick('q1',c.dataset.q)));
+/* sabores: cambian el color del líquido y del vapor */
+const FL=[[1,.42,.5],[.45,.85,1],[1,.72,.35],[.85,.55,.3]],FN=['frutal','mentolado','dulce','tabaco'];
+let fi=0,fc=FL[0].slice();
+function setF(i){fi=i;document.querySelectorAll('.flv button').forEach(b=>b.classList.toggle('on',+b.dataset.f===i));$('ftag').textContent='Sabor: '+FN[i];if(RM&&window.drawOnce)drawOnce()}
+document.querySelector('.flv').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;setF(+b.dataset.f);pick('q2',['Frutal','Mentolado','Dulce','Tabaco'][+b.dataset.f])});
+/* 3D: un pod rellenable con su líquido del color del sabor y una nube de vapor que sube; WebGL en vivo */
+(function(){const cv=$('gl'),gl=cv.getContext('webgl',{alpha:true,premultipliedAlpha:false,antialias:false});if(!gl){cv.remove();return}
+ const VS='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+ const FS=`precision highp float;uniform vec2 R;uniform float T;uniform vec2 M;uniform vec3 C;
+ mat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
+ float rbox(vec3 p,vec3 b,float r){vec3 q=abs(p)-b+r;return length(max(q,0.))+min(max(q.x,max(q.y,q.z)),0.)-r;}
+ float hash(vec3 p){p=fract(p*.3183+.1);p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}
+ float noise(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);
+  return mix(mix(mix(hash(i),hash(i+vec3(1,0,0)),f.x),mix(hash(i+vec3(0,1,0)),hash(i+vec3(1,1,0)),f.x),f.y),mix(mix(hash(i+vec3(0,0,1)),hash(i+vec3(1,0,1)),f.x),mix(hash(i+vec3(0,1,1)),hash(i+vec3(1,1,1)),f.x),f.y),f.z);}
+ float fbm(vec3 p){float a=.5,s=0.;for(int i=0;i<4;i++){s+=a*noise(p);p*=2.03;a*=.5;}return s;}
+ vec3 pose(vec3 p){p.y+=.85;p.xz*=rot(T*.35+M.x*1.2);p.yz*=rot(.1+M.y*.3);p.xy*=rot(-.12);return p;}
+ vec2 map(vec3 p){vec3 q=pose(p);
+  float body=rbox(q,vec3(.5,1.05,.24),.22);
+  float mp=rbox(q-vec3(0.,1.28,0.),vec3(.26,.24,.12),.1);
+  float win=rbox(q-vec3(0.,.55,.22),vec3(.3,.36,.05),.06);
+  vec2 r=vec2(body,0.);if(mp<r.x)r=vec2(mp,1.);if(win<r.x)r=vec2(win,2.);
+  float bt=length(q-vec3(0.,-.42,.26))-.08;if(bt<r.x)r=vec2(bt,3.);return r;}
+ vec3 nor(vec3 p){vec2 e=vec2(.0015,0.);return normalize(vec3(map(p+e.xyy).x-map(p-e.xyy).x,map(p+e.yxy).x-map(p-e.yxy).x,map(p+e.yyx).x-map(p-e.yyx).x));}
+ vec3 env(vec3 d){float y=d.y*.5+.5;vec3 c=mix(vec3(.04,.08,.06),vec3(.3,.36,.3),y);float a=atan(d.x,d.z);c+=vec3(1.,.9,.75)*smoothstep(.94,1.,sin(a*2.+.4))*.9;c+=C*smoothstep(.95,1.,sin(a*3.-1.4))*.8;c+=vec3(.9)*smoothstep(.97,1.,d.y);return c;}
+ void main(){vec2 uv=(gl_FragCoord.xy-.5*R)/min(R.x,R.y);uv.y-=.15;
+  vec3 ro=vec3(0.,.45,8.4),rd=normalize(vec3(uv,-1.8));float t=0.;vec2 h;bool hit=false;
+  for(int i=0;i<90;i++){h=map(ro+rd*t);if(h.x<.001){hit=true;break;}t+=h.x*.9;if(t>16.)break;}
+  float tEnd=hit?t:16.;vec3 col=vec3(0.);float al=0.;
+  if(hit){vec3 p=ro+rd*t,n=nor(p),q=pose(p),rf=env(reflect(rd,n));float fr=pow(1.-max(dot(n,-rd),0.),2.5);float dif=max(dot(n,normalize(vec3(.5,.7,.6))),0.);
+   if(h.y<.5){col=vec3(.86,.8,.68)*(.35+.55*dif)+rf*(.35+.4*fr);}
+   else if(h.y<1.5){col=vec3(.06)*(.6+.4*dif)+rf*.25;}
+   else if(h.y<2.5){float lq=step(q.y,.55+.08*sin(T*2.));col=mix(vec3(.05,.08,.07)+rf*.4,C*(.55+.5*dif)+rf*.3,lq*.85);}
+   else{col=C*(.8+.4*sin(T*3.));}
+   al=1.;}
+  float acc=0.;vec3 cc=vec3(0.);float st=.14;
+  for(int i=0;i<36;i++){float s=ro.z-2.4+float(i)*st;if(s>tEnd)break;vec3 p=ro+rd*s;vec3 o=p-vec3(0.,.5,0.);
+   float hgt=o.y;if(hgt<-.2||hgt>3.4)continue;float rad=.18+hgt*.42;float fall=1.-smoothstep(rad*.2,rad,length(o.xz-vec2(.25*sin(hgt*1.6-T*.8),0.)));
+   float dn=fbm(vec3(o.x*1.6,o.y*1.2-T*.9,o.z*1.6))*fall*(1.-smoothstep(.4,3.4,hgt))*smoothstep(-.2,.15,hgt);
+   dn=max(dn-.14,0.)*1.6;cc+=(1.-acc)*dn*mix(vec3(.95),mix(vec3(1.),C,.55),hgt/3.4);acc+=(1.-acc)*dn;if(acc>.95)break;}
+  col=col*(1.-acc)+cc;al=max(al,acc);gl_FragColor=vec4(col/max(al,.001)*min(al,1.),al);}`;
+ function mk(t,s){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o}
+ const pr=gl.createProgram();gl.attachShader(pr,mk(gl.VERTEX_SHADER,VS));gl.attachShader(pr,mk(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);
+ if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){console.log(gl.getProgramInfoLog(pr));cv.remove();return}
+ gl.useProgram(pr);gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+ const lp=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);
+ const U=x=>gl.getUniformLocation(pr,x),uR=U('R'),uT=U('T'),uM=U('M'),uC=U('C');
+ let mx=0,my=0,tx=0,ty=0,vis=true,run=false;const t0=performance.now();
+ function size(){const d=Math.min(devicePixelRatio||1,innerWidth<700?1.6:1.3);cv.width=cv.clientWidth*d;cv.height=cv.clientHeight*d;gl.viewport(0,0,cv.width,cv.height)}
+ size();addEventListener('resize',()=>{size();if(RM)draw(2)});
+ addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5},{passive:true});
+ function draw(t){mx+=(tx-mx)*.05;my+=(ty-my)*.05;for(let k=0;k<3;k++)fc[k]+=(FL[fi][k]-fc[k])*(RM?1:.08);
+  gl.uniform2f(uR,cv.width,cv.height);gl.uniform1f(uT,t);gl.uniform2f(uM,mx,my);gl.uniform3f(uC,fc[0],fc[1],fc[2]);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.drawArrays(gl.TRIANGLES,0,3)}
+ window.drawOnce=()=>draw(2);
+ function f(x){if(!vis){run=false;return}draw((x-t0)/1000);requestAnimationFrame(f)}
+ new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis&&!RM&&!run){run=true;requestAnimationFrame(f)}}).observe(cv);
+ if(RM)draw(2)})();
+</script>
+</body>
+</html>
