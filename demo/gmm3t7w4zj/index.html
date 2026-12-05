@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Garabatos MundoMóvil · Reparación de móviles e iPhone reacondicionados en Godella</title>
+<meta name="description" content="Garabatos MundoMóvil, Godella: reparación de móviles, ordenadores y consolas, iPhone reacondicionados con garantía, recuperación de archivos y más. Pl. de la Diputación, 3. Tel. 677 791 696.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f3f5fb">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;700;800&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:oklch(97% .008 260);--bg-2:oklch(99.6% .003 260);--ink:oklch(22% .04 265);--ink-2:oklch(44% .03 265);--ink-3:oklch(60% .025 265);
+  --line:oklch(90% .012 260);--blue:oklch(52% .22 265);--blue-2:oklch(45% .21 266);--yel:oklch(90% .17 100);--wa:oklch(63% .15 150);
+  --night:oklch(20% .05 268);--night-2:oklch(26% .06 268);--night-line:oklch(34% .06 268);
+  --font-display:'Lexend',system-ui,sans-serif;--font-body:'Inter Tight',system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);--max:1200px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{-webkit-text-size-adjust:100%}
+body{font:17px/1.6 var(--font-body);color:var(--ink);background:var(--bg);-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:10px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.demo-bar{position:relative;z-index:50;background:var(--ink);color:var(--bg);font-size:13px;text-align:center;padding:7px 14px}
+h1,h2,h3{font-family:var(--font-display);font-weight:800;letter-spacing:-.04em;line-height:.95;overflow-wrap:break-word;min-width:0}
+h2{font-size:clamp(40px,7.6vw,90px)}
+.k{font-size:14px;color:var(--ink-3);font-weight:600}
+.mark{background:linear-gradient(transparent 58%,var(--yel) 58% 92%,transparent 92%);padding:0 .06em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:16px;font-weight:700;font-size:16px;border:0;cursor:pointer;transition:transform .12s var(--ease),background-color .2s var(--ease),box-shadow .2s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:19px;height:19px}
+.b-blue{background:var(--blue);color:#fff;box-shadow:0 12px 30px -12px var(--blue)}
+.b-wa{background:var(--wa);color:#fff}
+.b-glass{background:oklch(100% 0 0/.7);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.b-ink{background:var(--ink);color:#fff}
+@media (hover:hover){.b-blue:hover{background:var(--blue-2)}.b-glass:hover{background:#fff}.b-ink:hover{background:var(--blue)}}
+header{position:fixed;left:0;right:0;top:44px;z-index:40;transition:top .3s var(--ease)}
+header.up{top:10px}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:10px;height:60px;margin:0 12px;padding:0 8px 0 16px;border-radius:20px;background:oklch(100% 0 0/.66);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.8),0 10px 30px -20px oklch(25% .05 265/.5);max-width:var(--max);transition:background-color .3s var(--ease),color .3s var(--ease)}
+@media (min-width:1224px){.hd{margin:0 auto}}
+header.dark .hd{background:oklch(26% .06 268/.66);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.08);color:var(--bg)}
+.brand{display:flex;align-items:center;gap:10px}
+.brand svg{width:34px;height:34px;color:var(--blue)}
+header.dark .brand svg{color:var(--yel)}
+.brand b{font:800 18px/1 var(--font-display);display:block;letter-spacing:-.03em}
+.brand small{display:block;font-size:12px;opacity:.6;margin-top:3px}
+.hd nav{display:none;gap:4px}
+.hd nav a{padding:8px 14px;border-radius:12px;font-size:15px;opacity:.75;transition:opacity .2s var(--ease),background-color .2s var(--ease)}
+@media (hover:hover){.hd nav a:hover{opacity:1;background:oklch(50% .04 265/.1)}}
+.hd .btn{min-height:44px;padding:0 16px;font-size:15px}
+@media (min-width:980px){.hd nav{display:flex}}
+@media (max-width:420px){.hd .btn span{display:none}.hd .btn{padding:0 14px}}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:130px 0 40px;overflow:hidden;background:radial-gradient(60% 50% at 72% 32%,oklch(92% .05 260),transparent 70%),var(--bg)}
+.hero .scrib{position:absolute;right:4%;top:18%;width:min(46vw,520px);opacity:.5;color:var(--yel);pointer-events:none}
+#gl{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:oklch(100% 0 0/.75);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px oklch(100% 0 0/.9);font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(54px,12.5vw,150px);max-width:9ch}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln span{display:block;animation:up 1.1s var(--ease) both}
+.hero h1 .ln:nth-child(2) span{animation-delay:.1s}
+.hero h1 em{font-style:normal;color:var(--blue)}
+@keyframes up{from{transform:translateY(110%)}}
+.hb{display:grid;gap:22px;margin-top:20px;align-items:end}
+.hb p{font-size:19px;color:var(--ink-2);max-width:34ch;line-height:1.5}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+@media (min-width:980px){.hb{grid-template-columns:minmax(0,1fr) auto}}
+section.pad{padding:90px 0}
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px;margin-bottom:30px}
+.sh p{font-size:18px;color:var(--ink-2);max-width:38ch}
+/* que le pasa */
+.fix{display:grid;gap:18px}
+@media (min-width:980px){.fix{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}}
+.dev{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.dev button,.prob button{min-height:46px;padding:0 16px;border-radius:14px;border:0;cursor:pointer;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);font-weight:600;transition:background-color .2s var(--ease),color .2s var(--ease),transform .12s var(--ease)}
+.dev button:active,.prob button:active{transform:scale(.96)}
+.dev button[aria-pressed=true]{background:var(--ink);color:#fff;box-shadow:none}
+.prob{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.prob button{min-height:58px;text-align:left;padding:0 14px;line-height:1.2}
+.prob button[aria-pressed=true]{background:var(--blue);color:#fff;box-shadow:none}
+.ticket{border-radius:28px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line),0 40px 80px -50px oklch(30% .1 265/.5);padding:26px;display:grid;gap:14px;position:relative;overflow:hidden}
+.ticket::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:repeating-linear-gradient(90deg,var(--blue) 0 18px,var(--yel) 18px 36px)}
+.ticket h3{font-size:clamp(30px,3.6vw,44px)}
+.ticket p{color:var(--ink-2)}
+.ticket .row{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px dashed var(--line);font-size:15px}
+.ticket .btn{justify-self:start}
+/* reacondicionados */
+.fuse{height:200px;background:linear-gradient(var(--bg),var(--night))}
+.night{background:var(--night);color:var(--bg);padding:20px 0 110px}
+.night h2{color:var(--bg)}
+.night .k{color:oklch(84% .1 100)}
+.models{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:28px}
+@media (min-width:980px){.models{grid-template-columns:repeat(8,minmax(0,1fr))}}
+.models button{aspect-ratio:3/5;border-radius:18px;border:0;cursor:pointer;background:var(--night-2);box-shadow:inset 0 0 0 1px var(--night-line);color:#fff;font:700 clamp(15px,2vw,19px)/1.1 var(--font-display);display:flex;align-items:flex-end;justify-content:center;padding:12px 6px;position:relative;transition:transform .2s var(--ease),background-color .2s var(--ease)}
+.models button::before{content:"";position:absolute;top:12px;left:50%;width:30%;height:6px;border-radius:9px;background:oklch(100% 0 0/.16);transform:translateX(-50%)}
+.models button[aria-pressed=true]{background:var(--yel);color:var(--ink);transform:translateY(-6px)}
+.rc{display:grid;gap:18px;margin-top:24px;align-items:center}
+@media (min-width:980px){.rc{grid-template-columns:minmax(0,1fr) auto}}
+.rc p{color:oklch(86% .03 265);font-size:19px;max-width:46ch}
+/* extras */
+.ex{display:flex;flex-wrap:wrap;gap:10px}
+.ex span{padding:12px 18px;border-radius:999px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);font-weight:600}
+.ex span:nth-child(3n+1){box-shadow:inset 0 0 0 2px var(--yel)}
+/* contacto */
+.tel{display:block;font:800 clamp(52px,12.5vw,160px)/.9 var(--font-display);letter-spacing:-.05em;margin:14px 0 30px;white-space:nowrap;transition:color .3s var(--ease)}
+@media (hover:hover){.tel:hover{color:var(--blue)}}
+.cg{display:grid;gap:12px}
+@media (min-width:980px){.cg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cc{border-radius:24px;background:var(--bg-2);box-shadow:inset 0 0 0 1px var(--line);padding:22px;display:flex;flex-direction:column;gap:14px}
+.cc b{font-size:18px}
+.gap{padding:10px 14px;border-radius:14px;background:var(--bg);box-shadow:inset 0 0 0 1px var(--line);font-size:15px;color:var(--ink-2)}
+footer{padding:30px 0 120px;font-size:14px;color:var(--ink-3)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.dock{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:6px;padding:6px;border-radius:20px;background:oklch(22% .04 265/.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 20px 40px -16px oklch(10% .04 265/.6);transition:transform .4s var(--ease),opacity .3s var(--ease);opacity:0;transform:translate(-50%,140%)}
+.dock.show{opacity:1;transform:translateX(-50%)}
+.dock a{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:14px;color:#fff;font-weight:700;font-size:15px;white-space:nowrap;transition:transform .12s var(--ease)}
+.dock a:active{transform:scale(.95)}
+.dock a:first-child{background:oklch(100% 0 0/.12)}.dock a:last-child{background:var(--wa)}
+.dock svg{width:18px;height:18px}
+@media (min-width:980px){.dock{display:none}footer{padding-bottom:30px}}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.dock{opacity:1;transform:translateX(-50%)}}
+</style>
+<script src="/ph.js" defer></script>
+</head>
+<body>
+<div class="demo-bar">Propuesta de rediseño preparada por MejoraPaginas · Demo no oficial</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+ <symbol id="logo" viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="16" height="28" rx="4"/><path d="M14 26h6"/><path d="M3 12c3-4 3 4 6 0M25 22c3-4 3 4 6 0" /></symbol>
+</svg>
+
+<header id="hdr"><div class="hd">
+ <a class="brand" href="#inicio"><svg aria-hidden="true"><use href="#logo"/></svg><span><b>Garabatos MundoMóvil</b><small>Tu tienda de confianza en Godella</small></span></a>
+ <nav aria-label="Principal"><a href="#reparar">Reparar</a><a href="#reacondicionados">iPhone reacondicionados</a><a href="#contacto">Contacto</a></nav>
+ <a class="btn b-wa" href="https://wa.me/34677791696?text=Hola%20Garabatos%2C%20quer%C3%ADa%20consultaros%20una%20cosa" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span>Consultar</span></a>
+</div></header>
+
+<main id="inicio">
+<section class="hero" aria-label="Portada">
+ <svg class="scrib" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" aria-hidden="true"><path d="M20 160c40-90 90-90 120-20s80 70 110-10 90-60 130 0"/></svg>
+ <canvas id="gl" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <div class="chips"><span class="chip">Móviles · Ordenadores · Consolas</span><span class="chip">iPhone reacondicionados</span></div>
+  <h1><span class="ln"><span>Tu móvil,</span></span><span class="ln"><span><em>como nuevo.</em></span></span></h1>
+  <div class="hb">
+   <p>Reparamos móviles, tablets, ordenadores y consolas en Godella. Y te vendemos tu próximo iPhone.</p>
+   <div class="cta"><a class="btn b-blue" href="#reparar">¿Qué le pasa?</a><a class="btn b-glass" href="tel:+34677791696"><svg><use href="#tel"/></svg>677 791 696</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="pad" id="reparar" style="padding-top:30px"><div class="wrap">
+ <div class="sh"><h2>Cuéntanos <span class="mark">qué le pasa.</span></h2><p>Elige el aparato y el problema: te preparamos el mensaje para pedir presupuesto.</p></div>
+ <div class="fix">
+  <div class="rv">
+   <div class="dev" role="group" aria-label="Aparato"><button type="button" aria-pressed="true" data-d="Móvil">Móvil</button><button type="button" aria-pressed="false" data-d="iPhone">iPhone</button><button type="button" aria-pressed="false" data-d="Ordenador">Ordenador</button><button type="button" aria-pressed="false" data-d="Consola">Consola</button><button type="button" aria-pressed="false" data-d="Apple Watch">Apple Watch</button><button type="button" aria-pressed="false" data-d="Tele o equipo de sonido">TV y sonido</button></div>
+   <div class="prob" id="prob" role="group" aria-label="Problema"></div>
+  </div>
+  <div class="ticket rv" aria-live="polite"><span class="k">Tu consulta</span><h3 id="tt"></h3><p id="tp"></p>
+   <div class="row"><span>Presupuesto</span><b>Sin compromiso</b></div>
+   <a class="btn b-wa" id="ask" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Pedir presupuesto</a></div>
+ </div>
+</div></section>
+
+<div class="fuse" aria-hidden="true"></div>
+<section class="night" id="reacondicionados"><div class="wrap">
+ <span class="k">iPhone reacondicionados</span><h2 class="rv">Elige tu próximo iPhone.</h2>
+ <div class="models" role="group" aria-label="Modelos">
+  <button type="button" aria-pressed="false">iPhone 7</button><button type="button" aria-pressed="false">iPhone 8</button><button type="button" aria-pressed="false">iPhone SE 2020</button><button type="button" aria-pressed="false">iPhone X</button><button type="button" aria-pressed="false">iPhone XR</button><button type="button" aria-pressed="false">iPhone XS</button><button type="button" aria-pressed="true">iPhone 11</button><button type="button" aria-pressed="false">iPhone 12</button>
+ </div>
+ <div class="rc"><p>Reacondicionados por profesionales y con garantía de funcionamiento. Pregúntanos precio y disponibilidad del <b id="mn">iPhone 11</b>.</p><a class="btn b-wa" id="ask2" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Preguntar precio</a></div>
+</div></section>
+
+<section class="pad"><div class="wrap">
+ <div class="sh"><h2>Y además.</h2><p>Todo lo que puedes hacer en la tienda, sin ir más lejos.</p></div>
+ <div class="ex"><span class="rv">Pasar datos de móvil a móvil</span><span class="rv">Recuperar archivos</span><span class="rv">Quitar virus</span><span class="rv">Poner protector de pantalla</span><span class="rv">Personalizar fundas</span><span class="rv">Imprimir fotos</span><span class="rv">Pasar cintas VHS a digital</span><span class="rv">Fotocopias</span><span class="rv">Liberar smartphones</span><span class="rv">Accesorios</span></div>
+</div></section>
+
+<section class="pad" id="contacto" style="padding-top:20px"><div class="wrap">
+ <span class="k">Ven a la tienda</span>
+ <a class="tel" href="tel:+34677791696">677 791 696</a>
+ <div class="cg">
+  <div class="cc"><span class="k">Teléfono</span><a class="btn b-wa" href="https://wa.me/34677791696?text=Hola%20Garabatos%2C%20quer%C3%ADa%20consultaros%20una%20cosa" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a><a class="btn b-glass" href="tel:+34677791696"><svg><use href="#tel"/></svg>Llamar</a><span class="k">Correo</span><a href="mailto:garabatosgodella@gmail.com" style="font-weight:600;overflow-wrap:anywhere">garabatosgodella@gmail.com</a></div>
+  <div class="cc"><span class="k">Dónde estamos</span><b>Pl. de la Diputación, 3 · 46110 Godella (Valencia)</b><a class="btn b-glass" href="https://maps.google.com/?q=Garabatos+Pl.+de+la+Diputaci%C3%B3n+3+Godella" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Cómo llegar</a><p class="gap">Aquí irá vuestro horario.</p></div>
+  <div class="cc"><span class="k">Síguenos</span><b>@tiendagarabatos_godella</b><a class="btn b-glass" href="https://www.instagram.com/tiendagarabatos_godella/" target="_blank" rel="noopener">Instagram</a></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Garabatos MundoMóvil · Godella (Valencia)</span><span>Reparación de móviles, ordenadores y consolas · iPhone reacondicionados</span></div></footer>
+<nav class="dock" aria-label="Contacto rápido"><a href="tel:+34677791696"><svg><use href="#tel"/></svg>Llamar</a><a href="https://wa.me/34677791696?text=Hola%20Garabatos%2C%20quer%C3%ADa%20consultaros%20una%20cosa" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a></nav>
+
+<script>
+document.documentElement.classList.add('js');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=id=>document.getElementById(id);
+const WA='https://wa.me/34677791696?text=';
+/* qué le pasa */
+const PB={'Móvil':[['Hay que repararlo','Pantalla, botones, carga o lo que sea: lo miramos y te damos presupuesto.'],['Pasar mis datos','Pasamos fotos, contactos y archivos de un móvil a otro.'],['Recuperar archivos','Intentamos rescatar lo que creías perdido.'],['Tiene virus','Quitamos virus y programas maliciosos.'],['Liberarlo','Liberamos tu smartphone para usarlo con otra compañía.'],['Protector o funda','Te ponemos el protector de pantalla o personalizamos tu funda.']],
+ 'iPhone':[['Cristal trasero roto','Cambiamos el cristal trasero de tu iPhone.'],['Hay que repararlo','Lo revisamos y te decimos qué tiene y cuánto cuesta.'],['Pasar mis datos','Pasamos tus datos a tu iPhone nuevo.'],['Recuperar archivos','Intentamos rescatar tus fotos y archivos.']],
+ 'Ordenador':[['Hay que repararlo','Portátil o sobremesa: lo revisamos y te damos presupuesto.'],['Tiene virus','Lo limpiamos de virus y programas maliciosos.'],['Recuperar archivos','Intentamos recuperar documentos y fotos.']],
+ 'Consola':[['Hay que repararla','Revisamos tu consola y te damos presupuesto.']],
+ 'Apple Watch':[['Hay que repararlo','Lo revisamos y te damos presupuesto.']],
+ 'Tele o equipo de sonido':[['Hay que repararlo','Revisamos tu tele o tu equipo de sonido.']]};
+let dev='Móvil';
+function tk(i){const p=PB[dev][i];$('tt').textContent=dev+': '+p[0].toLowerCase();$('tp').textContent=p[1];$('ask').href=WA+encodeURIComponent('Hola Garabatos, tengo un '+dev.toLowerCase()+' y '+p[0].toLowerCase()+'. ¿Me dais presupuesto?');
+ $('prob').querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i))}
+function devs(d){dev=d;document.querySelectorAll('.dev button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.d===d));const P=$('prob');P.innerHTML='';
+ PB[d].forEach((p,i)=>{const b=document.createElement('button');b.type='button';b.textContent=p[0];b.onclick=()=>tk(i);P.appendChild(b)});tk(0)}
+document.querySelectorAll('.dev button').forEach(b=>b.onclick=()=>devs(b.dataset.d));devs('Móvil');
+/* modelos reacondicionados */
+function md(b){document.querySelectorAll('.models button').forEach(o=>o.setAttribute('aria-pressed',o===b));$('mn').textContent=b.textContent;$('ask2').href=WA+encodeURIComponent('Hola Garabatos, ¿qué precio y disponibilidad tenéis del '+b.textContent+' reacondicionado?')}
+document.querySelectorAll('.models button').forEach(b=>b.onclick=()=>md(b));md(document.querySelector('.models [aria-pressed=true]'));
+/* cabecera y barra */
+const hdr=$('hdr'),dock=document.querySelector('.dock'),night=$('reacondicionados');
+function onS(){hdr.classList.toggle('up',scrollY>30);dock.classList.toggle('show',scrollY>innerHeight*.55);const r=night.getBoundingClientRect();hdr.classList.toggle('dark',r.top<60&&r.bottom>60)}
+addEventListener('scroll',onS,{passive:true});onS();
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+/* portada 3D: un móvil que se despieza en capas (pantalla, placa, batería y carcasa) y se vuelve a montar, como en el taller; dibujado en vivo con WebGL */
+(function(){const cv=$('gl'),gl=cv.getContext('webgl',{antialias:false,alpha:true,premultipliedAlpha:false});
+ if(!gl){cv.remove();return}
+ const VS='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+ const FS=`precision highp float;uniform vec2 R;uniform float T;uniform vec2 M;uniform float W;
+ mat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
+ float rbox(vec3 p,vec3 b,float r){vec3 q=abs(p)-b+r;return length(max(q,0.))+min(max(q.x,max(q.y,q.z)),0.)-r;}
+ float E(){float f=fract(T/7.);return smoothstep(.08,.35,f)*(1.-smoothstep(.62,.9,f));}
+ vec3 pose(vec3 p){p.xz*=rot(.55+M.x*.8+.2*sin(T*.3));p.yz*=rot(-.55+M.y*.3);p.xy*=rot(-.12);return p;}
+ vec2 map(vec3 p){vec3 q=pose(p);float e=E();
+  float back=rbox(q-vec3(0.,0.,-.06-e*.75),vec3(.82,1.66,.06),.16);
+  float cam=rbox(q-vec3(-.42,1.12,-.15-e*.75),vec3(.28,.28,.05),.12);
+  float bat=rbox(q-vec3(0.,-.35,.02-e*.25),vec3(.6,.75,.04),.06);
+  float brd=rbox(q-vec3(-.1,.95,.02+e*.12),vec3(.55,.48,.025),.03);
+  float chip=rbox(q-vec3(-.2,.9,.06+e*.12),vec3(.16,.14,.03),.02);
+  float scr=rbox(q-vec3(0.,0.,.11+e*.85),vec3(.8,1.64,.035),.15);
+  vec2 r=vec2(back,0.);if(cam<r.x)r=vec2(cam,0.5);if(bat<r.x)r=vec2(bat,1.);if(brd<r.x)r=vec2(brd,2.);if(chip<r.x)r=vec2(chip,3.);if(scr<r.x)r=vec2(scr,4.);
+  for(int i=0;i<4;i++){float fi=float(i);vec3 sc=q-vec3((mod(fi,2.)-.5)*1.3,(floor(fi/2.)-.5)*3.,.04+e*(.4+fi*.06));float s=length(sc)-.045;if(s<r.x)r=vec2(s,5.);}
+  return r;}
+ vec3 nor(vec3 p){vec2 e=vec2(.0015,0.);return normalize(vec3(map(p+e.xyy).x-map(p-e.xyy).x,map(p+e.yxy).x-map(p-e.yxy).x,map(p+e.yyx).x-map(p-e.yyx).x));}
+ vec3 env(vec3 d){float y=d.y*.5+.5;vec3 c=mix(vec3(.75,.78,.86),vec3(1.),y);float a=atan(d.x,d.z);c-=vec3(.5)*smoothstep(.9,.99,sin(a*3.+.6))*smoothstep(-.3,.4,d.y);c=mix(c,vec3(.25,.35,1.),smoothstep(.93,1.,sin(a*2.-1.))*.5);return c;}
+ void main(){vec2 uv=(gl_FragCoord.xy-.5*R)/min(R.x,R.y);uv.x-=W*.36;uv.y-=(1.-W)*.44+W*.1;
+  vec3 ro=vec3(0.,0.,7.+(1.-W)*1.2+W*3.8),rd=normalize(vec3(uv,-1.8));float t=0.;vec2 h;bool hit=false;
+  for(int i=0;i<100;i++){h=map(ro+rd*t);if(h.x<.001){hit=true;break;}t+=h.x*.85;if(t>18.)break;}
+  if(!hit){gl_FragColor=vec4(0.);return;}
+  vec3 p=ro+rd*t,n=nor(p),q=pose(p),rf=env(reflect(rd,n));float fr=pow(1.-max(dot(n,-rd),0.),3.);
+  float dif=max(dot(n,normalize(vec3(-.4,.8,.6))),0.);vec3 col;
+  if(h.y<.25){col=vec3(.2,.32,.85)*(.35+.6*dif)+rf*(.25+.6*fr);}
+  else if(h.y<.75){col=vec3(.1,.12,.2)*(.4+.6*dif)+rf*.6;}
+  else if(h.y<1.5){col=vec3(.12,.12,.13)*(.5+.5*dif)+rf*.15;if(abs(q.x)<.4&&abs(q.y+.35)<.12)col=vec3(.95,.8,.2);}
+  else if(h.y<2.5){float tr=step(.92,fract(q.x*14.))+step(.92,fract(q.y*11.));col=mix(vec3(.08,.35,.2),vec3(.85,.7,.3),clamp(tr,0.,1.)*.6)*(.5+.6*dif);}
+  else if(h.y<3.5){col=vec3(.15)*(.5+.5*dif)+rf*.3;}
+  else if(h.y<4.5){float front=step(.5,n.z);vec2 su=q.xy/vec2(.8,1.64);vec3 scrc=mix(vec3(.15,.3,.95),vec3(.95,.4,.8),su.y*.5+.5);scrc=mix(scrc,vec3(1.,.9,.3),smoothstep(.25,0.,length(su-vec2(.3,.4))));
+   col=mix(vec3(.03,.03,.05)+rf*.5,scrc*.9+rf*.25*fr,front*step(abs(su.x),.9)*step(abs(su.y),.93));}
+  else{col=vec3(.8)*(.5+.5*dif)+rf*.4;}
+  gl_FragColor=vec4(col,1.);}`;
+ function mk(t,s){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o}
+ const pr=gl.createProgram();gl.attachShader(pr,mk(gl.VERTEX_SHADER,VS));gl.attachShader(pr,mk(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);
+ if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){console.log(gl.getProgramInfoLog(pr));cv.remove();return}
+ gl.useProgram(pr);const bf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+ const lp=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);
+ const U=x=>gl.getUniformLocation(pr,x),uR=U('R'),uT=U('T'),uM=U('M'),uW=U('W');
+ let mx=0,my=0,tx=0,ty=0,vis=true,run=false;const t0=performance.now();
+ function size(){const dpr=Math.min(devicePixelRatio||1,innerWidth<700?1.5:1.25);cv.width=cv.clientWidth*dpr;cv.height=cv.clientHeight*dpr;gl.viewport(0,0,cv.width,cv.height)}
+ size();addEventListener('resize',()=>{size();if(RM)draw(2.2)});
+ addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5},{passive:true});
+ function draw(t){mx+=(tx-mx)*.05;my+=(ty-my)*.05;gl.uniform2f(uR,cv.width,cv.height);gl.uniform1f(uT,t);gl.uniform2f(uM,mx,my);gl.uniform1f(uW,innerWidth>=980?1:0);gl.drawArrays(gl.TRIANGLES,0,3)}
+ function f(x){if(!vis){run=false;return}draw((x-t0)/1000);requestAnimationFrame(f)}
+ new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis&&!RM&&!run){run=true;requestAnimationFrame(f)}}).observe(cv);
+ if(RM)draw(2.2)})();
+</script>
+</body>
+</html>
