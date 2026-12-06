@@ -526,3 +526,14 @@ body:has(.dlg[open]) { overflow: hidden; }
 .op-prom li { padding-left: 32px; position: relative; color: var(--muted); }
 .op-prom li b { color: var(--ink); }
 .op-prom li::before { content: ""; position: absolute; left: 4px; top: 7px; width: 11px; height: 6px; border: solid var(--ok, #1f9d55); border-width: 0 0 2.5px 2.5px; transform: rotate(-45deg); }
+
+/* Teselas nuevas: probar al momento y Lanzadera */
+.try-mini { display: grid; gap: 10px; width: min(100%, 22rem); margin-bottom: clamp(40px, 6vw, 72px); }
+.try-mini span { display: block; padding: 14px 18px; border-radius: 14px; font-size: 1rem; }
+.try-mini .tm-in { background: var(--bg); border: 1px solid var(--line); color: var(--muted); }
+.try-mini .tm-go { background: #25d366; color: #06301a; font-weight: 800; text-align: center; }
+.lz-mini { width: min(100%, 30rem); margin-bottom: clamp(32px, 5vw, 64px); overflow: visible; }
+.lz-mini path { fill: none; stroke: var(--night-accent); stroke-width: 3; stroke-linecap: round; }
+.lz-mini circle { fill: var(--night-2); stroke: var(--night-accent); stroke-width: 3; }
+.lz-mini .hub { fill: var(--accent); stroke: none; }
+.lz-mini text { fill: var(--night-ink); font: 700 17px var(--text); }
