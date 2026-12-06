@@ -537,3 +537,9 @@ body:has(.dlg[open]) { overflow: hidden; }
 .lz-mini circle { fill: var(--night-2); stroke: var(--night-accent); stroke-width: 3; }
 .lz-mini .hub { fill: var(--accent); stroke: none; }
 .lz-mini text { fill: var(--night-ink); font: 700 17px var(--text); }
+
+/* Formulario corto: lo opcional, plegado */
+.q-more { border: 1px solid var(--night-line, #26304d); border-radius: var(--r-md, 14px); padding: var(--s-3) var(--s-4); }
+.q-more summary { cursor: pointer; font-weight: 600; min-height: 32px; display: flex; align-items: center; gap: 6px; }
+.q-more[open] summary { margin-bottom: var(--s-4); }
+.q-more > .field, .q-more > fieldset, .q-more > .g2 { margin-top: var(--s-4); }
