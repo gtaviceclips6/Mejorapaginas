@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lo que MejoraPaginas puede hacer por vuestro negocio · Calculad vuestro potencial</title>
+<meta name="description" content="Web, Pequerobots, Red y Lanzadera explicados en 2 minutos. Calculad cuánto podría ganar, ahorrar y cuántas horas se quitaría vuestro negocio.">
+<link rel="canonical" href="https://mejorapaginas.com/potencial/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="MejoraPaginas"><meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Una web que trabaja para vuestro negocio"><meta property="og:description" content="Web, Pequerobots, Red y Lanzadera explicados en 2 minutos. Calculad cuánto podría ganar, ahorrar y cuántas horas se quitaría vuestro negocio."><meta property="og:url" content="https://mejorapaginas.com/potencial/"><meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f7f8fc">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232445d4'/%3E%3Cpath d='M9 22V10l7 7 7-7v12' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/mp.css?v=7fd30c98">
+<style>
+.lz-hero { padding: clamp(56px, 8vw, 120px) 0 clamp(56px, 7vw, 96px); overflow: hidden; }
+.lz-hero .wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
+.lz-hero h1 { font-size: clamp(2.6rem, 1.3rem + 5vw, 5.6rem); }
+.lz-kick { color: var(--night-accent); font-weight: 600; font-size: var(--t-sm); margin-bottom: var(--s-4); }
+.lz-hero .lead { margin-top: var(--s-5); }
+.lz-hero .ctas { margin-top: var(--s-6); }
+/* Hallmark · shape: explainer (todo MejoraPaginas) · genre: editorial · theme: MejoraPaginas system · job: understand + start
+ * signature: the potential calculator, a dark result card that sums sales, hours and savings live */
+.pt-hero { grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr) !important; }
+.pt-trio { display: grid; gap: var(--s-3); }
+.pt-trio .card { display: grid; gap: var(--s-1); background: var(--night-2); border-color: var(--night-line); color: var(--night-ink); }
+.pt-trio b { font: 800 1.35rem var(--display); color: var(--night-accent); }
+.pt-trio span { color: var(--night-soft); }
+.pt-day { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-4); }
+.pt-col h3 { font-size: 1.6rem; margin-bottom: var(--s-4); }
+.pt-no h3 { color: var(--warn); } .pt-si h3 { color: var(--ok); }
+.pt-si { border: 2px solid var(--ok); }
+.pt-col ol { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--s-4); }
+.pt-col li { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: var(--s-3); color: var(--muted); }
+.pt-col time { font: 800 1rem var(--display); color: var(--ink); font-variant-numeric: tabular-nums; }
+.pt-pieces { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-4); }
+.pt-piece { display: flex; flex-direction: column; gap: var(--s-2); text-decoration: none; color: var(--ink); transition: border-color 200ms var(--ease), transform 160ms var(--ease); }
+@media (hover: hover) { .pt-piece:hover { border-color: var(--accent); transform: translateY(-2px); } }
+.pt-n { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font: 800 1.1rem var(--display); }
+.pt-piece h3 { font-size: 1.3rem; }
+.pt-piece p { color: var(--muted); font-size: var(--t-sm); }
+.pt-piece .pt-price { margin-top: auto; padding-top: var(--s-3); border-top: 1px solid var(--line); color: var(--accent-text); font-weight: 600; }
+.pt-calc { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: clamp(24px, 5vw, 72px); align-items: start; }
+.pt-rows { display: grid; gap: var(--s-3); margin-top: var(--s-6); }
+.calc-row { display: grid; grid-template-columns: minmax(0, 1fr) 132px; gap: var(--s-3); align-items: center; }
+.calc-row label { font-weight: 600; }
+.calc-row small { display: block; color: var(--muted); font-weight: 400; font-size: var(--t-sm); }
+.calc-in { position: relative; }
+.calc-in input { width: 100%; min-height: 48px; font: 600 1rem var(--text); padding: 0 36px 0 16px; border-radius: var(--r-sm); border: 1.5px solid var(--line); background: var(--surface); color: var(--ink); text-align: right; font-variant-numeric: tabular-nums; }
+.calc-in span { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); color: var(--muted); }
+.pt-sup { margin-top: var(--s-3); border: 1px solid var(--line); border-radius: var(--r-md); padding: var(--s-3) var(--s-4); background: var(--surface); }
+.pt-sup summary { font-weight: 600; cursor: pointer; min-height: 32px; }
+.pt-sup label { display: block; margin-top: var(--s-4); font-size: var(--t-sm); }
+.pt-sup input[type=range] { width: 100%; accent-color: var(--accent); margin-top: var(--s-2); }
+.pt-res { display: grid; gap: var(--s-4); position: sticky; top: 96px; }
+.pt-l { color: var(--night-soft); }
+.pt-r { display: grid; gap: 2px; }
+.pt-r b { font: 800 clamp(2rem, 1.5rem + 1.6vw, 2.8rem)/1 var(--display); letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--night-ink); }
+.pt-r span { color: var(--night-soft); font-size: var(--t-sm); }
+.pt-tot { border-top: 1px solid var(--night-line); padding-top: var(--s-4); display: grid; gap: 4px; }
+.pt-tot span { color: var(--night-soft); }
+.pt-tot b { font: 800 clamp(2.8rem, 2rem + 2.6vw, 4.2rem)/1 var(--display); letter-spacing: -0.04em; color: var(--night-accent); font-variant-numeric: tabular-nums; }
+.pt-tot small { color: var(--night-soft); font-size: var(--t-sm); }
+.tiny { font-size: 0.85rem; color: var(--night-soft); }
+.note { margin-top: var(--s-3); color: var(--muted); font-size: var(--t-sm); }
+.pt-start { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 72px); align-items: center; }
+.pt-steps { margin: var(--s-5) 0 0; padding-left: 1.3em; display: grid; gap: var(--s-3); color: var(--night-soft); font-size: 1.1rem; }
+.pt-steps b { color: var(--night-ink); }
+.pt-try { color: var(--ink); }
+.lz-wa { margin-top: var(--s-6); background: var(--wa); color: var(--wa-ink); }
+@media (max-width: 1000px) { .pt-pieces { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 900px) { .pt-hero, .pt-day, .pt-calc, .pt-start { grid-template-columns: minmax(0, 1fr) !important; } .pt-res { position: static; } }
+@media (max-width: 560px) { .pt-pieces { grid-template-columns: minmax(0, 1fr); } }
+
+</style>
+<script>document.documentElement.classList.add('js');</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NR6P39ZSTB"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NR6P39ZSTB');</script>
+<script src="/ph.js?v=cb6ab8aa" defer></script>
+<script src="/assets/mp.js?v=13c0f804" defer></script>
+<script src="/gancho.js" defer></script>
+</head>
+<body>
+<div class="promo" data-promo-block hidden>Diciembre: vuestra web por <s>300 €</s> <b>249,99 €</b> hasta el 31. <a data-promo="banner" href="https://wa.me/34634045679?text=Hola%2C%20quiero%20la%20oferta%20de%20diciembre%3A%20mi%20web%20en%20oferta%20%28249%2C99%20%E2%82%AC%20en%20vez%20de%20300%20%E2%82%AC%29." target="_blank" rel="noopener">Pedirlo por WhatsApp</a></div>
+<header class="bar">
+  <div class="bar-in">
+    <a class="word" href="/" aria-label="MejoraPaginas, portada">Mejora<span>Paginas</span></a>
+    <nav class="nv" aria-label="Menú principal"><ul class="nav-links"><li class="nv-i has-sub"><button class="nv-top" type="button" aria-expanded="false" aria-controls="sub-webs">Webs<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="sub" id="sub-webs"><ul><li><a class="mi" href="/#ejemplos"><svg class="mi-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M11 18h2"/></svg><span><b>Ejemplos</b><small>Cuatro webs de muestra</small></span></a></li><li><a class="mi" href="/#servicios"><svg class="mi-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01"/></svg><span><b>Qué incluye</b><small>Buscad por necesidad o negocio</small></span></a></li><li><a class="mi" href="/#precio"><svg class="mi-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9z"/><path d="M8 8h.01"/></svg><span><b>Precio</b><small>300 €, cerrado</small></span></a></li><li><a class="mi" href="/diseno-web/"><svg class="mi-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span><b>Zonas y sectores</b><small>Vuestro pueblo o vuestro gremio</small></span></a></li></ul></div></li><li class="nv-i has-sub"><button class="nv-top" type="button" aria-expanded="false" aria-controls="sub-planes">Pequerobots<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="sub" id="sub-planes"><ul><li><a class="mi" href="/planes/"><svg class="mi-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01"/></svg><span><b>Los 12 robots</b><small>Qué hace cada uno</small></span></a></li><li><a class="mi" href="/planes/#pedir"><svg class="mi-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h2l2 11h10l2-8H7"/><circle cx="10" cy="20" r="1"/><circle cx="17" cy="20" r="1"/></svg><span><b>Elegir robots</b><small>Desde 5 € al mes</small></span></a></li><li><a class="mi" href="/ejemplos/taller-mecanico/#cita"><svg class="mi-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 9l5 3-5 3z"/></svg><span><b>Verlos trabajar</b><small>En una web de ejemplo</small></span></a></li></ul></div></li><li class="nv-i"><a class="nv-top" href="/red/">La Red</a></li><li class="nv-i"><a class="nv-top" href="/lanzadera/">Lanzadera</a></li><li class="nv-i has-sub"><button class="nv-top" type="button" aria-expanded="false" aria-controls="sub-ayuda">Ayuda<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="sub" id="sub-ayuda"><ul><li><a class="mi" href="/#como"><svg class="mi-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18h5v-5h5V8h6"/></svg><span><b>Cómo funciona</b><small>De la demo a la web publicada</small></span></a></li><li><a class="mi" href="/#preguntas"><svg class="mi-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.7M12 17h.01"/></svg><span><b>Preguntas</b><small>Las dudas de siempre</small></span></a></li><li><a class="mi" href="https://wa.me/34634045679?text=Hola%2C%20tengo%20una%20duda%20sobre%20mi%20web" target="_blank" rel="noopener"><svg class="mi-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span><b>Escribidnos</b><small>WhatsApp, 634 045 679</small></span></a></li></ul></div></li></ul></nav>
+    <a class="btn btn-p btn-sm" href="/#presupuesto">Pedir demo gratis</a>
+    <button class="menu-btn" type="button" aria-label="Abrir el menú" aria-expanded="false"><span class="mb-l"></span><span class="mb-l"></span></button>
+  </div>
+</header>
+<main>
+<section class="lz-hero night" aria-labelledby="h1">
+  <div class="wrap pt-hero">
+    <div class="rv">
+      <p class="lz-kick">Todo lo que puede hacer MejoraPaginas, en 2 minutos</p>
+      <h1 id="h1">Una web que trabaja para vuestro negocio.</h1>
+      <p class="lead">Os trae clientes, contesta por vosotros y os hace ahorrar. Calculad cuánto podría ganar el vuestro.</p>
+      <div class="ctas"><a class="btn btn-p" href="#calculadora">Calcular mi potencial</a><a class="btn btn-s" href="#piezas">Ver cómo funciona</a></div>
+    </div>
+    <div class="pt-trio rv" aria-label="Lo que consigue un negocio">
+      <div class="card"><b>Más clientes</b><span>Os encuentran en Google y os escriben desde el móvil.</span></div>
+      <div class="card"><b>Menos trabajo</b><span>Los Pequerobots contestan, dan citas y piden opiniones.</span></div>
+      <div class="card"><b>Menos gastos</b><span>En la Red compráis a otros negocios a precio coste.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="h-dia">
+  <div class="wrap">
+    <div class="sec-head rv"><h2 id="h-dia">Un martes en un taller, con y sin MejoraPaginas.</h2><p class="lead">Un ejemplo inventado, pero muy real.</p></div>
+    <div class="pt-day">
+      <div class="card pt-col pt-no rv"><h3>Sin</h3>
+        <ol>
+          <li><time>9:00</time>Alguien busca «taller cerca» en el móvil. Vuestra web no carga bien y llama al de al lado.</li>
+          <li><time>13:00</time>Os escriben por WhatsApp mientras estáis debajo de un coche. Cuando contestáis, ya no responde.</li>
+          <li><time>18:00</time>Pagáis los carteles de la oferta con el margen de la imprenta.</li>
+          <li><time>22:00</time>Contestáis mensajes en el sofá.</li>
+        </ol></div>
+      <div class="card pt-col pt-si rv"><h3>Con</h3>
+        <ol>
+          <li><time>9:00</time>Os encuentra en Google Maps, ve las opiniones y pulsa «Llamar».</li>
+          <li><time>13:00</time>Un Pequerobot le contesta al momento y le da cita para el jueves.</li>
+          <li><time>18:00</time>La imprenta de la Red os hace los carteles a precio coste. Y os trae su furgoneta a revisar.</li>
+          <li><time>22:00</time>Descansáis. El día 1 os llega el informe del mes.</li>
+        </ol></div>
+    </div>
+  </div>
+</section>
+
+<section id="piezas" class="sec" aria-labelledby="h-pz" style="background:var(--surface-2);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head rv"><h2 id="h-pz">Cuatro piezas que encajan.</h2><p class="lead">Empezáis por la que queráis. Juntas, se multiplican.</p></div>
+    <div class="pt-pieces">
+      <a class="card pt-piece rv" href="/"><span class="pt-n">1</span><h3>La web</h3><p>Rápida en el móvil, con llamar, WhatsApp y cómo llegar. Publicada al día siguiente.</p><p class="pt-price">300 € una vez · diciembre 249,99 €</p></a>
+      <a class="card pt-piece rv" href="/planes/"><span class="pt-n">2</span><h3>Los Pequerobots</h3><p>Contestan al momento, recuerdan citas, piden opiniones en Google y os mandan un informe.</p><p class="pt-price">2 gratis con la web · desde 5 € al mes</p></a>
+      <a class="card pt-piece rv" href="/red/"><span class="pt-n">3</span><h3>La Red</h3><p>Negocios que se compran a precio coste. Ahorráis y ganáis clientes que os conocen.</p><p class="pt-price">Gratis · plan completo gratis hasta el 31 de enero</p></a>
+      <a class="card pt-piece rv" href="/lanzadera/"><span class="pt-n">4</span><h3>La Lanzadera</h3><p>Para empresas recién creadas: web, Google y Red, con todo lanzado en 30 días.</p><p class="pt-price">Todo junto · 3 meses de Red gratis</p></a>
+    </div>
+  </div>
+</section>
+
+<section id="calculadora" class="sec" aria-labelledby="h-calc">
+  <div class="wrap pt-calc">
+    <div class="rv">
+      <h2 id="h-calc">Calculad vuestro potencial.</h2>
+      <p class="lead">Poned vuestros números. Las suposiciones están a la vista y las podéis mover.</p>
+      <form id="pt-f" class="pt-rows" aria-label="Vuestros números">
+        <div class="calc-row"><label for="p1">Clientes nuevos al mes<small>Los que os llegan ahora</small></label><div class="calc-in"><input id="p1" type="number" inputmode="numeric" min="0" value="10"><span></span></div></div>
+        <div class="calc-row"><label for="p2">Lo que deja cada cliente<small>Media por cliente</small></label><div class="calc-in"><input id="p2" type="number" inputmode="numeric" min="0" value="80"><span>€</span></div></div>
+        <div class="calc-row"><label for="p3">Horas a la semana<small>Contestando mensajes y llamadas</small></label><div class="calc-in"><input id="p3" type="number" inputmode="numeric" min="0" value="4"><span>h</span></div></div>
+        <div class="calc-row"><label for="p4">Gasto al mes en proveedores<small>Imprenta, gestoría, arreglos…</small></label><div class="calc-in"><input id="p4" type="number" inputmode="numeric" min="0" value="300"><span>€</span></div></div>
+        <details class="pt-sup"><summary>Suposiciones (podéis cambiarlas)</summary>
+          <label for="a1">Más clientes con la web nueva: <b id="a1v">30</b> %</label><input id="a1" type="range" min="0" max="200" step="10" value="30">
+          <label for="a2">Tiempo que os quitan los Pequerobots: <b id="a2v">50</b> %</label><input id="a2" type="range" min="0" max="90" step="10" value="50">
+          <label for="a3">Margen que os ahorráis en la Red: <b id="a3v">25</b> %</label><input id="a3" type="range" min="0" max="40" step="5" value="25">
+          <p class="note">Una web bien hecha puede llegar a triplicar los clientes nuevos (200 %), pero depende de cada negocio: es una posibilidad, no una garantía. Por eso empezamos en un 30 %.</p>
+        </details>
+      </form>
+    </div>
+    <div class="card night pt-res rv" aria-live="polite">
+      <p class="pt-l">En un año, vuestro negocio podría</p>
+      <div class="pt-r"><b id="r1">0 €</b><span>más en ventas, con <span id="r1c">0</span> clientes nuevos más</span></div>
+      <div class="pt-r"><b id="r2">0 h</b><span>libres, unas <span id="r2d">0</span> jornadas de trabajo</span></div>
+      <div class="pt-r"><b id="r3">0 €</b><span>ahorrados en proveedores de la Red</span></div>
+      <div class="pt-tot"><span>Total estimado al año</span><b id="rt">0 €</b><small id="rroi"></small></div>
+      <a class="btn btn-p" href="#empezar" id="pt-go">Quiero empezar</a>
+      <p class="tiny">Estimación con vuestros datos y las suposiciones de la izquierda. No es una promesa de resultados.</p>
+    </div>
+  </div>
+</section>
+
+<section id="empezar" class="sec night" aria-labelledby="h-em">
+  <div class="wrap pt-start">
+    <div class="rv">
+      <h2 id="h-em">Empezad sin arriesgar nada.</h2>
+      <ol class="pt-steps"><li><b>Mirad vuestra web gratis</b>, ahora mismo.</li><li><b>Si os gusta</b>, la publicamos al día siguiente del pago.</li><li><b>Entrad en la Red</b>, gratis, y empezad a ahorrar.</li></ol>
+      <a class="btn btn-wa lz-wa" href="https://wa.me/34634045679?text=Hola%2C%20he%20visto%20la%20p%C3%A1gina%20del%20potencial%20y%20quiero%20empezar" target="_blank" rel="noopener" data-pt="wa">Escribidnos por WhatsApp</a>
+    </div>
+    <div class="card pt-try rv"><p style="font-weight:700;font-size:1.15rem">Mira tu web ahora mismo</p><div data-demo24="potencial"></div></div>
+  </div>
+</section>
+</main>
+
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-big" aria-hidden="true">Mejora<span>Paginas</span></p>
+    <div class="foot-grid">
+      <div>
+        <p class="lead">Webs para negocios de toda España, desde Valencia. 300 €, publicada al día siguiente del pago.</p>
+        <div class="ctas foot-cta"><a class="btn btn-p" href="https://wa.me/34634045679?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20web%20para%20mi%20negocio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>634 045 679</a></div>
+      </div>
+      <div><h3 class="fh">MejoraPaginas</h3><ul><li><a href="/#ejemplos">Ejemplos</a></li><li><a href="/#precio">Precio</a></li><li><a href="/planes/">Pequerobots</a></li><li><a href="/red/">La Red</a></li><li><a href="/lanzadera/">Lanzadera</a></li><li><a href="/oferta/">Oferta</a></li><li><a href="/#presupuesto">Pedir presupuesto</a></li></ul></div>
+      <div><h3 class="fh">Por sector</h3><ul><li><a href="/diseno-web/restaurantes/">Restaurantes y bares</a></li><li><a href="/diseno-web/clinicas-dentales/">Clínicas dentales y fisioterapia</a></li><li><a href="/diseno-web/talleres/">Talleres mecánicos</a></li><li><a href="/diseno-web/peluquerias/">Peluquerías y estética</a></li><li><a href="/diseno-web/reformas/">Reformas, carpintería y oficios</a></li><li><a href="/diseno-web/inmobiliarias/">Inmobiliarias</a></li><li><a href="/diseno-web/gestorias/">Gestorías y asesorías</a></li><li><a href="/diseno-web/academias/">Academias y autoescuelas</a></li></ul></div>
+      <div><h3 class="fh">Por zona</h3><ul class="foot-zones"><li><a href="/diseno-web/valencia/">Valencia</a></li><li><a href="/diseno-web/tavernes-blanques/">Tavernes Blanques</a></li><li><a href="/diseno-web/bonrepos-i-mirambell/">Bonrepòs i Mirambell</a></li><li><a href="/diseno-web/vinalesa/">Vinalesa</a></li><li><a href="/diseno-web/foios/">Foios</a></li><li><a href="/diseno-web/meliana/">Meliana</a></li><li><a href="/diseno-web/albalat-dels-sorells/">Albalat dels Sorells</a></li><li><a href="/diseno-web/museros/">Museros</a></li><li><a href="/diseno-web/massamagrell/">Massamagrell</a></li><li><a href="/diseno-web/la-pobla-de-farnals/">La Pobla de Farnals</a></li><li><a href="/diseno-web/rafelbunyol/">Rafelbunyol</a></li><li><a href="/diseno-web/burjassot/">Burjassot</a></li><li><a href="/diseno-web/godella/">Godella</a></li><li><a href="/diseno-web/rocafort/">Rocafort</a></li><li><a href="/diseno-web/moncada/">Moncada</a></li><li><a href="/diseno-web/alfara-del-patriarca/">Alfara del Patriarca</a></li><li><a href="/diseno-web/alboraia/">Alboraia</a></li><li><a href="/diseno-web/almassera/">Almàssera</a></li><li><a href="/diseno-web/paterna/">Paterna</a></li><li><a href="/diseno-web/el-puig/">El Puig</a></li><li><a href="/diseno-web/pucol/">Puçol</a></li><li><a href="/diseno-web/mislata/">Mislata</a></li><li><a href="/diseno-web/quart-de-poblet/">Quart de Poblet</a></li><li><a href="/diseno-web/torrent/">Torrent</a></li></ul></div>
+    </div>
+    <div class="foot-base"><span>© <span data-year>2026</span> MejoraPaginas</span><span>El dominio y el correo siempre a vuestro nombre.</span></div>
+  </div>
+</footer>
+<script>
+(function(){
+  function cap(e,p){try{if(window.posthog)posthog.capture(e,p||{})}catch(x){}}
+  var f=document.getElementById('pt-f');if(!f)return;
+  function n(id){return Math.max(0,+document.getElementById(id).value||0)}
+  function eur(v){return Math.round(v).toLocaleString('es-ES')+' €'}
+  var t=0;
+  function upd(){var c=n('p1'),v=n('p2'),h=n('p3'),g=n('p4'),a1=n('a1'),a2=n('a2'),a3=n('a3');
+    ['a1','a2','a3'].forEach(function(k){document.getElementById(k+'v').textContent=n(k)});
+    var extraC=c*12*a1/100,ventas=extraC*v,horas=h*52*a2/100,ahorro=g*12*a3/(100+a3),tot=ventas+ahorro;
+    document.getElementById('r1').textContent=eur(ventas);document.getElementById('r1c').textContent=Math.round(extraC);
+    document.getElementById('r2').textContent=Math.round(horas)+' h';document.getElementById('r2d').textContent=Math.round(horas/8);
+    document.getElementById('r3').textContent=eur(ahorro);document.getElementById('rt').textContent=eur(tot);
+    document.getElementById('rroi').textContent=tot>0?'Y además '+Math.round(horas)+' horas libres. La web cuesta 300 € una sola vez.':'';
+    clearTimeout(t);t=setTimeout(function(){cap('potencial_calc',{total:Math.round(tot),horas:Math.round(horas)})},2000)}
+  f.addEventListener('input',upd);upd();
+  var go=document.getElementById('pt-go');if(go)go.addEventListener('click',function(){cap('potencial_cta',{})});
+  var wa=document.querySelector('[data-pt=wa]');if(wa)wa.addEventListener('click',function(){cap('web_click',{tipo:'whatsapp',donde:'potencial'});if(window.gtag)gtag('event','contact',{method:'whatsapp'})});
+})();
+</script>
+</body>
+</html>
